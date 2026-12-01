@@ -108,7 +108,8 @@ async function init(){
     return;
   }
   $('#upd').textContent = '마지막 수집: ' + DATA.updated.replace('T', ' ');
-  const cats = [...Object.keys(DATA.categories), '유머'];
+  const cats = [...Object.keys(DATA.categories), ...((DATA.items||[]).some(it => it.category === '유머') ? ['유머'] : [])];
+  if(!cats.includes(sessionStorage.getItem('wc_cat'))) try{sessionStorage.removeItem('wc_cat')}catch(_){}
   CAT = sessionStorage.getItem('wc_cat') || cats[0];
   $('#tabs').innerHTML = cats.map(c => `<button class="tab" data-c="${esc(c)}">${esc(c)}</button>`).join(' ');
   $('#tabs').onclick = e => { const c = e.target.dataset.c; if(c){ CAT = c; try{sessionStorage.setItem('wc_cat', c)}catch(_){}; renderList(); } };

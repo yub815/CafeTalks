@@ -178,19 +178,19 @@
   },
   "humor_sources": {
     "dcinside_best": {
-      "enabled": true,
+      "enabled": false,
       "pages": 5
     },
     "ruliweb_humor_best": {
-      "enabled": true,
+      "enabled": false,
       "pages": 3
     },
     "theqoo_hot": {
-      "enabled": true,
+      "enabled": false,
       "pages": 2
     },
     "humoruniv_best": {
-      "enabled": true,
+      "enabled": false,
       "pages": 3
     }
   },
@@ -355,5 +355,6 @@
     ],
     "max_accounts": 40,
     "discover_min_followers": 10000
-  }
+  },
+  "humor_enabled": false
 }

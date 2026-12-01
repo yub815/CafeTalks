@@ -276,6 +276,8 @@ def export() -> None:
         trimmed.append(it)
     out = trimmed
     # 규칙으로 먼저 같은 소식 묶기 (같은 주 안에서, 날마다 따로 모인 기사끼리도) → Claude가 안 될 때도 중복이 덜 남게
+    if not cfg.get("humor_enabled", True):  # 유머 수집 중단 (2026-12): 유머 탭도 안 보이게
+        out = [it for it in out if it["category"] != "유머"]
     out = rule_dedupe(out)
     # Claude API로 같은 소식 묶기 (ANTHROPIC_API_KEY가 있을 때만)
     merged = []
