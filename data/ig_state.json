@@ -2,10 +2,10 @@
  "ig_id": "17841434825670663",
  "seen": {
   "cu_official": "2026-12-05T01:00:12+0000",
-  "gs25_official": "2026-12-04T08:57:49+0000",
+  "gs25_official": "2026-12-05T05:00:03+0000",
   "7elevenkorea": "2026-12-04T09:52:01+0000",
   "emart24_official": "2026-12-04T09:19:10+0000",
-  "nongshim": "2026-12-04T00:00:02+0000",
+  "nongshim": "2026-12-06T01:32:19+0000",
   "lottewellfood": "2026-12-03T05:48:42+0000",
   "samyangfoods": "2026-11-11T10:09:07+0000",
   "paldofood": "2026-11-19T01:03:30+0000",
@@ -167,7 +167,7 @@
  "mentions": {
   "vincentcosmic.co.kr": 3
  },
- "last_collect": "2026-12-05T11:48+09:00",
+ "last_collect": "2026-12-06T11:05+09:00",
  "rejected": [
   "pulmuone_official",
   "maxim_official",
@@ -385,6 +385,7 @@
   "https://www.instagram.com/reel/Dggq8c-DVAp/": false,
   "https://www.instagram.com/p/DghgQ6QhkDY/": true,
   "https://www.instagram.com/p/DgjDIFrksNp/": true,
-  "https://www.instagram.com/p/DgeFNFTv6SO/": false
+  "https://www.instagram.com/p/DgeFNFTv6SO/": false,
+  "https://www.instagram.com/p/DgjesTUk3uQ/": true
  }
 }
