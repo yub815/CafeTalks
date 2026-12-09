@@ -1,21 +1,21 @@
 {
  "ig_id": "17841434825670663",
  "seen": {
-  "cu_official": "2026-12-09T04:30:06+0000",
-  "gs25_official": "2026-12-08T09:08:07+0000",
-  "7elevenkorea": "2026-12-09T03:00:02+0000",
-  "emart24_official": "2026-12-08T08:00:56+0000",
-  "nongshim": "2026-12-09T00:00:01+0000",
+  "cu_official": "2026-12-09T09:36:33+0000",
+  "gs25_official": "2026-12-09T10:31:01+0000",
+  "7elevenkorea": "2026-12-09T09:01:39+0000",
+  "emart24_official": "2026-12-09T09:10:36+0000",
+  "nongshim": "2026-12-09T08:16:07+0000",
   "lottewellfood": "2026-12-09T05:00:30+0000",
   "samyangfoods": "2026-11-11T10:09:07+0000",
   "paldofood": "2026-11-19T01:03:30+0000",
   "cjcheiljedang": "2026-12-04T08:05:10+0000",
   "starbuckskorea": "2026-12-09T05:00:03+0000",
-  "mcdonalds_kr": "2026-12-09T05:00:10+0000",
+  "mcdonalds_kr": "2026-12-09T08:00:08+0000",
   "burgerkingkorea": "2026-12-08T01:01:08+0000",
-  "baskinrobbinskorea": "2026-12-09T05:00:09+0000",
-  "parisbaguette_kr": "2026-12-08T05:36:17+0000",
-  "lotteria_kr": "2026-12-04T14:21:47+0000",
+  "baskinrobbinskorea": "2026-12-09T07:00:29+0000",
+  "parisbaguette_kr": "2026-12-09T10:19:29+0000",
+  "lotteria_kr": "2026-12-09T06:55:22+0000",
   "kfc_korea": "2026-12-08T01:57:45+0000",
   "compose_coffee": "2026-12-08T08:00:01+0000",
   "dunkin_kr": "2026-12-09T00:48:53+0000",
@@ -26,7 +26,7 @@
   "sulbing.official": "2026-12-09T02:50:40+0000",
   "pascucci_kr": "2026-12-09T02:00:08+0000",
   "yogurtworld_official": "2026-12-07T09:40:16+0000",
-  "samlip.official": "2026-12-08T02:03:16+0000"
+  "samlip.official": "2026-12-09T08:00:12+0000"
  },
  "missing": [
   "vincentcosmic.co.kr",
@@ -243,7 +243,7 @@
  "mentions": {
   "vincentcosmic.co.kr": 3
  },
- "last_collect": "2026-12-09T14:21+09:00",
+ "last_collect": "2026-12-09T19:58+09:00",
  "rejected": [
   "pulmuone_official",
   "maxim_official",
@@ -520,6 +520,15 @@
   "https://www.instagram.com/p/DgonpaWP1mM/": false,
   "https://www.instagram.com/p/DgtxyRCDCum/": false,
   "https://www.instagram.com/p/Dgtxn3sBrNS/": true,
-  "https://www.instagram.com/reel/Dgti7NpnNf2/": true
+  "https://www.instagram.com/reel/Dgti7NpnNf2/": true,
+  "https://www.instagram.com/p/DguGZnDBFEj/": false,
+  "https://www.instagram.com/reel/DguXnOHqWUT/": true,
+  "https://www.instagram.com/p/DguUHjAJu6j/": false,
+  "https://www.instagram.com/p/DguGYbVPTpB/": true,
+  "https://www.instagram.com/p/DguNZ7APojP/": true,
+  "https://www.instagram.com/p/DguNVTZPVdF/": true,
+  "https://www.instagram.com/p/DguK3_dvRpt/": true,
+  "https://www.instagram.com/p/DghZ4_XP3Y5/": true,
+  "https://www.instagram.com/p/DguGYcljDfu/": false
  }
 }
