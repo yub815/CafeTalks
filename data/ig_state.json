@@ -3,9 +3,9 @@
  "seen": {
   "cu_official": "2026-12-11T09:43:40+0000",
   "gs25_official": "2026-12-11T09:00:13+0000",
-  "7elevenkorea": "2026-12-11T09:13:46+0000",
+  "7elevenkorea": "2026-12-12T03:00:04+0000",
   "emart24_official": "2026-12-11T08:10:30+0000",
-  "nongshim": "2026-12-11T07:37:04+0000",
+  "nongshim": "2026-12-12T01:19:31+0000",
   "lottewellfood": "2026-12-10T09:50:20+0000",
   "samyangfoods": "2026-11-11T10:09:07+0000",
   "paldofood": "2026-11-19T01:03:30+0000",
@@ -15,14 +15,14 @@
   "burgerkingkorea": "2026-12-11T10:00:02+0000",
   "baskinrobbinskorea": "2026-12-11T08:00:09+0000",
   "parisbaguette_kr": "2026-12-10T09:04:04+0000",
-  "lotteria_kr": "2026-12-11T01:30:01+0000",
+  "lotteria_kr": "2026-12-12T02:09:22+0000",
   "kfc_korea": "2026-12-11T01:59:48+0000",
   "compose_coffee": "2026-12-10T08:00:03+0000",
-  "dunkin_kr": "2026-12-11T00:43:22+0000",
+  "dunkin_kr": "2026-12-12T01:00:03+0000",
   "kyochon_official": "2026-12-11T07:05:25+0000",
   "gongcha_korea": "2026-12-08T01:00:38+0000",
   "seoulmilk_official": "2026-12-11T02:30:04+0000",
-  "binggraekorea": "2026-12-11T09:20:14+0000",
+  "binggraekorea": "2026-12-11T13:08:32+0000",
   "sulbing.official": "2026-12-11T02:50:40+0000",
   "pascucci_kr": "2026-12-11T02:01:00+0000",
   "yogurtworld_official": "2026-12-11T02:15:05+0000",
@@ -244,7 +244,7 @@
   "vincentcosmic.co.kr": 3,
   "gmail.com": 1
  },
- "last_collect": "2026-12-11T19:50+09:00",
+ "last_collect": "2026-12-12T19:57+09:00",
  "rejected": [
   "pulmuone_official",
   "maxim_official",
@@ -571,6 +571,9 @@
   "https://www.instagram.com/p/DgyqMjdpJHt/": true,
   "https://www.instagram.com/reel/Dgysg3inDTG/": true,
   "https://www.instagram.com/p/Dgyoe9jABAW/": false,
-  "https://www.instagram.com/p/DgzQAFtEe9t/": true
+  "https://www.instagram.com/p/DgzQAFtEe9t/": true,
+  "https://www.instagram.com/reel/Dg1Shd0vUeP/": true,
+  "https://www.instagram.com/reel/DgzkpHkhmY1/": false,
+  "https://www.instagram.com/p/Dg1Mn92EhwW/": true
  }
 }
