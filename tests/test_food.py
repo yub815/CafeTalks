@@ -17,12 +17,14 @@ class WeeklyFoodTest(unittest.TestCase):
         rows = [
             dict(i=0, heading="공차 브리또", comment="세 가지래요", priority=3, aside="펄 추가는?"),
             dict(i=1, heading="공장", comment="확인 필요", priority=5, aside="두\n줄"),
+            dict(i=2, heading="행사", comment="", priority=0, aside=""),
         ]
         reply = SimpleNamespace(type="text", text=json.dumps({"items": rows}))
         create.return_value = SimpleNamespace(stop_reason="end_turn", content=[reply])
         products = [{"title": r["heading"], "summary": r["comment"]} for r in rows]
         result = llm.write_comments("신상", "block", products)
         self.assertEqual(create.call_count, 1)
+        self.assertEqual(result[2]["food"]["priority"], 0)
         self.assertEqual(result[0]["food"], {"priority": 3, "aside": "펄 추가는?"})
         self.assertEqual(result[1]["food"], {"priority": 0, "aside": ""})
         args = create.call_args.kwargs
