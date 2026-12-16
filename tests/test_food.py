@@ -51,3 +51,18 @@ class WeeklyFoodTest(unittest.TestCase):
         self.assertFalse(llm.supported_food_line("묶음으로 판대요", item))
         self.assertFalse(llm.supported_food_line("400원이래요", item))
         self.assertFalse(llm.supported_food_line("강남점에서만 판대요", item))
+
+    def test_mismatched_article(self):
+        it = {"source": "뉴스 · 매체", "title": "블루샥, 설향 딸기 4종 출시", "summary": "[뉴스] 이마트24가 딸기 간식 5종을 낸다"}
+        row = dict(heading="이마트24 딸기 간식", comment="딸기 간식이 나왔다요", priority=3, aside="")
+        self.assertEqual(llm.food_result(row, it)["food"]["priority"], 0)
+        it["title"] = "이마트24, 겨울 간식 출시"
+        self.assertEqual(llm.food_result(row, it)["food"]["priority"], 3)
+        it["summary"] = "이번 신제품은 딸기로 만들었다"
+        self.assertFalse(llm.food_article_conflict(it))
+
+    def test_product_text_keeps_a_standalone_event(self):
+        item = dict(source="인스타", summary="제품 소개 " * 15 + "\n#EVENT 경품 증정")
+        self.assertNotIn("경품", llm.food_source_text(item))
+        item["summary"] = "#EVENT 경품 증정"
+        self.assertIn("경품", llm.food_source_text(item))

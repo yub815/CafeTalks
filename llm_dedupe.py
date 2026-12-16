@@ -210,13 +210,15 @@ def food_prompt(lines):
         "제목과 본문의 브랜드나 상품이 다른 경우. 이때도 수동 검토용 설명을 남긴다. "
         "1은 정보가 빈약하거나 전문점용, 2는 소개할 만함, 3은 편의점 간식이나 라면, 버거, 치킨, "
         "카페 시즌 메뉴, 익숙한 브랜드의 색다른 맛이나 협업, 재출시처럼 독자가 직접 사 볼 만한 신상. "
-        "신제품과 함께 증정품이 나오는 경우는 식품이 주인공이면 포함한다.\n"
+        "식품 신메뉴를 소개하고 증정이나 할인도 있으면 식품이 주인공이므로 포함한다. "
+        "한 판매점이 서로 다른 수입 간식을 출시한 소식은 포함한다. 인스타 원제는 본문 첫 조각이므로 "
+        "짧은 문구, 영문 표어나 이모지로만 되어 있어도 본문으로 판단한다.\n"
         "출처가 브랜드 공식 계정일 때 그 브랜드를 참고하고 다른 항목의 브랜드를 섞지 않는다. "
         "heading은 브랜드와 상품명, 필요하면 맛이나 종류 수까지 짧게 쓴다. "
         "comment는 보통 두 줄이다. 첫 줄은 무엇이 나왔는지 재료나 특징을 넣어 20~38자 정도로 쓴다. "
         "대부분 '~이 나왔다요'로 끝내도 좋다. 예정이면 '~이 나온다요', 새 맛은 '~이 추가됐다요'처럼 시제를 지킨다. "
         "두 번째 줄은 맛 종류, 안에 든 것, 먹는 방식, 달라진 점을 우선하고 짧게 쓴다. "
-        "정보가 부족할 때만 출시일 또는 단품 정가를 한 가지 덧붙인다. 할인, 이벤트, 매장 주소, 사은품, 굿즈는 생략한다. "
+        "출시일이나 단품 정가가 명확하면 둘 중 한 가지를 덧붙여도 된다. 할인, 이벤트, 매장 주소, 사은품, 굿즈는 생략한다. "
         "특정 점포에서만 판다는 내용은 쓰지 않는다. 여러 상품이 함께 나와도 묶음이나 세트로 단정하지 않는다. "
         "내일 등 상대 날짜를 새로 만들지 말고 날짜가 있으면 원문 날짜를 쓴다. "
         "회사의 마케팅 의도나 판매망 확대 같은 설명은 빼고 구매자가 알고 싶은 특징을 "
@@ -230,17 +232,45 @@ def food_prompt(lines):
     )
 
 
+def food_article_conflict(item: dict) -> bool:
+    """뉴스의 '업체명, …' 제목과 다른 회사가 주어인 본문을 분리한다."""
+    if not (item.get("source") or "").startswith("뉴스"):
+        return False
+    title = re.match(r"^([가-힣A-Za-z0-9&]{2,18}),", (item.get("title") or "").strip())
+    body = re.sub(r"^\s*(?:\[[^]]{1,50}\]\s*)+", "", item.get("summary") or "")
+    subject = re.match(r"^([가-힣A-Za-z0-9&]{2,18})(?:이|가|은|는|에서)\s", body)
+    if not (title and subject):
+        return False
+    brand = re.sub(r"^한국|(?:코리아|협동조합)$", "", title[1]).lower()
+    return (len(brand) >= 2 and brand not in re.sub(r"\s+", "", body).lower()
+            and subject[1].lower() not in title[1].lower()
+            and subject[1] not in {"신메뉴", "신제품", "이번", "제품", "가격", "메뉴", "회사", "브랜드"})
+
+
+def food_source_text(item: dict) -> str:
+    """공식 계정의 제품 소개와 글 뒤쪽의 굿즈·경품 행사 안내를 구분한다."""
+    summary = item.get("summary") or ""
+    if (item.get("source") or "").startswith("인스타"):
+        first = re.split(r"(?:#\s*event\b|🚩|🗓️?\s*운영\s*기간|이벤트\s*기간\s*[:：]|[#\[][^\n]{0,24}이벤트[:\]])",
+                         summary, maxsplit=1, flags=re.I)[0].strip()
+        if len(first) > 60:
+            summary = first
+    return " ".join(summary.split())[:600]
+
+
 def supported_food_line(line: str, item: dict) -> bool:
     """원문에 없는 가격, 묶음 판매, 특정 매장 한정 등의 표현을 걸러낸다."""
     def compact(s):
         return re.sub(r"[\s,]", "", unicodedata.normalize("NFKC", s))
 
     text = compact(line)
-    raw = (item.get("title") or "") + "\n" + (item.get("summary") or "")
+    raw = (item.get("title") or "") + "\n" + food_source_text(item)
     # 굿즈나 행사 장소가 식품 판매 조건으로 섞이지 않도록 문장 단위로 나눈다.
     facts = [compact(s) for s in re.split(r"[\n!?]|[.]\s", raw)
              if not re.search(r"굿즈|사은품|경품|당첨자|팝업스토어|운영\s*(?:시간|기간)", s)]
-    if any(word in text and not any(word in s for s in facts) for word in ("한정", "단독", "묶음", "세트")):
+    if re.search(r"묶어|묶은|묶음", text) and not any("묶" in s for s in facts):
+        return False
+    if any(word in text and not any(word in s for s in facts) for word in ("한정", "단독", "세트")):
         return False
     for shop in re.findall(r"([가-힣A-Za-z0-9]{2,}점|매장)(?:에서)?(?:만|단독|한정)", text):
         if not any(re.search(re.escape(shop) + r"(?:에서)?(?:만|단독|한정)", s) for s in facts):
@@ -257,12 +287,18 @@ def food_result(row: dict, item: dict) -> dict:
     priority = row.get("priority")
     if type(priority) is not int or priority not in range(4) or not heading or not lines:
         priority = 0
+    if (food_article_conflict(item)
+            or re.search(r"공장\s*(?:준공|증설|건설)|생산설비|전기\s*(?:SUV|자동차)|신차\s*출시",
+                         (item.get("title") or "") + " " + heading, re.I)):
+        priority = 0
     if priority and not all(supported_food_line(s, item) for s in (heading, lines[0])):
         priority = 0
     if priority:
         lines = [lines[0]] + [s for s in lines[1:] if supported_food_line(s, item) and s != lines[0]][:1]
     aside = (row.get("aside") or "").strip()
-    if not priority or len(aside) > 65 or len(aside.splitlines()) != 1 or not supported_food_line(aside, item):
+    if (not priority or len(aside) > 65 or len(aside.splitlines()) != 1
+            or re.search(r"궁금하네요|좋겠네요|기대되네요", aside)
+            or not supported_food_line(aside, item)):
         aside = ""
     return {"heading": heading, "comment": "\n".join(lines), "food": {"priority": priority, "aside": aside}}
 
@@ -289,9 +325,9 @@ def _write_batch(category: str, style: str, items: list[dict]) -> dict[int, dict
     lines = []
     for i, it in enumerate(items):
         if category == "신상":
-            fields = (it.get("source"), it.get("title"), it.get("summary"))
+            fields = (it.get("source"), it.get("title"), food_source_text(it))
             source, title, summary = (" ".join((v or "").split()) for v in fields)
-            lines.append(f"{i} | {source[:80]} | {title[:200]} | {summary[:600]}")
+            lines.append(f"{i} | {source[:80]} | {title[:200]} | {summary}")
         else:
             summary = (it.get("summary") or "").replace("\n", " ")[:300]
             lines.append(f"{i} | {it['title']} | {summary}")
