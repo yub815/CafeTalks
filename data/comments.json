@@ -2092,14 +2092,6 @@
    "previousWeek": "2026-11-23"
   }
  },
- "https://www.instagram.com/p/Dg6yksJtOfv/": {
-  "heading": "세븐일레븐 하정우 마키키 와인",
-  "comment": "세븐일레븐에서 하정우랑 같이 만든 마키키 와인 두 종류를 판대요",
-  "food": {
-   "priority": 1,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/Dg6OSg8xdLU/": {
   "heading": "이마트24 바리스타룰스 오르조 블랙",
   "comment": "커피 풍미가 나는 무카페인 음료 오르조 블랙이래요\n이마트24에서 1월 31일까지 1+1이라네요",
@@ -2364,14 +2356,6 @@
    "aside": ""
   }
  },
- "https://www.mediawatch.kr/news/article.html?no=262140": {
-  "heading": "연말연시 식품 신제품 모음",
-  "comment": "동서식품, 풀무원, 하이트진로, 빙그레 신제품이 줄줄이 나왔다요\n하이트진로는 일본 기린 라거 맥주를 들여온대요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://kpenews.com/View.aspx?No=4357459": {
   "heading": "동서식품 크라운제과 시즌 한정 제품",
   "comment": "새해랑 크리스마스 기념 한정 제품들이 나왔다요",
@@ -2457,17 +2441,9 @@
   "heading": "Family Manners",
   "comment": "에반스 가족의 평범한 하루를 그린 게임이다요\n평범한 아침인 줄 알았는데 분위기가 이상해진다네요"
  },
- "https://store.steampowered.com/app/4150720/#w2026-12-14": {
-  "heading": "퓨키 가디스 샷 트릭",
-  "comment": "악마랑 러시안룰렛 음주 서바이벌 하는 게임이다요\n취할수록 룰이 무너진다네요"
- },
  "https://store.steampowered.com/app/4530370/": {
   "heading": "Football Manager 27",
   "comment": "클럽 고르고 선수단 짜고 전술 세우는 축구 감독 게임이다요\n전략이랑 RPG 요소가 섞인 축구 시뮬레이션이라네요"
- },
- "https://store.steampowered.com/app/4435490/": {
-  "heading": "Call of Duty Modern Warfare 4",
-  "comment": "북한이 한반도를 침공해서 전쟁이 터지는 내용의 콜 오브 듀티 신작이다요"
  },
  "https://store.steampowered.com/app/5246700/": {
   "heading": "Defilade",
@@ -2497,8 +2473,224 @@
   "heading": "새해 극장가 애니 4편 개봉",
   "comment": "1월에 한국, 일본, 미국 애니 4편이 줄줄이 극장에 걸린다요\n브레드이발소 극장판은 2027년 1월 21일에 개봉한대요"
  },
- "https://www.msn.com/ko-kr/entertainment/movies/%EA%B7%B9%EC%9E%A5%ED%8C%90-%EC%95%BD%EC%82%AC%EC%9D%98-%ED%98%BC%EC%9E%A3%EB%A7%90-%E6%97%A5-%EA%B0%9C%EB%B4%89-3%EC%9D%BC-%EB%A7%8C%EC%97%90-74%EB%A7%8C-%EA%B4%80%EA%B0%9D-%ED%9D%A5%ED%96%89-%EC%88%98%EC%9E%85-11%EC%96%B5%EC%97%94-%EB%8F%8C%ED%8C%8C/ar-AA2jyQf7": {
-  "heading": "극장판 약사의 혼잣말 일본 흥행",
-  "comment": "일본에서 개봉 3일 만에 74만 관객을 모았다요\n누적 흥행 수입이 11억엔을 넘었대요"
+ "https://www.fnnews.com/news/202612160942021774": {
+  "heading": "오예스 빅위시케이크",
+  "comment": "오예스를 키운 크기의 프리미엄 케이크 신제품이 나왔다요\n여러 개 쌓아 먹던 오예스를 한 개 케이크로 만든 스핀오프 제품이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.dailypop.kr/news/articleView.html?idxno=105853": {
+  "heading": "겨울 메뉴 출시 모음 기사",
+  "comment": "스타벅스, 이디야, 풀무원 등 여러 회사 신메뉴를 묶은 기사라 수동 검토용으로 남긴다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.straightnews.co.kr/news/articleView.html?idxno=317811": {
+  "heading": "GS25 할맥 시리즈 캔주류 2종",
+  "comment": "역전할머니맥주 인기 메뉴 2종이 캔으로 나왔다요\n살얼음파인애플맥주와 오렌지자몽하이볼 맛이고 16일과 23일에 나뉘어 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.asiae.co.kr/article/2026121608230606920": {
+  "heading": "이마트24 소주한잔 26도",
+  "comment": "이천 쌀 100%로 만든 증류식 소주가 편의점에 나온다요\n효소와 효모를 적용했고 인공 감미료는 넣지 않았으며 18일부터 판매래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.industrynews.co.kr/news/articleView.html?idxno=91587": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜과 피칸, 크림치즈를 넣은 파이 디저트가 나왔다요\n버거킹 겨울 시즌 디저트라 식사 외 간식으로 먹기 좋대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "http://www.biztribune.co.kr/news/articleView.html?idxno=364454": {
+  "heading": "플랜튜드 겨울 신메뉴 5종",
+  "comment": "제목과 본문의 회사명이 달라 수동 검토용으로 남긴다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.gpkorea.com/news/articleView.html?idxno=149701": {
+  "heading": "버거리 행오버버거",
+  "comment": "100% 소고기 패티에 해쉬브라운, 프라이드에그, 베이컨을 더한 버거가 나왔다요\n핫소스마요가 들어갔고 16일 전국 매장에 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.the-pr.co.kr/news/articleView.html?idxno=63776": {
+  "heading": "상쾌환 플러스",
+  "comment": "헛개나무열매를 1포당 250mg 넣은 숙취해소 환이 편의점에 나왔다요\n기존 상쾌환보다 핵심 원료 함량을 늘렸고 환 형태는 그대로래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.dt.co.kr/article/12100794": {
+  "heading": "아이스 브륄레 딸기맛",
+  "comment": "아이스 브륄레에 딸기맛이 더해진 겨울 신제품이 나왔다요\n16일 전국 GS25에서 출시되고 몰랑이 제품도 함께 나온대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_46SAvobj/": {
+  "heading": "귀멸의 칼날 빵 5종 (CU)",
+  "comment": "귀멸의 칼날 캐릭터 빵 5종이 12월 16일부터 순차 출시된다요\n초코회오리빵, 딸기샌드, 크림카스테라가 먼저이고 흑당소보로와 우유브레드는 12월 23일 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": "띠부씰 93종이 랜덤이라니 빵보다 씰이 더 궁금해지네요"
+  }
+ },
+ "https://www.instagram.com/p/DgynCisNJDY/": {
+  "heading": "세븐일레븐 계란후라이맛 감자칩",
+  "comment": "계란후라이 맛이 나는 감자칩이 세븐일레븐에 단독으로 나왔다요\n대만 여행 먹거리로 소개됐고 2,200원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_RBS1DQjJ/": {
+  "heading": "솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜과 피칸, 크림치즈를 넣은 바삭한 파이가 나왔다요\n크러스트가 바삭하고 단짠 맛이 강한 디저트래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhAM4ZIE7l6/": {
+  "heading": "GS25 한정선 생초코 헤이즐넛 찹쌀떡",
+  "comment": "생초코 필링이 든 쫀득한 찹쌀떡에 헤이즐넛을 더한 신상이 나왔다요\n가격은 3,900원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_4_cwvIsz/": {
+  "heading": "귀멸의 칼날 햄버거 2종 (CU)",
+  "comment": "불고기 패티 두 장에 치즈와 스테이크 소스를 넣은 햄버거 2종이 나왔다요\n눈꽃치즈와 스테이크 맛이고 12월 15일 출시, 각 3,800원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhAO5GZhcm4/": {
+  "heading": "CU 겹겹이초코찹쌀떡",
+  "comment": "찹쌀떡 시트 4겹 사이에 초코 가나슈와 아몬드를 넣은 디저트가 나온다요\n겉은 초콜릿 코팅으로 바삭하고 12월 17일 출시, 4,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "초코 찹쌀떡 유행이 편의점까지 왔네요"
+  }
+ },
+ "https://www.instagram.com/reel/DhABHKkPXS5/": {
+  "heading": "마루데아오링고 청사과맛 젤리",
+  "comment": "청사과맛 젤리가 세븐일레븐에 돌아왔다요\n전자레인지에 3초 데우면 사르르 부드러워진다고 하고 3,300원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_X4QZB8Ey/": {
+  "heading": "공차 브리또 3종",
+  "comment": "양념 치킨, 간장 불고기, 트러플 베이컨 맛 브리또가 나왔다요\n12월 16일부터 공차에서 판매되고 한 끼 대용으로 든든하대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/Dg_X9Ysk-js/": {
+  "heading": "설빙 말랑찰떡생딸기설빙",
+  "comment": "복주머니 모양 딸기 찹쌀떡에 생딸기를 넣은 신메뉴가 나왔다요\n말랑쫀득한 찹쌀떡 속에 상큼달달한 생딸기가 들어간 겨울 메뉴래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_y4TiB1W9/": {
+  "heading": "길리안 헤이즐넛 프랄린 쉐이크",
+  "comment": "헤이즐넛 프랄린 아이스크림을 넣은 쉐이크가 나왔다요\n초콜릿 드리즐을 더해 마지막 한 모금까지 진하게 즐길 수 있대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/DhAH-GshEVn/": {
+  "heading": "농심 삼계탕라면",
+  "comment": "인삼 풍미 닭육수와 쫄깃한 쌀 면발의 삼계탕라면이 봉지면으로 나왔다요\n남은 국물에 밥, 계란, 참기름, 깨를 넣어 삼계탕라죽으로 먹을 수 있대요",
+  "food": {
+   "priority": 3,
+   "aside": "사발면이 봉지로 돌아오더니 죽까지 노리는 거네요"
+  }
+ },
+ "https://www.instagram.com/p/DhAR4qWPMvN/": {
+  "heading": "CU 피스타치오·라즈베리 머랭롤 출시",
+  "comment": "피스타치오 크림과 카다이프를 넣은 머랭롤이 나온다요\n피스타치오 외에 요거트크림과 라즈베리잼을 넣은 라즈베리 머랭롤도 12/23에 나온다요 4,900원",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.beyondpost.co.kr/view.php?ud=20261216085906780746a9e4dd7f_30": {
+  "heading": "컴포즈커피 크루아상",
+  "comment": "버터 풍미를 살린 27겹 페이스트리 크루아상이 나왔다요\n겹겹이 쌓은 반죽으로 결을 살려 바삭한 식감이 특징이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612160820206788": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜과 피칸을 넣은 파이로얄 버거가 나왔다요\n달콤짭조름한 카라멜 맛에 피칸의 고소함이 더해졌대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newstnt.com/news/articleView.html?idxno=734411": {
+  "heading": "또래오래 추억의 통닭(반마리)",
+  "comment": "반마리 용량으로 나온 추억의 통닭 신메뉴라네요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/%EA%B8%88%EB%94%B8%EA%B8%B0-%EC%98%A4%EB%AA%85-%EB%B2%97%EC%9E%90-%EC%8B%A0%EB%A9%94%EB%89%B4-%EC%8F%9F%EC%95%84%EC%A1%8C%EB%8B%A4-%EC%84%A4%EB%B9%99-%ED%8F%B4%EB%B0%94%EC%85%8B-%EB%82%A8%EC%96%91%EC%9C%A0%EC%97%85-%EA%B2%A8%EC%9A%B8-%EB%94%B8%EA%B8%B0-%ED%8A%B9%EC%88%98-%EA%B3%B5%EB%9E%B5-ss%EC%9C%A0%ED%86%B5/ar-AA2jD5rC": {
+  "heading": "설빙·폴바셋·남양유업 겨울 딸기 신메뉴 모음",
+  "comment": "여러 회사의 딸기 신메뉴를 묶은 기사라 수동 검토가 필요하다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.nanumy.co.kr/news/articleView.html?idxno=4012395": {
+  "heading": "공차 브리또 신메뉴 3종",
+  "comment": "밀크티 브랜드 공차에서 브리또 신메뉴 3종이 나왔다요\n식사 대용으로 먹을 수 있는 간편식이라 음료와 함께 고르기 좋대요",
+  "food": {
+   "priority": 2,
+   "aside": "밀크티에 브리또, 의외로 괜찮은 조합일지도?"
+  }
+ },
+ "https://game.donga.com/125518/": {
+  "heading": "소울시프트 리:본",
+  "comment": "플레이링스가 만든 신작 게임이 나왔다요\n남자 주인공이 여대생이 돼서 동료들이랑 몬스터랑 싸우는 롤플레잉이다요"
+ },
+ "https://store.steampowered.com/app/4967630/#w2026-12-14": {
+  "heading": "Starfall Samurai",
+  "comment": "마우스 드래그로 방향 잡고 손 떼서 베는 인크리멘털 액션 게임이다요\n소행성 부수면서 검술을 키우는 재미가 있다네요"
+ },
+ "https://www.yhtoday.co.kr/news/articleView.html?idxno=79593": {
+  "heading": "드래곤 플라이트 키우기",
+  "comment": "카카오게임즈가 퍼블리싱 계약한 신작 모바일 게임이 나왔다요\n슈팅 게임 드래곤 플라이트를 방치형 수집 장르로 바꾼 거라네요"
  }
 }
