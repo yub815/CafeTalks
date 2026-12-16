@@ -52,12 +52,31 @@ textarea{min-height:100px}
 .preview img{max-width:100%}
 .linkbtn{background:none;border:0;color:var(--muted);cursor:pointer;font-size:13px;padding:0;text-decoration:underline}
 @media (max-width:700px){.card{grid-template-columns:24px 1fr}.pic{grid-column:2}.pic img{width:100%;height:auto}.thumbs.big img,.thumbs.big video{width:calc(50vw - 40px);height:auto;aspect-ratio:4/3}}
+#food{background:linear-gradient(135deg,#183328,#18221e 70%);border:1px solid #335745;padding:20px;border-radius:14px;margin-bottom:22px}
+.food-head,.food-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.food-head{justify-content:space-between;color:#71e8a7}
+.food-actions label{font-size:14px;color:#e0ede5;cursor:pointer}
+.food-actions select{background:#0e1b14;color:inherit;border:1px solid #486352;border-radius:6px;padding:6px}
+.food-actions input{accent-color:var(--accent);vertical-align:middle}
+#food h2{font-size:clamp(18px,2.5vw,24px);margin:12px 0 18px;line-height:1.4;word-break:keep-all}
+#food .meta,#food .linkbtn{color:#b4c8bd}
+#food .g{border-color:#526b5e}
+.food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(232px,100%),1fr));gap:8px;margin-bottom:18px}
+.food-item{display:flex;align-items:center;background:#101b16;border-radius:8px;gap:9px;overflow:hidden}
+.food-item img{width:58px;height:58px;object-fit:cover}
+.food-item a{flex:1;color:#edf4f0;font-size:14px;text-decoration:none;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
+.food-item a:hover{text-decoration:underline}
+.food-item button{background:none;border:0;color:#aec1b6;font-size:21px;padding:10px;cursor:pointer}
+.food-item button:hover{color:#fff;background:#3a4b42}
+.card>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){#food{padding:14px}.food-item img{width:44px;height:44px}.food-actions{gap:8px}.food-actions button{flex-grow:1}}
 </style>
 </head>
 <body>
 <header><b>주간 게시글 도우미</b><span id="tabs"></span><span class="upd" id="upd"></span></header>
 <main id="main"><div class="empty">불러오는 중...</div></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="food.js"></script>
 <script>
 const STEAM_PROXY = 'https://steam-search.yub815.workers.dev';  // 스팀 전체 검색용 Cloudflare Worker 주소 (worker/steam-search.js)
 const $ = s => document.querySelector(s);
@@ -111,9 +130,15 @@ async function init(){
   const cats = [...Object.keys(DATA.categories), ...((DATA.items||[]).some(it => it.category === '유머') ? ['유머'] : [])];
   if(!cats.includes(sessionStorage.getItem('wc_cat'))) try{sessionStorage.removeItem('wc_cat')}catch(_){}
   CAT = sessionStorage.getItem('wc_cat') || cats[0];
+  const openFood = location.hash === '#food-draft' && cats.includes('신상');
+  if(openFood) CAT = '신상';
   $('#tabs').innerHTML = cats.map(c => `<button class="tab" data-c="${esc(c)}">${esc(c)}</button>`).join(' ');
   $('#tabs').onclick = e => { const c = e.target.dataset.c; if(c){ CAT = c; try{sessionStorage.setItem('wc_cat', c)}catch(_){}; renderList(); } };
   renderList();
+  if(openFood && $('#foodOpen')){
+    history.replaceState(null, '', location.pathname + location.search);
+    $('#foodOpen').click();
+  }
 }
 
 // 애니 평점 순위: 몇 위까지 보여줄지 (브라우저에 기억)
@@ -143,6 +168,66 @@ function keepState(){
   return st;
 }
 let LIST_STATE = null;
+// 주차별 추천에서 뺀 제품은 이번 방문에만 제외한다. 목록에서 숨기는 것과는 별개다.
+const foodSkips = new Map();
+let foodLimit = 17, foodAsides = true, foodDetailed = false;
+const foodHistory = new Map();
+function rememberFood(week, name){
+  if(!week || !name) return;
+  if(!foodHistory.has(week)) foodHistory.set(week, new Set());
+  foodHistory.get(week).add(name);
+}
+for(const entry of load('wc_food_history')){
+  if(typeof entry === 'string') rememberFood(...entry.split('|'));
+}
+function renderFood(){
+  const panel = $('#food');
+  if(!panel) return;
+  if(!foodSkips.has(WEEK)) foodSkips.set(WEEK, new Set());
+  const skips = foodSkips.get(WEEK);
+  const candidates = rows().filter(it => !USED.has(it.id));
+  const {order, leads} = FoodDesk.select(candidates, skips, foodLimit, foodHistory);
+  const repeats = candidates.filter(it => FoodDesk.repeated(it, foodHistory));
+  const headline = FoodDesk.title(leads, weekName(WEEK), foodDetailed);
+  const count = order.length;
+  const controls = `<div class="food-actions">
+    <label>최대 <select id="foodLimit">${[6, 8, 12, 14, 16, 17, 20, 24].map(n =>
+      `<option value="${n}" ${n===foodLimit?'selected':''}>${n}개</option>`).join('')}</select></label>
+    <label><input type="checkbox" id="foodDetailed" ${foodDetailed?'checked':''}> 제목에 제품명 넣기</label>
+    <label><input type="checkbox" id="foodAsides" ${foodAsides?'checked':''}> 한마디 포함</label>
+    ${skips.size ? `<button class="linkbtn" id="foodReset">뺀 제품 ${skips.size}개 복원</button>` : ''}
+  </div>`;
+  panel.innerHTML = `<div class="food-head"><strong>${weekName(WEEK)} 신상 식품 초안</strong>${controls}</div>
+    ${count ? `<h2>${esc(headline)}</h2>
+      <div class="food-grid">${order.map(it => `<div class="food-item">
+        <img src="${esc(it.images[0])}" alt="">
+        <a href="${esc(it.url)}" target="_blank" rel="noopener" title="원문 보기 · ${esc(it.heading)}">${esc(it.heading)}</a>
+        <button data-skip="${esc(it.id)}" aria-label="${esc(it.heading)} 빼기" title="초안에서 빼기">×</button>
+      </div>`).join('')}</div>
+      <div class="food-actions">
+        <button class="b" id="foodOpen">${count}개로 쓴 초안 보기</button>
+        <button class="g" id="foodPick">목록에서 추천 제품만 체크</button>
+        <span class="meta">제품을 빼면 다음 후보가 채워져요. 제품명을 누르면 원문이 열려요.</span>
+      </div>` : '<p>자동으로 넣을 제품이 없어요. 아래 목록에서 직접 고를 수 있어요.</p>'}`;
+  if(repeats.length) panel.insertAdjacentHTML('beforeend', `<details class="meta" style="margin-top:12px"><summary style="cursor:pointer">앞선 주와 겹쳐 뺀 제품 ${repeats.length}개</summary>
+    ${repeats.map(it => `<div>${weekName(FoodDesk.repeated(it,foodHistory))} · ${esc(it.heading)}</div>`).join('')}</details>`);
+  $('#foodDetailed').onchange = e => { foodDetailed = e.target.checked; renderFood(); };
+  $('#foodLimit').onchange = e => { foodLimit = +e.target.value; renderFood(); };
+  $('#foodAsides').onchange = e => { foodAsides = e.target.checked; };
+  if($('#foodReset')) $('#foodReset').onclick = () => { skips.clear(); renderFood(); };
+  panel.querySelectorAll('[data-skip]').forEach(b => b.onclick = () => { skips.add(b.dataset.skip); renderFood(); });
+  if(!count) return;
+  const ids = order.map(it => it.id);
+  $('#foodPick').onclick = () => {
+    document.querySelectorAll('.pick').forEach(c => { c.checked = ids.includes(c.value); c.onchange(); });
+    $('#foodPick').textContent = count + '개 체크 완료';
+  };
+  $('#foodOpen').onclick = () => {
+    const edited = leads.map(it => ({heading: $('#h' + it.id).value.trim() || it.heading}));
+    buildRoundup({ids, title: FoodDesk.title(edited, weekName(WEEK), foodDetailed)});
+  };
+}
+
 function renderList(){
   if(document.querySelector('.card')) LIST_STATE = keepState();
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.c === CAT));
@@ -150,7 +235,8 @@ function renderList(){
   const weeks = [...new Set([THIS_WEEK, ...DATA.items.map(it => it.week).filter(Boolean)])].sort().reverse();
   const list = rows(), roundup = CAT !== '유머';
   let h = `<div class="bar weeks">` + weeks.map(wk => `<button class="${wk === WEEK ? 'b' : 'g'}" data-week="${wk}">${weekName(wk)}${wk === THIS_WEEK ? ' (이번 주)' : ''}</button>`).join('') + `</div>`;
-  h += `<div class="bar"><span class="meta">${list.length}개 · 점수 높은 순${SHOW_USED ? '' : ' (이미 쓴 것 숨김)'}</span>
+  if(CAT === '신상' && list.length) h += '<section id="food" aria-label="자동 초안"></section>';
+  h += `<div class="bar"><span class="meta" id="rowCount">${list.length}개 · 점수 높은 순${SHOW_USED ? '' : ' (이미 쓴 것 숨김)'}</span>
     <button class="g" id="toggleUsed">${SHOW_USED ? '쓴 것 숨기기' : '쓴 것도 보기'}</button>`;
   if(roundup) h += `<button class="b" id="buildTop">체크한 것으로 글 만들기</button>`;
   h += `</div>`;
@@ -216,6 +302,7 @@ function renderList(){
     Object.entries(st.text).forEach(([k, v]) => { const el = $('#' + k); if(el && v !== '코멘트 쓰는 중...') el.value = v; });
   }
   document.querySelectorAll('.pick:checked').forEach(c => c.closest('.card').classList.add('sel'));
+  renderFood();
   if($('#gq')) setupGameAdd();
   document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { CUSTOM = CUSTOM.filter(x => x.id !== b.dataset.del); saveCustom(); renderList(); });
   document.querySelectorAll('[data-week]').forEach(b => b.onclick = () => { WEEK = b.dataset.week; renderList(); });
@@ -225,9 +312,11 @@ function renderList(){
     if(getSelection().toString()) return;
     const c = card.querySelector('.pick'); c.checked = !c.checked; c.onchange();
   }));
-  document.querySelectorAll('[data-hide]').forEach(b => b.onclick = () => { HIDDEN.add(b.dataset.hide); save('wc_hidden', HIDDEN); $('#c' + b.dataset.hide).remove(); });
+  document.querySelectorAll('[data-hide]').forEach(b => b.onclick = () => { HIDDEN.add(b.dataset.hide); save('wc_hidden', HIDDEN); $('#c' + b.dataset.hide).remove();
+    $('#rowCount').textContent = $('#rowCount').textContent.replace(/^\d+/, rows().length);
+    renderFood(); });
   document.querySelectorAll('[data-humor]').forEach(b => b.onclick = () => buildHumor(b.dataset.humor));
-  ['#buildTop', '#buildBottom'].forEach(s => { const b = $(s); if(b) b.onclick = buildRoundup; });
+  ['#buildTop', '#buildBottom'].forEach(s => { const b = $(s); if(b) b.onclick = () => buildRoundup(); });
 }
 
 const byId = id => allItems().find(x => x.id === id);
@@ -244,14 +333,16 @@ function imgTag(src){
   return `<p style="text-align:center"><img src="${esc(abs(src))}" style="max-width:100%;width:640px"></p>`;
 }
 
-function buildRoundup(){
-  const ids = [...document.querySelectorAll('.pick:checked')].map(c => c.value);
+function buildRoundup(draft){
+  const ids = draft?.ids || [...document.querySelectorAll('.pick:checked')].map(c => c.value);
   if(!ids.length){ alertMsg('넣을 항목을 체크해 주세요.'); return; }
   const conf = DATA.categories[CAT];
   const [m, w] = weekLabel(new Date(WEEK + 'T12:00:00'));
   // 월간 애니 평점은 순위를 낸 달로 제목을 씀 (주소 끝 #m2026-10)
   const mm = (byId(ids[0]).url.match(/#m\d{4}-(\d{2})$/) || [])[1];
-  const title = conf.title.replace('{month}', mm ? +mm : m).replace('{week}', w);
+  const title = draft?.title || (CAT === '신상'
+    ? FoodDesk.title(ids.slice(0,2).map(id => ({heading: $('#h'+id).value})), weekName(WEEK), foodDetailed)
+    : conf.title.replace('{month}', mm ? +mm : m).replace('{week}', w));
   const parts = conf.intro ? [linesHtml(conf.intro), '<p>&nbsp;</p>'] : [];
   const files = [];
   const shown = new Set();
@@ -266,7 +357,9 @@ function buildRoundup(){
     }
     const chosen = [...document.querySelectorAll('.img' + id + ':checked')].map(c => it.images[+c.value]);
     const imgs = chosen.length ? chosen : it.images.slice(0, 1);
-    let heading = $('#h' + id).value; const comment = $('#t' + id).value;
+    let heading = $('#h' + id).value;
+    let comment = $('#t' + id).value;
+    if(CAT === '신상' && comment === it.comment) comment = FoodDesk.compose(it, foodAsides);
     if(isRank(it)) heading = (++rankNo) + '위 ' + heading.replace(/^\d+위\s*/, '');
     if(conf.style === 'numbered'){
       parts.push(`<p><b>${k + 1}. ${esc(heading)}</b></p><p><a href="${esc(it.url)}">${esc(it.url)}</a></p>`);
@@ -274,14 +367,19 @@ function buildRoundup(){
       parts.push(`<p style="text-align:center"><b><i><span style="font-size:16px">${esc(heading)}</span></i></b></p>`);
     }
     imgs.forEach(s => { parts.push(imgTag(s)); files.push(s); });
-    parts.push(comment.trim() ? linesHtml(comment) : '', '<p>&nbsp;</p><p>&nbsp;</p>');
+    if(CAT === '신상'){
+      if(comment.trim()) parts.push('<p style="font-size:15px;line-height:1.8;text-align:left">' + esc(comment.trim()).split('\n').join('<br>') + '</p>');
+      parts.push('<p>&nbsp;</p>');
+    }else{
+      parts.push(comment.trim() ? linesHtml(comment) : '', '<p>&nbsp;</p><p>&nbsp;</p>');
+    }
   });
   if(conf.outro){  // 애니 평점: 끝에 최고 평점 에피소드 TOP 3 (글자만)
     const [head, ...rest] = conf.outro.split('\n');
     parts.push(`<p style="text-align:center"><b><span style="font-size:19px">${esc(head)}</span></b></p><p style="text-align:center">(IMDb 회차 평점 기준)</p>`
       + rest.map(l => `<p style="text-align:center">${esc(l)}</p>`).join(''));
   }
-  showPreview(title, parts.join(''), files, ids);
+  showPreview(title, parts.join(''), files, ids, !!draft);
   prepareGifs();
 }
 
@@ -317,14 +415,27 @@ function buildHumor(id){
 
 let LIST_Y = 0, PENDING_IDS = [];
 // 미리보기만 보고 돌아오면 '사용함'으로 안 바뀜. 복사하거나 사진을 받을 때만 표시
-function markUsed(){ PENDING_IDS.forEach(i => USED.add(i)); save('wc_used', USED); }
+function markUsed(){
+  const history = load('wc_food_history');
+  for(const id of PENDING_IDS){
+    USED.add(id);
+    const it = byId(id);
+    if(it?.category !== '신상') continue;
+    const name = FoodDesk.productKey(it.heading);
+    rememberFood(it.week, name);
+    history.add(it.week+'|'+name);
+  }
+  save('wc_used', USED);
+  save('wc_food_history',history);
+}
 function backToList(){ renderList(); window.scrollTo(0, LIST_Y); }
 window.addEventListener('popstate', () => { if($('#post')) backToList(); });
 
-function showPreview(title, body, files, ids){
+function showPreview(title, body, files, ids, autoFood=false){
+  if(document.querySelector('.card')) LIST_STATE = keepState();
   PENDING_IDS = ids;
   LIST_Y = window.scrollY;
-  history.pushState({preview: true}, '');
+  history.pushState({preview: true}, '', autoFood ? '#food-draft' : location.href);
   $('#main').innerHTML = `
     <div class="bar">
       <button class="b" id="copyPost">📋 전체 복사 (글+사진)</button>
@@ -349,6 +460,14 @@ function showPreview(title, body, files, ids){
 // 카페 에디터에 붙였을 때 글씨가 흐리게(사이트 글자색) 나오지 않게, 모든 글에 검은색을 직접 넣음
 function cafeClone(src){
   const el = src.cloneNode(true);
+  // 개발용 주소는 다른 기기에서 볼 수 없으므로 공개된 수집 사진만 Pages 주소로 바꾼다.
+  if(['localhost','127.0.0.1'].includes(location.hostname)){
+    el.querySelectorAll('img').forEach(img => {
+      const u = new URL(img.src, location.href);
+      if(u.origin === location.origin && /^\/img\/[a-f0-9]{16}\.(jpg|jpeg|png|webp|gif)$/i.test(u.pathname))
+        img.src = 'https://yub815.github.io/CafeTalks' + u.pathname;
+    });
+  }
   el.querySelectorAll('p, span, b, i, div, font').forEach(n => {
     const m = (n.style.color || '').match(/\d+/g);
     // 색이 없거나 밝은 색(어두운 화면에서 쓰던 글자색)이면 검은색으로. 출처 같은 회색은 그대로
@@ -358,19 +477,29 @@ function cafeClone(src){
   return el;
 }
 
+// 화면 밖 복제본의 innerText는 문단 경계를 잃으므로 렌더링한 상태에서 읽는다.
+function plainPost(el){
+  el.style.cssText = 'position:fixed;left:-9999px;top:0';
+  el.removeAttribute('id');
+  el.removeAttribute('contenteditable');
+  document.body.appendChild(el);
+  try{ return el.innerText; } finally{ el.remove(); }
+}
 async function copyPost(){
   const el = cafeClone($('#post'));
   try{
     await navigator.clipboard.write([new ClipboardItem({
       'text/html': new Blob([el.innerHTML], {type: 'text/html'}),
-      'text/plain': new Blob([el.innerText], {type: 'text/plain'})})]);
+      'text/plain': new Blob([plainPost(el)], {type: 'text/plain'})})]);
   }catch(e){
     const box = document.createElement('div');
     box.style.cssText = 'position:fixed;left:-9999px;top:0;background:#fff;color:#000';
     box.innerHTML = el.innerHTML; document.body.appendChild(box);
     const r = document.createRange(); r.selectNodeContents(box);
-    const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); s.removeAllRanges();
-    box.remove();
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    let copied = false;
+    try{ copied = document.execCommand('copy'); }finally{ s.removeAllRanges(); box.remove(); }
+    if(!copied){ flash('복사 권한을 확인해 주세요.'); return; }
   }
   markUsed();
   flash('복사됐어요! 카페 본문에 Ctrl+V');
@@ -381,12 +510,12 @@ async function copyTextOnly(){
   const el = cafeClone($('#post'));
   let n = 0;
   el.querySelectorAll('img, video').forEach(m => { n++; m.replaceWith(document.createTextNode('[사진 ' + String(n).padStart(2, '0') + ']')); });
-  const html = el.innerHTML;
+  const html = el.innerHTML, plain = plainPost(el);
   try{
     await navigator.clipboard.write([new ClipboardItem({
       'text/html': new Blob([html], {type: 'text/html'}),
-      'text/plain': new Blob([el.innerText], {type: 'text/plain'})})]);
-  }catch(e){ await navigator.clipboard.writeText(el.innerText); }
+      'text/plain': new Blob([plain], {type: 'text/plain'})})]);
+  }catch(e){ await navigator.clipboard.writeText(plain); }
   markUsed();
   flash('글만 복사됐어요 (사진 ' + n + '장 자리 표시)');
 }
@@ -524,11 +653,10 @@ async function mp4ToGif(blob){
 }
 
 async function downloadZip(files, title){
-  markUsed();
   flash('사진 모으는 중...');
   const zip = new JSZip();
   let n = 0;
-  for(const f of files){
+  for(const [index,f] of files.entries()){
     try{
       const steamVid = /steamstatic\.com\/.*\.mp4$/.test(f);
       if(steamVid && !PROXY) continue;
@@ -536,16 +664,18 @@ async function downloadZip(files, title){
       let b = await r.blob();
       if(steamVid){ flash('움짤을 GIF로 바꾸는 중... (' + (n + 1) + '번째)'); b = await mp4ToGif(b); }
       const ext = ({'image/png': '.png', 'image/gif': '.gif', 'image/webp': '.webp', 'video/mp4': '.mp4'})[b.type] || '.jpg';
-      n++; zip.file(String(n).padStart(2, '0') + ext, b);
+      n++; zip.file(String(index + 1).padStart(2, '0') + ext, b);
     }catch(e){ /* 다른 사이트 사진은 막혀 있으면 건너뜀 */ }
   }
+  if(!n){ flash('받을 수 있는 사진이 없어요.'); return; }
   const blob = await zip.generateAsync({type: 'blob'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
   a.download = (title || '사진').replace(/[\\/:*?"<>|]/g, '').slice(0, 40) + '.zip';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-  flash(n + '장 받기 완료');
+  if(n === files.length) markUsed();
+  flash(n === files.length ? n + '장 받기 완료' : files.length + '장 중 ' + n + '장만 받았어요. 빠진 번호를 확인해 주세요.');
 }
 
 function flash(t){ const m = $('#msg'); if(m){ m.textContent = t; clearTimeout(flash.t); flash.t = setTimeout(() => m.textContent = '', 3000); } }

@@ -306,10 +306,15 @@ def export() -> None:
             it["comment"] = (it.get("summary") or "") if it["source"] == "IMDb 작품 평점" else ""
             continue
         w = cache.get(it["url"])
+        if not w and it["category"] == "신상":
+            # API 실패 시 원문 요약은 수동 검토용으로만 둔다. 다음 수집에서 재시도한다.
+            it["food"] = {"priority": 0, "aside": ""}
         if w and it["category"] != "유머":
             if not it["source"].startswith("IMDb"):  # 평점 회차는 "★9.9 제목 N화" 그대로
                 it["heading"] = w["heading"] or it["heading"]
             it["comment"] = w["comment"]
+            if it["category"] == "신상" and "food" in w:
+                it["food"] = w["food"]
     keep_urls = {it["url"] for it in out if it["category"] != "유머"}
     cache = {u: w for u, w in cache.items() if u in keep_urls}
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")

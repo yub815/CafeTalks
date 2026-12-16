@@ -3,7 +3,7 @@
   "days": 7,
   "categories": {
     "신상": {
-      "title": "[금주의 신상] {month}월 {week}주 차 식음료 주요 신제품 정보",
+      "title": "[금주의 신상] {month}월 {week}주차",
       "intro": "",
       "news_queries": [
         "신메뉴 출시",

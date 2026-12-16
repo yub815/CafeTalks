@@ -2069,35 +2069,68 @@
  },
  "https://www.iworldtoday.com/news/articleView.html?idxno=426010": {
   "heading": "파파존스 필리치즈 스테이크 피자",
-  "comment": "파파존스에 필리치즈 스테이크 피자 신메뉴가 나왔다요\n1월 24일까지 최대 1만 원 할인 행사한대요"
+  "comment": "파파존스에서 필리치즈 스테이크 피자가 나왔다요\n1월 24일까지 크기에 따라 최대 만원 할인한대요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg6cBcahS3y/": {
   "heading": "CU 딸기 말차 그릭크래커 2종",
-  "comment": "그릭요거트랑 같이 먹는 딸기랑 말차 그릭크래커 2종이 나왔다요\n딸기는 동결건조 딸기 맛, 말차는 제주산 말차 맛이래요"
+  "comment": "그릭요거트에 참크래커를 곁들인 신상이 나왔다요\n동결건조 딸기랑 제주 말차 2종이래용",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg6yqqrBET-/": {
   "heading": "배스킨라빈스 길리안 헤이즐넛 프랄린",
-  "comment": "배스킨라빈스에 길리안 헤이즐넛 프랄린 신메뉴가 나왔다요\n진한 초콜릿에 고소한 헤이즐넛 프랄린이 더해졌대요"
+  "comment": "길리안 초콜릿이랑 헤이즐넛 프랄린을 같이 넣은 아이스크림이래요",
+  "food": {
+   "priority": 1,
+   "aside": "",
+   "previousWeek": "2026-11-23"
+  }
  },
  "https://www.instagram.com/p/Dg6yksJtOfv/": {
   "heading": "세븐일레븐 하정우 마키키 와인",
-  "comment": "세븐일레븐에 하정우 마키키 와인 두 종이 나왔다요\n2병 이상 사면 병당 1000원씩 할인된대요"
+  "comment": "세븐일레븐에서 하정우랑 같이 만든 마키키 와인 두 종류를 판대요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg6OSg8xdLU/": {
   "heading": "이마트24 바리스타룰스 오르조 블랙",
-  "comment": "카페인 없이 커피 풍미를 내는 오르조 블랙이 이마트24에 나왔다요\n1월 31일까지 1+1 행사한대요"
+  "comment": "커피 맛이 나는 무카페인 음료 오르조 블랙이 나왔다요\n이마트24에서 1월 31일까지 1+1이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg7CbjTETH4/": {
   "heading": "요월 홀리데이 디저트",
-  "comment": "겹겹이 찹쌀떡이랑 생딸기 트리 케이크 등 요월 홀리데이 디저트가 나왔다요\n12월 15일 출시고 트리 케이크는 30% 할인이래요"
+  "comment": "겹겹이 찹쌀떡이랑 생딸기 트리 케이크가 나왔다요\n찹쌀떡은 초코맛이랑 두바이맛 두 가지래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.etoday.co.kr/news/view/2660305": {
   "heading": "렉서스 뉴 RZ 500e",
-  "comment": "렉서스 전기 SUV 뉴 RZ 500e가 국내에 나왔다요\n가격은 8240만원이래요"
+  "comment": "렉서스 전기 SUV 뉴 RZ 500e가 국내에 나왔다요\n가격은 8240만원이래요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.sidae.com/article/2026121413331397650": {
   "heading": "삼양식품 중국 자싱공장",
-  "comment": "삼양식품 중국 저장성 자싱공장 소식이 나왔다요\n내년 1월에 준공돼서 생산능력이 크게 늘어난대요"
+  "comment": "삼양식품 중국 저장성 자싱공장 소식이 나왔다요\n내년 1월에 준공돼서 생산능력이 크게 늘어난대요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://store.steampowered.com/app/648800/#w2026-12-07": {
   "heading": "Raft",
@@ -2129,43 +2162,83 @@
  },
  "https://www.instagram.com/p/Dg9bXpSmYcX/": {
   "heading": "스타벅스 리치 밀크 카페 라떼",
-  "comment": "스타벅스에 리치 밀크 카페 라떼가 새로 나왔다요\n12월 17일에 출시된대요"
+  "comment": "바닐라 향을 더한 리치 밀크 카페 라떼가 나온다요\n12월 17일 출시래용",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/reel/Dg8zLXbnuPN/": {
   "heading": "공차 브리또 3종",
-  "comment": "공차에서 브리또 3종이 새로 나왔다요\n간장 불고기, 트러플 베이컨, 양념 치킨 맛이래요"
+  "comment": "공차에서 16일부터 브리또도 판다요\n간장 불고기, 트러플 베이컨, 양념 치킨 3종이래용",
+  "food": {
+   "priority": 3,
+   "aside": "여기도 펄 추가 되나요"
+  }
  },
  "https://www.instagram.com/reel/Dg8lZyovBfR/": {
-  "heading": "롯데 생초코파이 딸기맛",
-  "comment": "겨울 신상으로 생초코파이 딸기맛이 나왔다요\n화이트초코 코팅에 딸기크림이 들어갔다네요"
+  "heading": "세븐일레븐 생초코파이 딸기맛",
+  "comment": "세븐일레븐 생초코파이에 딸기맛이 추가됐다요\n딸기크림에 화이트초코를 입힌 겨울 한정이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg9iQceTjTh/": {
   "heading": "GS25 모리나가 파리파리샌드",
-  "comment": "일본 디저트 모리나가 파리파리샌드가 GS25에 들어왔다요\n12월 17일 출시 예정이래요"
+  "comment": "비스킷 사이에 바닐라 아이스크림이랑 초콜릿을 층층이 넣은 샌드가 나온다요\n17일 출시 예정이고 가격은 4,000원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg86emyhPha/": {
   "heading": "KFC 닥터 둠 징거",
-  "comment": "KFC에 블랙 브리오슈 번 징거 신메뉴가 나왔다요\n그린 할라피뇨 소스랑 블랙 바베큐 소스가 들어갔대요"
+  "comment": "KFC에서 어벤져스랑 콜라보한 닥터 둠 징거가 나왔다요\n검은색 빵에 초록색 할라피뇨 소스랑 블랙 바베큐 소스가 들어갔대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg9kiNyBbZm/": {
   "heading": "GS25 몰랑이 아이스브륄레 딸기맛",
-  "comment": "설탕 코팅을 깨면 딸기 아이스크림이 나오는 아이스브륄레가 나왔다요\n몰랑이 씰 10종 중 1종이 랜덤으로 들어있대요"
+  "comment": "설탕 코팅을 숟가락으로 깨먹는 딸기 아이스크림이 나왔다요\n몰랑이 씰 10종 중에 하나가 랜덤으로 들어있대요",
+  "food": {
+   "priority": 3,
+   "aside": "깨는게 제일 재밌을듯"
+  }
  },
  "https://www.instagram.com/p/Dg9a5nVBQwD/": {
   "heading": "CU 유린기마라제육 더블 정식",
-  "comment": "유린기치킨이랑 마라제육을 한 번에 먹는 더블 정식이 나왔다요\n5,600원이래요"
+  "comment": "유린기치킨이랑 마라제육이 같이 들어간 도시락이 나왔다요\nCU에서만 팔고 가격은 5,600원이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg9qDc6MPjD/": {
-  "heading": "CU 405 마블시나몬메이플크림빵",
-  "comment": "시나몬 필링에 메이플 크림을 더한 크림빵이 나왔다요\n3,200원이고 12월 17일 출시래요"
+  "heading": "CU 405 마블 시나몬 메이플 크림빵",
+  "comment": "시나몬 필링이랑 메이플 크림을 넣은 크림빵이 나온다요\n3,200원에 12/17 출시 예정이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094248": {
   "heading": "노브랜드 버거 트리플 맥앤치즈",
-  "comment": "체다, 화이트, 그라나파다노 치즈를 다 넣은 맥앤치즈 버거가 나왔다요\n단품 5,700원, 세트 7,700원이래요"
+  "comment": "기존 맥앤치즈 버거에 매콤한 맛을 더한 신메뉴가 나왔다요\n단품 5,700원 세트 7,700원이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.newswhoplus.com/news/articleView.html?idxno=76897": {
   "heading": "세븐일레븐 하정우 마키키 와인 팝업",
-  "comment": "성수동에 세븐일레븐 하정우 콜라보 마키키 와인 팝업스토어가 생겼다요\n연말 홈파티나 선물용으로 좋대요"
+  "comment": "성수동에 세븐일레븐 하정우 콜라보 마키키 와인 팝업스토어가 생겼다요\n연말 홈파티나 선물용으로 좋대요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.nextdaily.co.kr/news/articleView.html?idxno=255752": {
   "heading": "해태 윈터 체크인 세계 겨울의 맛 3종",
@@ -2260,60 +2333,117 @@
   "comment": "CU에서 1만원대 자체 와인 2종이 나왔다요\n와인 브랜드 음mmm! 신제품이래요"
  },
  "https://www.mk.co.kr/news/business/12234533": {
-  "heading": "세븐일레븐 대만 일본 먹거리 3종",
-  "comment": "세븐일레븐에서 대만이랑 일본 인기 먹거리 3종이 나왔다요\n계란후라이맛감자칩이랑 치로루초코딸기모찌 등이래요"
+  "heading": "세븐일레븐 계란후라이맛 감자칩 외 2종",
+  "comment": "대만에서 계란후라이맛 감자칩이 들어왔다요\n일본 청사과 젤리랑 치로루초코 딸기모찌도 같이 들어왔대용",
+  "food": {
+   "priority": 3,
+   "aside": "계란도 아니고 후라이맛은 어케 낸거지"
+  }
  },
  "https://www.sisunnews.co.kr/news/articleView.html?idxno=251560": {
   "heading": "이마트24 설향 딸기 디저트",
-  "comment": "이마트24에서 설향 딸기 활용 디저트가 나왔다요\n딸기크림카스테라 등 5종을 순서대로 낸대요"
+  "comment": "이마트24에서 설향 딸기 활용 디저트가 나왔다요\n딸기크림카스테라 등 5종을 순서대로 낸대요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.edaily.co.kr/News/Read?newsId=03371846645678848": {
   "heading": "골든모먼츠 크리스마스 케이크 2종",
-  "comment": "삼립 선물 브랜드에서 크리스마스 케이크랑 휘낭시에 선물세트가 나왔다요\n무항생제 제주우유를 쓴 케이크래요"
+  "comment": "삼립 선물 브랜드에서 크리스마스 케이크랑 휘낭시에 선물세트가 나왔다요\n무항생제 제주우유를 쓴 케이크래요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.dailycnc.com/news/articleView.html?idxno=246163": {
   "heading": "플랜튜드 겨울 신메뉴 5종",
-  "comment": "식물성 외식 브랜드 플랜튜드에서 겨울 국물 메뉴 5종이 나왔다요\n콩 기반 새 브랜드 두시반도 나온대요"
+  "comment": "식물성 외식 브랜드 플랜튜드에서 겨울 국물 메뉴 5종이 나왔다요\n콩 기반 새 브랜드 두시반도 나온대요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.mediawatch.kr/news/article.html?no=262140": {
   "heading": "연말연시 식품 신제품 모음",
-  "comment": "동서식품, 풀무원, 하이트진로, 빙그레 신제품이 줄줄이 나왔다요\n하이트진로는 일본 기린 라거 맥주를 들여온대요"
+  "comment": "동서식품, 풀무원, 하이트진로, 빙그레 신제품이 줄줄이 나왔다요\n하이트진로는 일본 기린 라거 맥주를 들여온대요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://kpenews.com/View.aspx?No=4357459": {
   "heading": "동서식품 크라운제과 시즌 한정 제품",
-  "comment": "새해랑 크리스마스 기념 한정 제품들이 나왔다요"
+  "comment": "새해랑 크리스마스 기념 한정 제품들이 나왔다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.cdnews.co.kr/news/articleView.html?idxno=201586": {
   "heading": "공차 브리또 신메뉴 3종",
-  "comment": "공차에서 브리또 신메뉴 3종이 나왔다요\n간장 불고기, 양념 치킨, 트러플 베이컨 맛이래요"
+  "comment": "공차에서 브리또 신메뉴 3종이 나왔다요\n간장 불고기, 양념 치킨, 트러플 베이컨 맛이래요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.slist.kr/news/articleView.html?idxno=790058": {
-  "heading": "플랜튜드 겨울 메뉴랑 두시반",
-  "comment": "플랜튜드 겨울 신메뉴랑 콩 기반 두시반이 나왔다요\n겨울향기 오차즈케, 온기 떡만두국 같은 식물성 국물 요리래요"
+  "heading": "플랜튜드 겨울 신메뉴 5종",
+  "comment": "플랜튜드에서 식물성 겨울 신메뉴 5종이 나왔다요\n오차즈케랑 떡만두국 등 국물요리 4종에 비빔밥 하나래요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
  },
  "https://www.mk.co.kr/news/business/12233965": {
   "heading": "코코씸 바리스타용 코코넛밀크",
-  "comment": "베트남 코코씸에서 12월에 바리스타용 코코넛밀크가 나왔다요\n유기농 인증 재배지가 1만5000㏊래요"
+  "comment": "베트남 코코씸에서 12월에 바리스타용 코코넛밀크가 나왔다요\n유기농 인증 재배지가 1만5000㏊래요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  },
  "https://www.chuksannews.co.kr/mobile/article.html?no=275112": {
-  "heading": "아침에주스 유기농 당근사과주스",
-  "comment": "서울우유에서 유기농 당근이랑 사과에 비타민C 더한 주스가 나왔다요\n900ml 대용량이래요"
+  "heading": "서울우유 아침에주스 당근사과",
+  "comment": "유기농 당근이랑 사과를 섞은 주스가 나왔다요\n비타민C도 들어있고 한 병에 900ml래요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
  },
  "https://www.instagram.com/p/Dg9XNL6kx-3/": {
-  "heading": "진짜 마르게리타 피자",
-  "comment": "진짜 마르게리타 피자가 나왔다요\n치즈는 피오르디라떼, 토마토는 산 마르자노 품종이래요"
+  "heading": "피자몰 진짜 마르게리타 피자",
+  "comment": "피자몰에서 진짜 마르게리타 피자가 나왔다요\n피오르디라떼 치즈랑 산 마르자노 토마토를 썼다네요",
+  "food": {
+   "priority": 2,
+   "aside": "그럼 여태 먹던건 가짜였나,,,"
+  }
  },
  "https://www.dailysmart.co.kr/news/articleView.html?idxno=134139": {
   "heading": "이디야 홀리데이 시즌 음료 2종",
-  "comment": "이디야에서 말차랑 뱅쇼 쓴 홀리데이 음료 2종이 나왔다요\n크리스마스 분위기 담은 겨울 음료래요"
+  "comment": "이디야에서 말차랑 뱅쇼를 활용한 겨울 음료 2종이 나왔다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://www.koreaittimes.com/news/articleView.html?idxno=160155": {
   "heading": "농심 삼계탕라면",
-  "comment": "일본에서 인기였던 삼계탕사발면을 봉지면으로 만든 삼계탕라면이 나왔다요\n깊은 닭 육수에 은은한 인삼 향이 특징이래요"
+  "comment": "일본에 수출하던 삼계탕사발면이 국내엔 봉지라면으로 나왔다요\n닭육수에 인삼 향이 살짝 난다네요",
+  "food": {
+   "priority": 3,
+   "aside": "여기다 밥 말면 바로 닭죽 아닌가",
+   "previousWeek": "2026-11-30"
+  }
  },
  "https://www.apnews.kr/news/articleView.html?idxno=3054140": {
   "heading": "처갓집 페퍼크런치 양념치킨",
-  "comment": "처갓집에서 간장양념에 흑후추 더한 신메뉴가 나왔다요\n현미크런치 토핑으로 바삭한 식감이래요"
+  "comment": "간장치킨에 흑후추를 뿌린 신메뉴가 나왔다요\n위에 현미크런치도 올라간대용",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  },
  "https://store.steampowered.com/app/3560670/#w2026-12-07": {
   "heading": "OpenFront",
