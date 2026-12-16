@@ -35,3 +35,19 @@ class WeeklyFoodTest(unittest.TestCase):
     @patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""})
     def test_no_key(self):
         self.assertEqual(llm.write_comments("신상", "block", [{"title": "공차"}]), {})
+
+    def test_goods_location_is_not_menu_exclusivity(self):
+        source = {"title": "징거", "summary": "신메뉴 출시!\n콜라보 굿즈는 건대입구역점에서 구매 가능합니다."}
+        row = dict(heading="징거", comment="새로운 버거가 나왔다요\n건대입구역점 한정이래요", priority=3, aside="")
+        result = llm.food_result(row, source)
+        self.assertEqual(result["comment"], "새로운 버거가 나왔다요")
+        self.assertEqual(result["food"]["priority"], 3)
+        row["heading"] = "건대입구역점 한정 버거"
+        self.assertEqual(llm.food_result(row, source)["food"]["priority"], 0)
+
+    def test_source_checks(self):
+        item = {"title": "편의점 간식 3종", "summary": "딸기맛 4,000원. 겨울 한정."}
+        self.assertTrue(llm.supported_food_line("겨울 한정에 4000원이래요", item))
+        self.assertFalse(llm.supported_food_line("묶음으로 판대요", item))
+        self.assertFalse(llm.supported_food_line("400원이래요", item))
+        self.assertFalse(llm.supported_food_line("강남점에서만 판대요", item))

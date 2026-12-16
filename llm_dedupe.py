@@ -7,6 +7,8 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
+import unicodedata
 from pathlib import Path
 
 MODEL = "claude-haiku-5-5"   # 비용 때문에 Haiku (Opus의 약 1/40 가격). 결과가 아쉬우면 claude-sonnet-5-5로
@@ -213,15 +215,56 @@ def food_prompt(lines):
         "heading은 브랜드와 상품명, 필요하면 맛이나 종류 수까지 짧게 쓴다. "
         "comment는 보통 두 줄이다. 첫 줄은 무엇이 나왔는지 재료나 특징을 넣어 20~38자 정도로 쓴다. "
         "대부분 '~이 나왔다요'로 끝내도 좋다. 예정이면 '~이 나온다요', 새 맛은 '~이 추가됐다요'처럼 시제를 지킨다. "
-        "두 번째 줄은 종류, 안에 든 것, 먹는 방식, 달라진 점, 가격, 날짜, 한정 판매처 중 가장 유용한 하나를 "
+        "두 번째 줄은 맛 종류, 안에 든 것, 먹는 방식, 달라진 점을 우선하고 짧게 쓴다. "
+        "정보가 부족할 때만 출시일 또는 단품 정가를 한 가지 덧붙인다. 할인, 이벤트, 매장 주소, 사은품, 굿즈는 생략한다. "
+        "특정 점포에서만 판다는 내용은 쓰지 않는다. 여러 상품이 함께 나와도 묶음이나 세트로 단정하지 않는다. "
+        "내일 등 상대 날짜를 새로 만들지 말고 날짜가 있으면 원문 날짜를 쓴다. "
+        "회사의 마케팅 의도나 판매망 확대 같은 설명은 빼고 구매자가 알고 싶은 특징을 "
         "'~래요', '~대용', '~라네요', '~이다요' 같은 말투로 덧붙인다. 새 정보가 없으면 한 줄로 끝낸다. "
         "보도자료 문구, 구매 권유, 이모지, 마침표, 첫 줄과 같은 말 반복은 피한다.\n"
         "aside는 기본 빈 문자열. 재밌는 조합이나 의외의 디테일이 있을 때만 다섯 개 중 한 개 정도, "
-        "사진을 보고 툭 던지듯 한 줄로 짧게. 다요체를 고집하지 말고 질문이나 말끝을 흐리는 구어체도 좋다. "
+        "사진을 보고 툭 던지듯 한 줄로 짧게. 다요체를 고집하지 말고 질문이나 말끝을 흐리는 구어체도 좋다. 뻔한 궁금하네요, 좋겠네요 등은 빼고 한마디가 안 떠오르면 비운다. "
         "직접 먹은 척하거나 개인사, 취향, 추억을 꾸며내지 않는다. 예시 중 개인 반응은 comment가 아니라 aside에 해당한다. "
         "재료, 맛, 가격, 출시일, 판매처 등은 각 입력에 있는 사실만 쓴다. 예시의 내용은 복사하지 않는다.\n"
         + STYLE_EXAMPLES["block"] + "\n\n번호 | 출처 | 원제 | 원자료\n" + "\n".join(lines)
     )
+
+
+def supported_food_line(line: str, item: dict) -> bool:
+    """원문에 없는 가격, 묶음 판매, 특정 매장 한정 등의 표현을 걸러낸다."""
+    def compact(s):
+        return re.sub(r"[\s,]", "", unicodedata.normalize("NFKC", s))
+
+    text = compact(line)
+    raw = (item.get("title") or "") + "\n" + (item.get("summary") or "")
+    # 굿즈나 행사 장소가 식품 판매 조건으로 섞이지 않도록 문장 단위로 나눈다.
+    facts = [compact(s) for s in re.split(r"[\n!?]|[.]\s", raw)
+             if not re.search(r"굿즈|사은품|경품|당첨자|팝업스토어|운영\s*(?:시간|기간)", s)]
+    if any(word in text and not any(word in s for s in facts) for word in ("한정", "단독", "묶음", "세트")):
+        return False
+    for shop in re.findall(r"([가-힣A-Za-z0-9]{2,}점|매장)(?:에서)?(?:만|단독|한정)", text):
+        if not any(re.search(re.escape(shop) + r"(?:에서)?(?:만|단독|한정)", s) for s in facts):
+            return False
+    for amount in re.findall(r"(\d+(?:천|만)?)원", text):
+        if not any(re.search(r"(?<!\d)" + amount + r"(?!\d)", s) for s in facts):
+            return False
+    return True
+
+
+def food_result(row: dict, item: dict) -> dict:
+    heading = row.get("heading", "").strip()
+    lines = [s.strip() for s in row["comment"].replace("다다요", "다요").splitlines() if s.strip()]
+    priority = row.get("priority")
+    if type(priority) is not int or priority not in range(4) or not heading or not lines:
+        priority = 0
+    if priority and not all(supported_food_line(s, item) for s in (heading, lines[0])):
+        priority = 0
+    if priority:
+        lines = [lines[0]] + [s for s in lines[1:] if supported_food_line(s, item) and s != lines[0]][:1]
+    aside = (row.get("aside") or "").strip()
+    if not priority or len(aside) > 65 or len(aside.splitlines()) != 1 or not supported_food_line(aside, item):
+        aside = ""
+    return {"heading": heading, "comment": "\n".join(lines), "food": {"priority": priority, "aside": aside}}
 
 
 def write_comments(category: str, style: str, items: list[dict]) -> dict[int, dict]:
@@ -299,15 +342,11 @@ def _write_batch(category: str, style: str, items: list[dict]) -> dict[int, dict
     out = {}
     for r in rows:
         i = r.get("i")
-        if isinstance(i, int) and 0 <= i < len(items) and r.get("comment"):
-            out[i] = {"heading": r.get("heading", "").strip(), "comment": r["comment"].strip().replace("다다요", "다요")}
+        if type(i) is int and 0 <= i < len(items) and (r.get("comment") or "").strip():
             if category == "신상":
-                score = r.get("priority")
-                aside = str(r.get("aside") or "").strip()
-                out[i]["food"] = {
-                    "priority": score if type(score) is int and 0 <= score <= 3 else 0,
-                    "aside": aside if len(aside) <= 65 and "\n" not in aside else "",
-                }
+                out[i] = food_result(r, items[i])
+            else:
+                out[i] = {"heading": r.get("heading", "").strip(), "comment": r["comment"].strip().replace("다다요", "다요")}
     return out
 
 
