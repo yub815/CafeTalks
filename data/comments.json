@@ -2656,5 +2656,213 @@
  "https://www.slist.kr/news/articleView.html?idxno=790436": {
   "heading": "극장판 약사의 혼잣말 망비의 비보",
   "comment": "일본에서 흥행 중인 극장판 약사의 혼잣말이 국내 개봉을 앞두고 성우 그리팅 영상을 공개했다요\n일본에서 개봉 3일 만에 관객 74만명을 모았대요"
+ },
+ "https://kpenews.com/View.aspx?No=4357459": {
+  "heading": "동서식품·크라운제과 새해·크리스마스 기념 제품 모음",
+  "comment": "여러 회사의 제품이 섞인 모음 기사라 개별 상품을 특정할 수 없어 수동 검토용이다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=790058": {
+  "heading": "플랜튜드 겨울 신메뉴 5종·두시반 론칭",
+  "comment": "식물성 국물 요리 4종과 히든 메뉴 제로 에그 비빔밥이 나왔다요\n겨울향기 오차즈케, 온기 떡만두국, 백일송이 버섯 탕면 등이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "http://www.biztribune.co.kr/news/articleView.html?idxno=364454": {
+  "heading": "풀무원푸드앤컬처·더본코리아 겨울 신메뉴",
+  "comment": "1번과 같은 플랜튜드 소식이고 제목에 두 회사가 섞여 있어 수동 검토용이다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.the-pr.co.kr/news/articleView.html?idxno=63776": {
+  "heading": "삼양사 상쾌환 플러스",
+  "comment": "헛개나무열매 함량을 늘리고 새 원료를 더한 숙취해소 환이 편의점에 나왔다요\n환 형태는 그대로이고 1포당 헛개나무열매 250mg이 들어간다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.enetnews.co.kr/news/articleView.html?idxno=57313": {
+  "heading": "쥬씨 LET IT BERRY 딸기 시즌 신메뉴",
+  "comment": "겨울 제철 딸기를 활용한 음료와 디저트 신메뉴가 나왔다요\n매년 이어지는 제철 과일 시즌 메뉴 라인이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhCl5L5MUdV/": {
+  "heading": "GS25 홋카이도 스노우모찌 밀크크림",
+  "comment": "쫀득한 모찌 안에 생초콜릿과 밀크크림이 들어간 디저트가 나왔다요\n홋카이도 유제품을 더해 우유 맛이 진하고 3,500원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhClwbWBd0z/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 솔티드 카라멜",
+  "comment": "카라멜 풍미가 깊어진 길리안 헤이즐넛 솔티드 카라멜 맛이 나왔다요\n헤이즐넛의 고소함과 솔티드 카라멜의 달콤짭짤함이 어우러진다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/Dg8zLXbnuPN/": {
+  "heading": "공차 브리또 3종",
+  "comment": "간장 불고기, 트러플 베이컨, 양념 치킨 맛 브리또가 나온다요\n12월 16일부터 공차에서 만날 수 있다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg9iQceTjTh/": {
+  "heading": "GS25 모리나가 파리파리샌드",
+  "comment": "바삭한 비스킷 사이에 바닐라 아이스크림과 초콜릿이 층층이 든 샌드가 나온다요\n65ml 용량에 4,000원이며 12월 17일 출시 예정이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhC6gzXPcBl/": {
+  "heading": "CU 크리스마스 딸기 디저트 4종",
+  "comment": "피스타치오 생딸기 샌드와 생딸기 초코케이크, 모찌타르트 2종이 나온다요\n생딸기초코케익 4,000원, 스스스두바이샌드 4,700원(12/23 출시 예정)이다요",
+  "food": {
+   "priority": 3,
+   "aside": "딸기 말고 샤인머스캣 모찌타르트도 섞여 있네요"
+  }
+ },
+ "https://www.instagram.com/p/Dg_4_cwvIsz/": {
+  "heading": "CU 귀멸의 칼날 햄버거 2종",
+  "comment": "불고기 패티 두 장에 치즈와 스테이크 소스를 더한 버거 2종이 나왔다요\n12/15 출시이고 아카자 눈꽃치즈, 카이가쿠 스테이크 각 3,800원이다요",
+  "food": {
+   "priority": 3,
+   "aside": "띠부씰 뽑기 욕심 나는 구성이네요"
+  }
+ },
+ "https://www.instagram.com/reel/DhDITeKQ-pM/": {
+  "heading": "GS25 꼬옥냥 코코아밤",
+  "comment": "초콜릿과 마시멜로가 든 코코아밤이 나왔다요\n따뜻한 우유에 넣으면 초콜릿이 녹는 방식이고 3,400원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg9kiNyBbZm/": {
+  "heading": "GS25 몰랑이 아이스브륄레 딸기맛",
+  "comment": "설탕 코팅을 깨면 딸기 아이스크림이 나오는 디저트가 출시됐다요\n바삭한 캐러멜 코팅 아래 진한 딸기 아이스크림이 들어 있다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_X4QZB8Ey/": {
+  "heading": "공차 풍성해진 브리또 3종",
+  "comment": "양념 치킨, 간장 불고기, 트러플 베이컨 브리또가 풍성하게 나왔다요\n12월 16일부터 공차에서 판매한다요",
+  "food": {
+   "priority": 3,
+   "aside": "7번과 같은 브리또인데 풍성해진 것 말고 뭐가 달라졌는지는 안 나와 있네요"
+  }
+ },
+ "https://www.instagram.com/reel/DhCpXKNvsIK/": {
+  "heading": "CU 생초코딸기모찌",
+  "comment": "상큼한 딸기크림과 달콤한 화이트 초콜릿이 든 생모찌가 나왔다요\n생모찌 3탄이고 3,500원이다요",
+  "food": {
+   "priority": 3,
+   "aside": "1탄이랑 2탄은 어떤 맛이었을까요"
+  }
+ },
+ "https://www.instagram.com/p/DhC95s-weKB/": {
+  "heading": "화요 27년 정미 한정판 에디션",
+  "comment": "365일 옹기 숙성으로 만든 2027년 정미년 한정판 술이 나왔다요\n붉은 양과 목부용문을 새긴 에디션이고 75,000원이다요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhCmDrWvnSv/": {
+  "heading": "펩시콜라 제로 요거트맛",
+  "comment": "탄산에 상큼한 요거트 풍미를 더한 펩시 제로 신상이 나왔다요\n식이섬유가 들어간 프리바이오틱 콜라라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhCsy0gkS5Z/": {
+  "heading": "삼립 PIG 저당핏 샐러드·하이면 장칼국수 리뉴얼",
+  "comment": "초록 채소를 늘린 PIG 저당핏 샐러드와 면을 바꾼 장칼국수가 나왔다요\n하이면 장칼국수는 면발이 더 쫄깃해졌다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newswhoplus.com/news/articleView.html?idxno=76897": {
+  "heading": "세븐일레븐 하정우 마키키 와인 팝업스토어",
+  "comment": "성수동 팝업 행사 소식이라 신상 식품 소개가 아니어서 제외한다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.dailysmart.co.kr/news/articleView.html?idxno=134139": {
+  "heading": "이디야커피 홀리데이 시즌 음료 2종",
+  "comment": "말차와 뱅쇼를 활용한 크리스마스 시즌 음료 2종이 나왔다요\n말차 음료와 뱅쇼 음료 두 가지라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.apnews.kr/news/articleView.html?idxno=3054140": {
+  "heading": "처갓집양념치킨 페퍼크런치 양념치킨",
+  "comment": "간장 양념에 흑후추를 더하고 현미크런치를 얹은 치킨이 나왔다요\n간장 양념, 흑후추 시즈닝, 현미크런치 토핑으로 짭짤하면서 바삭한 맛이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612160820206788": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "겨울 신제품 솔티드 카라멜 피칸 파이로얄이 나왔다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.nanumy.co.kr/news/articleView.html?idxno=4012395": {
+  "heading": "공차코리아 브리또 신메뉴 3종",
+  "comment": "밀크티와 함께 먹는 브리또 신메뉴 3종이 나왔다요\n식사 대용으로 먹을 수 있는 간편식이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.newspim.com/news/view/20261217000274": {
+  "heading": "롯데리아 불고기·두툼새우 버거 재출시",
+  "comment": "시즌 한정으로 나왔던 불고기 버거와 두툼새우 버거가 다시 나왔다요\n17일부터 판매된다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.ziksir.com/news/articleView.html?idxno=157328": {
+  "heading": "맘스터치 핫치즈 골든밤",
+  "comment": "콘치즈 풍미와 옥수수 식감을 더한 순살치킨이 나온다요\n100% 닭다리살 순살에 핫치즈 양념을 입힌 맛이고 18일 출시된다요",
+  "food": {
+   "priority": 3,
+   "aside": "콘치즈에 핫치즈면 치즈를 두 번 먹는 셈이네"
+  }
+ },
+ "https://news.bbsi.co.kr/news/articleView.html?idxno=4125115": {
+  "heading": "더벤티 겨울 딸기 신메뉴 5종",
+  "comment": "딸기를 활용한 음료 4종과 디저트 1종이 나왔다요\n딸기 본연의 맛을 살린 메뉴들이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
  }
 }
