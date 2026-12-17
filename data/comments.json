@@ -2429,14 +2429,6 @@
    "aside": ""
   }
  },
- "https://www.gpkorea.com/news/articleView.html?idxno=149701": {
-  "heading": "버거리 행오버버거",
-  "comment": "100% 소고기 패티에 해쉬브라운, 프라이드에그, 베이컨을 더한 버거가 나왔다요\n핫소스마요가 들어갔고 16일 전국 매장에 출시래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.dt.co.kr/article/12100794": {
   "heading": "아이스 브륄레 딸기맛",
   "comment": "아이스 브륄레에 딸기맛이 더해진 겨울 신제품이 나왔다요\n16일 전국 GS25에서 출시되고 몰랑이 제품도 함께 나온대요",
@@ -2515,14 +2507,6 @@
   "food": {
    "priority": 3,
    "aside": "사발면이 봉지로 돌아오더니 죽까지 노리는 거네요"
-  }
- },
- "https://www.instagram.com/p/DhAR4qWPMvN/": {
-  "heading": "CU 피스타치오·라즈베리 머랭롤 출시",
-  "comment": "피스타치오 크림과 카다이프를 넣은 머랭롤이 나온다요\n피스타치오 외에 요거트크림과 라즈베리잼을 넣은 라즈베리 머랭롤도 12/23에 나온다요 4,900원",
-  "food": {
-   "priority": 3,
-   "aside": ""
   }
  },
  "https://www.beyondpost.co.kr/view.php?ud=20261216085906780746a9e4dd7f_30": {
@@ -2660,22 +2644,6 @@
  "https://kpenews.com/View.aspx?No=4357459": {
   "heading": "동서식품·크라운제과 새해·크리스마스 기념 제품 모음",
   "comment": "여러 회사의 제품이 섞인 모음 기사라 개별 상품을 특정할 수 없어 수동 검토용이다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
- "https://www.slist.kr/news/articleView.html?idxno=790058": {
-  "heading": "플랜튜드 겨울 신메뉴 5종·두시반 론칭",
-  "comment": "식물성 국물 요리 4종과 히든 메뉴 제로 에그 비빔밥이 나왔다요\n겨울향기 오차즈케, 온기 떡만두국, 백일송이 버섯 탕면 등이다요",
-  "food": {
-   "priority": 2,
-   "aside": ""
-  }
- },
- "http://www.biztribune.co.kr/news/articleView.html?idxno=364454": {
-  "heading": "풀무원푸드앤컬처·더본코리아 겨울 신메뉴",
-  "comment": "1번과 같은 플랜튜드 소식이고 제목에 두 회사가 섞여 있어 수동 검토용이다요",
   "food": {
    "priority": 0,
    "aside": ""
@@ -2855,14 +2823,6 @@
   "food": {
    "priority": 3,
    "aside": "콘치즈에 핫치즈면 치즈를 두 번 먹는 셈이네"
-  }
- },
- "https://news.bbsi.co.kr/news/articleView.html?idxno=4125115": {
-  "heading": "더벤티 겨울 딸기 신메뉴 5종",
-  "comment": "딸기를 활용한 음료 4종과 디저트 1종이 나왔다요\n딸기 본연의 맛을 살린 메뉴들이다요",
-  "food": {
-   "priority": 3,
-   "aside": ""
   }
  }
 }
