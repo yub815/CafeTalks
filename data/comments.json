@@ -1839,10 +1839,6 @@
   "heading": "좀보이드 (Project Zomboid)",
   "comment": "좀비 생존 게임이다요\n혼자 하거나 멀티로 같이 물자 모으고 짓고 농사도 짓는대요"
  },
- "https://store.steampowered.com/app/1970220/#w2026-12-07": {
-  "heading": "워크 히어로",
-  "comment": "걸으면서 아이템 파밍하는 로그라이크 게임이다요\n루프 히어로랑 뱀서를 합친 느낌이래요"
- },
  "https://store.steampowered.com/app/3797790/": {
   "heading": "심연의 세공사",
   "comment": "몰락한 보석상을 물려받아 가게 다시 살리는 경영 시뮬이다요\n광석 감정하고 커팅하고 장신구 만들면서 지하 비밀도 파헤친대요"
@@ -2077,15 +2073,6 @@
   "food": {
    "priority": 3,
    "aside": ""
-  }
- },
- "https://www.instagram.com/p/Dg6yqqrBET-/": {
-  "heading": "배스킨라빈스 길리안 헤이즐넛 프랄린",
-  "comment": "길리안 초콜릿이랑 헤이즐넛 프랄린을 같이 넣은 아이스크림이래요",
-  "food": {
-   "priority": 1,
-   "aside": "",
-   "previousWeek": "2026-11-23"
   }
  },
  "https://www.instagram.com/p/Dg6OSg8xdLU/": {
@@ -2340,15 +2327,6 @@
    "aside": "그럼 여태 먹던건 가짜였나,,,"
   }
  },
- "https://www.koreaittimes.com/news/articleView.html?idxno=160155": {
-  "heading": "농심 삼계탕라면",
-  "comment": "일본에 수출하던 삼계탕사발면이 국내엔 봉지라면으로 나왔다요\n닭육수에 인삼 향이 살짝 난다네요",
-  "food": {
-   "priority": 3,
-   "aside": "여기다 밥 말면 바로 닭죽 아닌가",
-   "previousWeek": "2026-11-30"
-  }
- },
  "https://store.steampowered.com/app/3560670/#w2026-12-07": {
   "heading": "OpenFront",
   "comment": "수백 명이 한 판에 붙는 실시간 전략 게임이다요\n매달 핵 백만 번 넘게 쏴댄다네요"
@@ -2376,10 +2354,6 @@
  "https://store.steampowered.com/app/4893850/": {
   "heading": "두근두근 경비 일기",
   "comment": "남자 출입 금지 맨션에 단 한 명 남은 경비가 되는 실사 연애 시뮬이다요\nCCTV 보면서 스토커도 잡아야 한대요"
- },
- "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%BB%B4%ED%88%AC%EC%8A%A4-%EC%8B%A0%EC%9E%91-%EB%8F%84%EC%9B%90%EC%95%94%EA%B7%80-%ED%81%AC%EB%A6%BC%EC%8A%A8-%EC%9D%B8%ED%8E%98%EB%A5%B4%EB%85%B8-%EC%9D%BC%EB%B3%B8-%EC%B6%9C%EC%8B%9C-%ED%98%84%EC%A7%80-%EC%8B%9C%EC%9E%A5-%EA%B3%B5%EB%9E%B5-%EB%B3%B8%EA%B2%A9%ED%99%94/ar-AA2jzmGp": {
-  "heading": "컴투스 도원암귀 크림슨 인페르노",
-  "comment": "일본 애니 도원암귀 기반 턴제 RPG 신작이다요\n오니랑 모모타로의 대립이 중심이라네요"
  },
  "https://www.dailian.co.kr/news/view/1726888/SOOP-%EB%A1%9C%EB%B8%94%EB%A1%9D%EC%8A%A4%EC%84%9C-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8-%ED%8A%B9%EB%B3%84%EC%83%81-2026": {
   "heading": "SOOP 로블록스 스트리머 대상",
@@ -2453,14 +2427,6 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/p/Dg_RBS1DQjJ/": {
-  "heading": "솔티드 카라멜 피칸 파이로얄",
-  "comment": "솔티드 카라멜과 피칸, 크림치즈를 넣은 바삭한 파이가 나왔다요\n크러스트가 바삭하고 단짠 맛이 강한 디저트래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/DhAM4ZIE7l6/": {
   "heading": "GS25 한정선 생초코 헤이즐넛 찹쌀떡",
   "comment": "생초코 필링이 든 쫀득한 찹쌀떡에 헤이즐넛을 더한 신상이 나왔다요\n가격은 3,900원이래요",
@@ -2525,14 +2491,6 @@
    "aside": ""
   }
  },
- "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/%EA%B8%88%EB%94%B8%EA%B8%B0-%EC%98%A4%EB%AA%85-%EB%B2%97%EC%9E%90-%EC%8B%A0%EB%A9%94%EB%89%B4-%EC%8F%9F%EC%95%84%EC%A1%8C%EB%8B%A4-%EC%84%A4%EB%B9%99-%ED%8F%B4%EB%B0%94%EC%85%8B-%EB%82%A8%EC%96%91%EC%9C%A0%EC%97%85-%EA%B2%A8%EC%9A%B8-%EB%94%B8%EA%B8%B0-%ED%8A%B9%EC%88%98-%EA%B3%B5%EB%9E%B5-ss%EC%9C%A0%ED%86%B5/ar-AA2jD5rC": {
-  "heading": "설빙·폴바셋·남양유업 겨울 딸기 신메뉴 모음",
-  "comment": "여러 회사의 딸기 신메뉴를 묶은 기사라 수동 검토가 필요하다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://store.steampowered.com/app/4967630/#w2026-12-14": {
   "heading": "Starfall Samurai",
   "comment": "마우스 드래그로 방향 잡고 손 떼서 베는 인크리멘털 액션 게임이다요\n소행성 부수면서 검술을 키우는 재미가 있다네요"
@@ -2569,14 +2527,6 @@
    "aside": ""
   }
  },
- "https://zdnet.co.kr/view/?no=20261217094410": {
-  "heading": "롯데시네마 멜론맛 팝콘",
-  "comment": "롯데시네마에 초록색 멜론맛 팝콘이 추가됐다요\n버터갈릭, 초콜릿, 열라면 맛 팝콘에 이어 나온 맛이래요",
-  "food": {
-   "priority": 1,
-   "aside": ""
-  }
- },
  "https://www.fnnews.com/news/202612170847340676": {
   "heading": "팀홀튼 케이준 치킨 라자냐",
   "comment": "매콤한 케이준 치킨 라자냐가 카페 신메뉴로 나온다요\n라자냐에 케이준 양념 풍미를 더한 메뉴래요",
@@ -2600,14 +2550,6 @@
  "https://store.steampowered.com/app/5651830/#w2026-12-14": {
   "heading": "Wind Away",
   "comment": "엉킨 털실 산을 정리하는 1인칭 힐링 정리 게임이다요\n실을 감아서 색깔별로 선반에 올리고 기계랑 도우미도 만들 수 있대요"
- },
- "https://store.steampowered.com/app/4854170/#w2026-12-14": {
-  "heading": "Haunted Echoes: Bodycam",
-  "comment": "바디캠 시점으로 버려진 섬을 탐험하는 날것 그대로의 심리 호러 게임이다요\n손전등은 한정돼 있고 모든 움직임이 기록된대요"
- },
- "https://store.steampowered.com/app/5575920/#w2026-12-14": {
-  "heading": "One More Pop",
-  "comment": "풍선 100만 개를 터뜨리는 1인칭 방치형 게임이다요\n콤보랑 번개로 연쇄해서 업그레이드 50개를 찍는 구조래요"
  },
  "https://store.steampowered.com/app/4150720/#w2026-12-14": {
   "heading": "퓨키 가디스 샷 트릭",
@@ -2681,14 +2623,6 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/reel/Dg8zLXbnuPN/": {
-  "heading": "공차 브리또 3종",
-  "comment": "간장 불고기, 트러플 베이컨, 양념 치킨 맛 브리또가 나온다요\n12월 16일부터 공차에서 만날 수 있다요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/Dg9iQceTjTh/": {
   "heading": "GS25 모리나가 파리파리샌드",
   "comment": "바삭한 비스킷 사이에 바닐라 아이스크림과 초콜릿이 층층이 든 샌드가 나온다요\n65ml 용량에 4,000원이며 12월 17일 출시 예정이다요",
@@ -2705,14 +2639,6 @@
    "aside": "딸기 말고 샤인머스캣 모찌타르트도 섞여 있네요"
   }
  },
- "https://www.instagram.com/p/Dg_4_cwvIsz/": {
-  "heading": "CU 귀멸의 칼날 햄버거 2종",
-  "comment": "불고기 패티 두 장에 치즈와 스테이크 소스를 더한 버거 2종이 나왔다요\n12/15 출시이고 아카자 눈꽃치즈, 카이가쿠 스테이크 각 3,800원이다요",
-  "food": {
-   "priority": 3,
-   "aside": "띠부씰 뽑기 욕심 나는 구성이네요"
-  }
- },
  "https://www.instagram.com/reel/DhDITeKQ-pM/": {
   "heading": "GS25 꼬옥냥 코코아밤",
   "comment": "초콜릿과 마시멜로가 든 코코아밤이 나왔다요\n따뜻한 우유에 넣으면 초콜릿이 녹는 방식이고 3,400원이다요",
@@ -2721,43 +2647,11 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/p/Dg9kiNyBbZm/": {
-  "heading": "GS25 몰랑이 아이스브륄레 딸기맛",
-  "comment": "설탕 코팅을 깨면 딸기 아이스크림이 나오는 디저트가 출시됐다요\n바삭한 캐러멜 코팅 아래 진한 딸기 아이스크림이 들어 있다요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/Dg_X4QZB8Ey/": {
-  "heading": "공차 풍성해진 브리또 3종",
-  "comment": "양념 치킨, 간장 불고기, 트러플 베이컨 브리또가 풍성하게 나왔다요\n12월 16일부터 공차에서 판매한다요",
-  "food": {
-   "priority": 3,
-   "aside": "7번과 같은 브리또인데 풍성해진 것 말고 뭐가 달라졌는지는 안 나와 있네요"
-  }
- },
- "https://www.instagram.com/reel/DhCpXKNvsIK/": {
-  "heading": "CU 생초코딸기모찌",
-  "comment": "상큼한 딸기크림과 달콤한 화이트 초콜릿이 든 생모찌가 나왔다요\n생모찌 3탄이고 3,500원이다요",
-  "food": {
-   "priority": 3,
-   "aside": "1탄이랑 2탄은 어떤 맛이었을까요"
-  }
- },
  "https://www.instagram.com/p/DhC95s-weKB/": {
   "heading": "화요 27년 정미 한정판 에디션",
   "comment": "365일 옹기 숙성으로 만든 2027년 정미년 한정판 술이 나왔다요\n붉은 양과 목부용문을 새긴 에디션이고 75,000원이다요",
   "food": {
    "priority": 1,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhCmDrWvnSv/": {
-  "heading": "펩시콜라 제로 요거트맛",
-  "comment": "탄산에 상큼한 요거트 풍미를 더한 펩시 제로 신상이 나왔다요\n식이섬유가 들어간 프리바이오틱 콜라라네요",
-  "food": {
-   "priority": 3,
    "aside": ""
   }
  },
@@ -2777,35 +2671,11 @@
    "aside": ""
   }
  },
- "https://www.dailysmart.co.kr/news/articleView.html?idxno=134139": {
-  "heading": "이디야커피 홀리데이 시즌 음료 2종",
-  "comment": "말차와 뱅쇼를 활용한 크리스마스 시즌 음료 2종이 나왔다요\n말차 음료와 뱅쇼 음료 두 가지라네요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.apnews.kr/news/articleView.html?idxno=3054140": {
   "heading": "처갓집양념치킨 페퍼크런치 양념치킨",
   "comment": "간장 양념에 흑후추를 더하고 현미크런치를 얹은 치킨이 나왔다요\n간장 양념, 흑후추 시즈닝, 현미크런치 토핑으로 짭짤하면서 바삭한 맛이다요",
   "food": {
    "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.fnnews.com/news/202612160820206788": {
-  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
-  "comment": "겨울 신제품 솔티드 카라멜 피칸 파이로얄이 나왔다요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.nanumy.co.kr/news/articleView.html?idxno=4012395": {
-  "heading": "공차코리아 브리또 신메뉴 3종",
-  "comment": "밀크티와 함께 먹는 브리또 신메뉴 3종이 나왔다요\n식사 대용으로 먹을 수 있는 간편식이다요",
-  "food": {
-   "priority": 2,
    "aside": ""
   }
  },
@@ -2817,12 +2687,112 @@
    "aside": ""
   }
  },
- "https://www.ziksir.com/news/articleView.html?idxno=157328": {
-  "heading": "맘스터치 핫치즈 골든밤",
-  "comment": "콘치즈 풍미와 옥수수 식감을 더한 순살치킨이 나온다요\n100% 닭다리살 순살에 핫치즈 양념을 입힌 맛이고 18일 출시된다요",
+ "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500149": {
+  "heading": "매머드커피, 베이커리·디저트 신메뉴 7종 추가 출시",
+  "comment": "제목은 매머드커피 신메뉴인데 본문은 CU 머랭롤 소식이라 브랜드가 달라 수동 검토가 필요하다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=790717": {
+  "heading": "버거킹 플레임그라운드 신메뉴 6종",
+  "comment": "전복·랍스터·메르게즈 소시지를 넣은 신메뉴 6종이 나왔다요\n버거 외에 디저트 메뉴도 함께 나온 게 특징이래요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.ajunews.com/view/20261217222225659": {
+  "heading": "농협식품 쌀가공식품 12종",
+  "comment": "식혜, 볶음밥, 쌀 시리얼 등 쌀가공식품 12종이 나왔다요\n저당 쌀 시리얼과 가루쌀 활용 제품도 포함됐대요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.yna.co.kr/view/AKR20261218028400030": {
+  "heading": "GS25 닭가슴살양배추쌈",
+  "comment": "양배추로 닭가슴살을 감싼 '닭가슴살양배추쌈'이 나왔다요\n한 팩 145㎉에 단백질 15g이고 포장째 전자레인지에 데우면 된대요",
   "food": {
    "priority": 3,
-   "aside": "콘치즈에 핫치즈면 치즈를 두 번 먹는 셈이네"
+   "aside": ""
   }
+ },
+ "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20261217.99099005974": {
+  "heading": "오륙도카페 겨울 시즌 신메뉴 3종",
+  "comment": "신중년 바리스타들이 개발한 겨울 시즌 음료 3종이 나왔다요\n12월 10일부터 판매 중이래요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.gpkorea.com/news/articleView.html?idxno=149701": {
+  "heading": "버거리 행오버버거",
+  "comment": "100% 소고기 패티에 해쉬브라운, 프라이드 에그, 베이컨을 올린 버거가 나왔다요\n핫소스마요를 더해 재료 맛의 조화를 높였대요",
+  "food": {
+   "priority": 3,
+   "aside": "해장 콘셉트라 다음 날 아침에 먹기 딱이겠네"
+  }
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=790775": {
+  "heading": "CJ프레시웨이, 상주 샤인머스캣 메뉴→오뚜기, 쌀가루 스프 출시",
+  "comment": "여러 회사의 메뉴를 한 기사에 묶은 모음이라 수동 검토가 필요하다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/2582960/#w2026-12-07": {
+  "heading": "낙원 LAST PARADISE",
+  "comment": "한국 도심을 배경으로 한 멀티플레이 좀비 생존 게임이다요\n낮엔 숙소를 관리하고 밤엔 도시를 탐사해서 자원을 모아오는 방식이래요"
+ },
+ "https://www.youtube.com/watch?v=FdFH3CJjN74#w2026-12-14": {
+  "heading": "펄어비스 도깨비 DokeV",
+  "comment": "펄어비스가 만드는 오픈월드 액션 게임 도깨비다요\nPC랑 콘솔로 나오고 2028년 하반기 출시를 목표로 한대요"
+ },
+ "https://store.steampowered.com/app/4601470/#w2026-12-14": {
+  "heading": "Going My Way 고잉 마이 웨이",
+  "comment": "잠들지 않는 세상에서 열차 차장이 되어 승객을 살피는 게임이다요\n승객 사이에 숨어 있는 방랑자들을 찾아내야 한대요"
+ },
+ "https://store.steampowered.com/app/2129530/#w2026-12-14": {
+  "heading": "REANIMAL 리애니멀",
+  "comment": "Little Nightmares 제작사가 만든 공포 어드벤처 게임이다요\n남매가 실종된 친구들을 구하고 섬에서 탈출하는 이야기래요"
+ },
+ "https://store.steampowered.com/app/2069070/#w2026-12-14": {
+  "heading": "Hay! One Billion!",
+  "comment": "10억 가닥 건초 속에서 떨어진 바늘을 찾는 게임이다요\n맨손으로 건초를 헤집다가 동전으로 도구를 사서 더 빨리 찾는 방식이래요"
+ },
+ "https://store.steampowered.com/app/4234750/": {
+  "heading": "괴수 공주 어셈블! 슈슈슈 슈퍼 서바이벌",
+  "comment": "환상 공간을 탐색하며 적을 쓰러뜨리는 빠른 로그라이크 생존 게임이다요\n캐릭터 특성에 맞춰 무기랑 능력을 골라 쓰는 방식이래요"
+ },
+ "https://store.steampowered.com/app/5684780/": {
+  "heading": "DJMAX RESPECT V V STAGE OST",
+  "comment": "DJMAX RESPECT V의 V STAGE 사운드트랙이다요"
+ },
+ "https://www.youthdaily.co.kr/news/article.html?no=231330": {
+  "heading": "배틀그라운드 10주년 IP 확장",
+  "comment": "배틀그라운드가 게임을 넘어 글로벌 e스포츠랑 문화 콘텐츠까지 IP를 넓히고 있다요\n10주년을 앞두고 글로벌 대회랑 아티스트 협업을 이어가고 있대요"
+ },
+ "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553795136": {
+  "heading": "둠스데이 영화",
+  "comment": "흥행은 엄청난데 평가는 엇갈리는 영화다요\n로튼토마토 토마토 지수가 44%라네요"
+ },
+ "https://indiegame.com/archives/42958": {
+  "heading": "비비도어 게임플레이 PV",
+  "comment": "버튜버 방송을 덱빌딩 게임으로 만든 인디 게임 비비도어다요\n텀블벅 두 차례 펀딩으로 후원자 1052명이 모였대요"
+ },
+ "https://www.inven.co.kr/webzine/news/?news=324722": {
+  "heading": "신카이 마코토 신작 '창'",
+  "comment": "신카이 마코토 감독 신작 장편 애니 제목이 '창'으로 나왔다요\n2027년 일본에서 개봉한대요"
+ },
+ "https://www.newspim.com/news/view/20261218000132": {
+  "heading": "앵그리버드 3 버드 아일랜드를 지켜라",
+  "comment": "개봉 맞이 레드랑 실버 코스튬 무대인사를 한다요\n24일에 개봉한대요"
+ },
+ "https://hypebeast.kr/2026/12/code-geass-star-chaser-aspal-anime-teaser-trailer-release-info": {
+  "heading": "코드 기아스 별을 쫓는 아스팔",
+  "comment": "코드 기아스 프랜차이즈 20주년 기념 신작 티저가 나왔다요\n20주년 기념 핵심 프로젝트래요"
  }
 }
