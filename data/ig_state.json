@@ -3,7 +3,7 @@
  "seen": {
   "cu_official": "2026-12-18T08:50:35+0000",
   "gs25_official": "2026-12-18T09:12:26+0000",
-  "7elevenkorea": "2026-12-18T09:00:02+0000",
+  "7elevenkorea": "2026-12-19T07:02:20+0000",
   "emart24_official": "2026-12-18T08:00:10+0000",
   "nongshim": "2026-12-18T08:18:24+0000",
   "lottewellfood": "2026-12-18T09:06:28+0000",
@@ -313,7 +313,7 @@
   "vincentcosmic.co.kr": 3,
   "gmail.com": 2
  },
- "last_collect": "2026-12-19T09:08+09:00",
+ "last_collect": "2026-12-19T20:51+09:00",
  "rejected": [
   "pulmuone_official",
   "maxim_official",
@@ -743,6 +743,8 @@
   "https://www.instagram.com/p/DhE8s5TBChB/": false,
   "https://www.instagram.com/p/DhEu9ibTFeY/": true,
   "https://www.instagram.com/p/DhFftoso2OB/": false,
-  "https://www.instagram.com/p/DhFapQ0yPIk/": false
+  "https://www.instagram.com/p/DhFapQ0yPIk/": false,
+  "https://www.instagram.com/reel/DhHvgofNHmt/": true,
+  "https://www.instagram.com/reel/DhHUFrXPlhz/": true
  }
 }

@@ -2459,14 +2459,6 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/p/Dg_y4TiB1W9/": {
-  "heading": "길리안 헤이즐넛 프랄린 쉐이크",
-  "comment": "헤이즐넛 프랄린 아이스크림을 넣은 쉐이크가 나왔다요\n초콜릿 드리즐을 더해 마지막 한 모금까지 진하게 즐길 수 있대요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/reel/DhAH-GshEVn/": {
   "heading": "농심 삼계탕라면",
   "comment": "인삼 풍미 닭육수와 쫄깃한 쌀 면발의 삼계탕라면이 봉지면으로 나왔다요\n남은 국물에 밥, 계란, 참기름, 깨를 넣어 삼계탕라죽으로 먹을 수 있대요",
@@ -2574,14 +2566,6 @@
  "https://www.slist.kr/news/articleView.html?idxno=790436": {
   "heading": "극장판 약사의 혼잣말 망비의 비보",
   "comment": "일본에서 흥행 중인 극장판 약사의 혼잣말이 국내 개봉을 앞두고 성우 그리팅 영상을 공개했다요\n일본에서 개봉 3일 만에 관객 74만명을 모았대요"
- },
- "https://kpenews.com/View.aspx?No=4357459": {
-  "heading": "동서식품·크라운제과 새해·크리스마스 기념 제품 모음",
-  "comment": "여러 회사의 제품이 섞인 모음 기사라 개별 상품을 특정할 수 없어 수동 검토용이다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
  },
  "https://www.the-pr.co.kr/news/articleView.html?idxno=63776": {
   "heading": "삼양사 상쾌환 플러스",
@@ -2783,14 +2767,6 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/p/Dg_4_cwvIsz/": {
-  "heading": "CU 귀멸의 칼날 햄버거 2종",
-  "comment": "불고기 패티 두 장에 체다치즈를 올린 햄버거 2종이 나왔다요\n아카자 눈꽃치즈 3,800원, 카이가쿠 스테이크 3,800원이라네요",
-  "food": {
-   "priority": 3,
-   "aside": "애니 팬들은 이름 보고 바로 손이 가겠네"
-  }
- },
  "https://www.instagram.com/reel/DhE8_Ijv7jT/": {
   "heading": "세븐일레븐 육즙가득탕바오",
   "comment": "쫄깃한 만두피 안에 고기 육즙을 가득 담은 탕바오가 나왔다요\n육즙이 뜨거우니 조심해서 먹어야 한대요",
@@ -2826,22 +2802,6 @@
  "https://www.instagram.com/p/DhAR4qWPMvN/": {
   "heading": "CU 피스타치오 머랭롤 · 라즈베리 머랭롤",
   "comment": "피스타치오 크림과 카다이프를 넣은 머랭롤이 나왔다요\n라즈베리 머랭롤은 12월 23일 출시이고 각 4,900원이래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhEam6gGRIX/": {
-  "heading": "버거킹 플레임그라운드 시그니처 버거 3종",
-  "comment": "자숙 전복, 양고기 소시지, 랍스터와 새우 버거 3종이 나왔다요\n12월 18일부터 판매를 시작한대요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhEae-pnMYw/": {
-  "heading": "버거킹 스윗 버거 2종 · 스모어 핫초코",
-  "comment": "라즈베리 크림치즈와 누텔라 바나나를 넣은 스윗 버거 2종이 나왔다요\n스모어 핫초코는 캠프파이어 디저트 콘셉트라네요",
   "food": {
    "priority": 3,
    "aside": ""
@@ -2970,5 +2930,21 @@
  "https://game.donga.com/125670/": {
   "heading": "한주의게임소식 페이트 포켓몬 인기 IP",
   "comment": "일본에서 페이트 그랜드 오더가 앱스토어 매출 1위를 찍었다요\n원신이랑 포켓몬 카드 게임 Pocket도 매출 상위권에 올랐대요"
+ },
+ "https://www.instagram.com/p/Dg_RBS1DQjJ/": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "바삭한 파이에 솔티드 카라멜과 피칸을 채운 파이로얄이 나왔다요\n단짠 카라멜에 고소한 피칸, 부드러운 크림치즈가 같이 들어갔래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/DhEt2QLBnOj/": {
+  "heading": "GS25 역전할머니맥주 파인애플 할맥",
+  "comment": "역전할머니맥주와 GS25가 협업한 파인애플 할맥이 나왔다요\n첫맛은 파인애플 단맛, 끝맛은 맥주의 쌉싸름함이라네요 1캔 4,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
  }
 }
