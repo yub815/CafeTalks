@@ -2479,10 +2479,6 @@
   "heading": "극장판 브레드이발소 브레드와 윌크의 타임머신",
   "comment": "브레드이발소 첫 오리지널 극장판이 나왔다요\n내년 1월 21일에 개봉한대요"
  },
- "https://www.slist.kr/news/articleView.html?idxno=790436": {
-  "heading": "극장판 약사의 혼잣말 망비의 비보",
-  "comment": "일본에서 흥행 중인 극장판 약사의 혼잣말이 국내 개봉을 앞두고 성우 그리팅 영상을 공개했다요\n일본에서 개봉 3일 만에 관객 74만명을 모았대요"
- },
  "https://www.the-pr.co.kr/news/articleView.html?idxno=63776": {
   "heading": "삼양사 상쾌환 플러스",
   "comment": "헛개나무열매 함량을 늘리고 새 원료를 더한 숙취해소 환이 편의점에 나왔다요\n환 형태는 그대로이고 1포당 헛개나무열매 250mg이 들어간다요",
@@ -2659,10 +2655,6 @@
   "heading": "신카이 마코토 신작 '창'",
   "comment": "신카이 마코토 감독 신작 장편 애니 제목이 '창'으로 나왔다요\n2027년 일본에서 개봉한대요"
  },
- "https://www.newspim.com/news/view/20261218000132": {
-  "heading": "앵그리버드 3 버드 아일랜드를 지켜라",
-  "comment": "개봉 맞이 레드랑 실버 코스튬 무대인사를 한다요\n24일에 개봉한대요"
- },
  "https://hypebeast.kr/2026/12/code-geass-star-chaser-aspal-anime-teaser-trailer-release-info": {
   "heading": "코드 기아스 별을 쫓는 아스팔",
   "comment": "코드 기아스 프랜차이즈 20주년 기념 신작 티저가 나왔다요\n20주년 기념 핵심 프로젝트래요"
@@ -2823,14 +2815,6 @@
   "heading": "Haunted Echoes Bodycam",
   "comment": "바디캠 시점으로 보는 심리 호러 게임이다요\n손전등 아껴 쓰면서 버려진 섬뜩한 장소를 탐험하는 거다요"
  },
- "https://store.steampowered.com/app/5575920/#w2026-12-14": {
-  "heading": "One More Pop",
-  "comment": "풍선 백만 개를 터뜨리는 1인칭 방치형 게임이다요\n햇살 가득한 초원에서 핀 쏘고 콤보랑 번개로 연쇄 터뜨리는 재미가 있다네요"
- },
- "https://store.steampowered.com/app/5258160/#w2026-12-14": {
-  "heading": "Let Me Die",
-  "comment": "괴물한테 갇혀서 때리고 코인 모아 업그레이드하는 게임이다요\n강해져서 탈출하는 게 목표라네요"
- },
  "https://store.steampowered.com/app/5684650/": {
   "heading": "DJMAX RESPECT V V STAGE PACK",
   "comment": "DJMAX RESPECT V에 새로 추가된 오리지널 신곡 팩이다요"
@@ -2862,5 +2846,185 @@
    "priority": 3,
    "aside": ""
   }
+ },
+ "https://kpenews.com/View.aspx?No=4357459": {
+  "heading": "동서식품·크라운제과 새해·크리스마스 제품 모음",
+  "comment": "여러 회사의 시즌 제품을 한데 묶은 기사라 개별 상품을 특정하기 어려워 수동 검토가 필요하다요 기사 안에서 제품명이 명확하지 않음",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=790058": {
+  "heading": "플랜튜드 겨울 신메뉴 5종",
+  "comment": "식물성 국물 요리 4종과 제로 에그 비빔밥 히든 메뉴가 나왔다요 오차즈케, 떡만두국, 버섯 탕면, 김치찌개 등 구성이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "http://www.biztribune.co.kr/news/articleView.html?idxno=364454": {
+  "heading": "풀무원푸드앤컬처·더본코리아 겨울 신메뉴 (플랜튜드)",
+  "comment": "제목에는 더본코리아가 있지만 본문은 플랜튜드 겨울 신메뉴라 브랜드가 달라 수동 검토가 필요하다요 1번과 같은 소식이다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/Dg8zLXbnuPN/": {
+  "heading": "공차 브리또 3종",
+  "comment": "간장 불고기, 트러플 베이컨, 양념 치킨 맛 브리또가 나왔다요 12월 16일부터 공차에서 만날 수 있다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_4_cwvIsz/": {
+  "heading": "CU 귀멸의 칼날 햄버거 2종",
+  "comment": "불고기 패티에 눈꽃 치즈나 스테이크 소스를 얹은 햄버거 2종이 나왔다요 아카자 눈꽃치즈와 카이가쿠 스테이크, 단품 3,800원이다요 12월 15일 출시",
+  "food": {
+   "priority": 3,
+   "aside": "띠부씰 뽑기도 같이 따라오는 셈이네"
+  }
+ },
+ "https://www.instagram.com/p/Dg9kiNyBbZm/": {
+  "heading": "GS25 몰랑이 아이스브륄레 딸기맛",
+  "comment": "바삭한 설탕 코팅 아래 딸기 아이스크림을 담은 아이스브륄레가 나왔다요 코팅을 숟가락으로 깨서 먹는 방식이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_X4QZB8Ey/": {
+  "heading": "공차 브리또 리뉴얼 3종",
+  "comment": "더 풍성해진 양념 치킨, 간장 불고기, 트러플 베이컨 브리또가 나왔다요 세 가지 맛 중 골라 먹는 방식이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg6yqqrBET-/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 프랄린",
+  "comment": "진한 초콜릿에 고소한 헤이즐넛 프랄린을 더한 길리안 메뉴가 나왔다요 달콤한 초콜릿과 헤이즐넛 맛이 어우러진 맛이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_y4TiB1W9/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 프랄린 쉐이크",
+  "comment": "헤이즐넛 프랄린 풍미 아이스크림에 초콜릿 드리즐을 올린 쉐이크가 나왔다요 꾸덕하게 마시는 타입이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhEam6gGRIX/": {
+  "heading": "버거킹 플레임그라운드 시그니처 버거 3종",
+  "comment": "자숙 전복과 게우소스, 양고기 소시지, 랍스터와 새우를 넣은 버거 3종이 나왔다요 이색 재료 조합이 특징이다요 12월 18일부터 판매를 시작한다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhEae-pnMYw/": {
+  "heading": "버거킹 스윗 버거 2종·스모어 핫초코",
+  "comment": "라즈베리 크림치즈 무스와 누텔라 바나나 스윗 버거, 스모어 핫초코가 나왔다요 누텔라 맛과 라즈베리 맛 두 가지다요 매장 내 식사용이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.koreaittimes.com/news/articleView.html?idxno=160155": {
+  "heading": "농심 삼계탕라면",
+  "comment": "닭 육수와 은은한 인삼 향을 살린 삼계탕사발면이 봉지면으로 나왔다요 일본에서 인기를 끈 제품을 국내에 내놓은 것이다요",
+  "food": {
+   "priority": 3,
+   "aside": "일본에서 먼저 뜬 맛이 다시 국내로 온 셈이네"
+  }
+ },
+ "https://www.fnnews.com/news/202612160820206788": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜과 피칸을 더한 겨울 신제품이 나왔다요 달콤짭짤한 카라멜 맛과 피칸 식감이 어우러진다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.nanumy.co.kr/news/articleView.html?idxno=4012395": {
+  "heading": "공차 브리또 신메뉴 3종",
+  "comment": "밀크티 브랜드 공차에서 브리또 3종이 나왔다요 식사 대용으로 먹는 간편식이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://news.bbsi.co.kr/news/articleView.html?idxno=4125115": {
+  "heading": "더벤티 겨울 딸기 신메뉴 5종",
+  "comment": "딸기 음료 4종과 딸기크림 도넛 디저트 1종이 나왔다요 리얼 딸기 비타민주스와 딸기 밀크티 폼라떼 등 음료 위주다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://kfdn.co.kr/74331": {
+  "heading": "더벤티 겨울 딸기 신메뉴 5종 (식약일보)",
+  "comment": "딸기 주스, 선셋 리프레시, 밀크티 폼라떼, 요아떼와 퐁신 딸기크림 도넛이 나왔다요 음료 4종과 베를리너 도넛 1종이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612200630530533": {
+  "heading": "삼양식품 중국 자싱공장 가동",
+  "comment": "해외 생산 공장 가동과 생산 능력 소식이라 신상품 정보가 없어 제외한다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096619": {
+  "heading": "카스 올제로 라임",
+  "comment": "이탈리아산 라임의 상큼한 풍미와 탄산감을 더한 무알코올 음료가 나왔다요 330ml 캔 제품이다요 알코올, 당류, 칼로리가 제로다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/1966720/#w2026-12-14": {
+  "heading": "리썰 컴퍼니",
+  "comment": "버려진 달을 돌아다니며 고철을 주워 회사에 파는 협동 공포게임이다요\n여럿이 같이 하면 더 무섭다네요"
+ },
+ "https://store.steampowered.com/app/5245810/#w2026-12-14": {
+  "heading": "포지택스",
+  "comment": "검을 두드려 가치를 키우고 유물로 확률을 바꾸는 어두운 1인칭 로그라이트다요\n두드릴수록 검 가치는 올라가는데 파괴 위험도 같이 커진다네요"
+ },
+ "https://store.steampowered.com/app/5668510/#w2026-12-14": {
+  "heading": "Suzy Says!",
+  "comment": "수지의 규칙을 지켜야 하는 게임이다요\n규칙을 어기면 대가를 치러야 한다네요"
+ },
+ "https://store.steampowered.com/app/508440/#w2026-12-14": {
+  "heading": "TABS",
+  "comment": "흐느적거리는 괴물 군대를 이끌고 싸우는 게임이다요\n물리 시스템이 엄청 흐느적거린다네요 직접 유닛도 만들 수 있대요"
+ },
+ "https://store.steampowered.com/app/5113930/#w2026-12-14": {
+  "heading": "履歴死ョ",
+  "comment": "한밤중 사무실에서 이력서에 도장을 찍어 지원자를 뽑는 일본 공포게임이다요\n그중에 사람이 아닌 것이 섞여 있어서 찾아내야 하고, 뽑은 사람에 따라 결말이 달라진다네요"
+ },
+ "https://store.steampowered.com/app/5337750/#w2026-12-14": {
+  "heading": "Below the Ashes",
+  "comment": "하늘이 불탄 뒤 지하로 내려가 무리를 이끄는 생존 게임이다요\n혼자서도 되고 최대 8명까지 온라인 협동으로 할 수 있다네요"
+ },
+ "https://www.wikitree.co.kr/articles/1184670": {
+  "heading": "주술회전 시즌4",
+  "comment": "주술회전 시즌4 예고편이 나왔다요\n2027년 10월에 방영되고 컬링 게임 2부를 그린대요"
+ },
+ "https://times.abema.tv/ko/articles/-/10298405": {
+  "heading": "란마 1/2 제36화",
+  "comment": "란마 1/2 제36화 줄거리랑 선행 컷이 공개됐다요\n쿠노와 란마 결투에 고기만두 든 샴푸가 나온대요"
+ },
+ "https://sports.donga.com/ent/article/all/20261214/135193916/1": {
+  "heading": "구미호뎐 연의 시작",
+  "comment": "구미호뎐 세계관을 넓히는 오리지널 애니가 나왔다요\n28일에 티빙에서 공개되고 이연, 류홍주, 천무영의 어린 시절 이야기래요"
  }
 }
