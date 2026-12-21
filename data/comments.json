@@ -2371,14 +2371,6 @@
   "heading": "TABS",
   "comment": "흐느적거리는 괴물 군대를 이끌고 싸우는 게임이다요\n물리 시스템이 엄청 흐느적거린다네요 직접 유닛도 만들 수 있대요"
  },
- "https://store.steampowered.com/app/5113930/#w2026-12-14": {
-  "heading": "履歴死ョ",
-  "comment": "한밤중 사무실에서 이력서에 도장을 찍어 지원자를 뽑는 일본 공포게임이다요\n그중에 사람이 아닌 것이 섞여 있어서 찾아내야 하고, 뽑은 사람에 따라 결말이 달라진다네요"
- },
- "https://store.steampowered.com/app/5337750/#w2026-12-14": {
-  "heading": "Below the Ashes",
-  "comment": "하늘이 불탄 뒤 지하로 내려가 무리를 이끄는 생존 게임이다요\n혼자서도 되고 최대 8명까지 온라인 협동으로 할 수 있다네요"
- },
  "https://www.wikitree.co.kr/articles/1184670": {
   "heading": "주술회전 시즌4",
   "comment": "주술회전 시즌4 예고편이 나왔다요\n2027년 10월에 방영되고 컬링 게임 2부를 그린대요"
@@ -2406,5 +2398,249 @@
    "priority": 2,
    "aside": ""
   }
+ },
+ "https://www.pennmike.com/news/articleView.html?idxno=134570": {
+  "heading": "해태 빅위시케이크",
+  "comment": "오예스보다 3배 큰 미니케이크형 초코케이크가 나왔다요\n케이스 안 제품 2개를 쌓으면 베이커리 미니케이크 크기라네요",
+  "food": {
+   "priority": 3,
+   "aside": "오예스를 쌓아 먹던 방식이 이제 아예 제품이 됐네요"
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097133": {
+  "heading": "CU 리센느 콜라보 상품 14종",
+  "comment": "CU에서 리센느 콜라보 호빵, 삼각김밥, 스낵 14종이 나왔다요\n띠부씰 190종도 함께 나온대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=790058": {
+  "heading": "플랜튜드 겨울 신메뉴 5종",
+  "comment": "식물성 외식 브랜드에서 겨울 국물 요리 신메뉴 5종이 나왔다요\n오차즈케, 떡만두국, 버섯 탕면 등 식물성 메뉴래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "http://www.biztribune.co.kr/news/articleView.html?idxno=364454": {
+  "heading": "풀무원푸드앤컬처 플랜튜드 겨울 신메뉴 5종",
+  "comment": "같은 플랜튜드 겨울 신메뉴와 두시반 소식을 다룬 중복 기사라 제외함",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.asiatoday.co.kr/kn/view.php?key=20261215001432186": {
+  "heading": "매머드커피 겨울 신메뉴 3종",
+  "comment": "뱅쇼, 군고구마, 초콜릿 등 겨울 음료 3종이 나왔다요\n17일 출시되는 겨울 시즌 한정 음료래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.twig24.com/news/2026/12/18/20261218500255": {
+  "heading": "옥된장 동인동 매운소갈비찜",
+  "comment": "대구 동인동 찜갈비를 옥된장 방식으로 바꾼 매운소갈비찜이 나왔다요\n매콤한 양념의 뼈갈비에 마늘이나 치즈 토핑을 고를 수 있대요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/Dg8lZyovBfR/": {
+  "heading": "롯데 생초코파이 스트로베리",
+  "comment": "화이트초코 코팅에 딸기크림을 채운 생초코파이 딸기맛이 나왔다요\n겨울 시즌 한정이고 단품 55g 정가는 4,000원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_4_cwvIsz/": {
+  "heading": "CU 귀멸의 칼날 햄버거 2종",
+  "comment": "귀멸의 칼날 캐릭터 패키지를 입은 햄버거 2종이 나왔다요\n불고기 패티와 치즈, 스테이크 소스가 들어가고 12월 15일 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/reel/DhEt2QLBnOj/": {
+  "heading": "GS25 역전할머니맥주 파인애플 할맥",
+  "comment": "역전할머니맥주와 협업한 파인애플 할맥 캔 맥주가 나왔다요\n첫맛은 달콤하고 끝맛은 쌉싸름하며 1캔 4,500원이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg9kiNyBbZm/": {
+  "heading": "GS25 로로멜로 몰랑이 아이스브륄레 딸기맛",
+  "comment": "설탕 코팅을 깨면 딸기 아이스크림이 나오는 브륄레가 나왔다요\n바삭한 설탕 코팅 아래 부드러운 딸기 아이스크림이 든대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_X4QZB8Ey/": {
+  "heading": "공차 브리또 신메뉴 3종",
+  "comment": "양념 치킨, 간장 불고기, 트러플 베이컨 브리또가 나왔다요\n12월 16일부터 공차 매장에서 판매된다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg_y4TiB1W9/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 프랄린 쉐이크",
+  "comment": "길리안 헤이즐넛 프랄린 아이스크림 쉐이크가 나왔다요\n초콜릿 드리즐을 얹어 꾸덕하고 진한 맛이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhEam6gGRIX/": {
+  "heading": "버거킹 플레임그라운드 시그니처 버거 3종",
+  "comment": "게우 버거, 메르게즈 버거, 서프 앤 터프 버거가 나왔다요\n자숙 전복, 양고기 소시지, 랍스터와 와퍼 패티가 들어간대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhEae-pnMYw/": {
+  "heading": "버거킹 스윗 버거 2종과 스모어 핫초코",
+  "comment": "라즈베리 크림치즈와 누텔라 바나나 스윗 버거가 나왔다요\n스모어 핫초코도 함께 나오고 12월 18일 판매 시작이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.koreaittimes.com/news/articleView.html?idxno=160155": {
+  "heading": "농심 삼계탕라면",
+  "comment": "삼계탕사발면을 봉지면으로 만든 삼계탕라면이 나왔다요\n깊은 닭 육수와 은은한 인삼 향이 특징이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612160820206788": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜과 피칸이 들어간 파이로얄 버거가 나왔다요\n겨울 시즌 신제품으로 출시됐대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.msn.com/ko-kr/%EC%9D%8C%EC%8B%9D-%EB%B0%8F-%EC%9D%8C%EB%A3%8C/%EB%A0%88%EC%8B%9C%ED%94%BC/%EA%B8%88%EB%94%B8%EA%B8%B0-%EC%98%A4%EB%AA%85-%EB%B2%97%EC%9E%90-%EC%8B%A0%EB%A9%94%EB%89%B4-%EC%8F%9F%EC%95%84%EC%A1%8C%EB%8B%A4-%EC%84%A4%EB%B9%99-%ED%8F%B4%EB%B0%94%EC%85%8B-%EB%82%A8%EC%96%91%EC%9C%A0%EC%97%85-%EA%B2%A8%EC%9A%B8-%EB%94%B8%EA%B8%B0-%ED%8A%B9%EC%88%98-%EA%B3%B5%EB%9E%B5-ss%EC%9C%A0%ED%86%B5/ar-AA2jD5rC": {
+  "heading": "설빙·폴바셋·남양유업 겨울 딸기 신메뉴",
+  "comment": "여러 회사의 딸기 신메뉴를 한데 묶은 기사라 제외함",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.nanumy.co.kr/news/articleView.html?idxno=4012395": {
+  "heading": "공차코리아 브리또 신메뉴 3종",
+  "comment": "10번 공차 브리또 신메뉴와 같은 내용을 다뤄 중복이라 제외함",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://news.bbsi.co.kr/news/articleView.html?idxno=4125115": {
+  "heading": "더벤티 겨울 딸기 신메뉴 5종",
+  "comment": "19번과 같은 더벤티 딸기 신메뉴 소식이라 중복이라 제외함",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://kfdn.co.kr/74331": {
+  "heading": "더벤티 겨울 딸기 신메뉴 5종",
+  "comment": "리얼 딸기 비타민주스 등 딸기 음료 4종과 딸기크림도넛이 나왔다요\n딸기 밀크티 폼라떼와 딸기 초코 요아떼도 포함됐다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612200630530533": {
+  "heading": "삼양식품 불닭 중국 자싱공장 가동 소식",
+  "comment": "해외 공장 가동과 생산 능력 소식이라 신상품 설명이 아니다요\n수동 검토용으로 남긴다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://sports.donga.com/economy/article/all/20261220/135231005/1": {
+  "heading": "스타벅스 리치 밀크 카페 라떼",
+  "comment": "스타벅스에서 리치 밀크 카페 라떼가 나왔다요\n에스프레소 라떼보다 우유의 맛과 질감을 바꾼 음료라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612201358331631": {
+  "heading": "세븐일레븐 로스카츠산도",
+  "comment": "국내산 냉장 통등심을 넣은 편의점 샌드위치가 나왔다요\n지난 8일 선보인 프리미엄 간편식이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.gosiweek.com/article/1065601390547067": {
+  "heading": "청년피자 청산갈비가든피자",
+  "comment": "돼지갈비 풍미를 담은 청년피자 신메뉴가 나왔다요\n돼지갈비를 주재료로 삼은 피자라네요",
+  "food": {
+   "priority": 2,
+   "aside": "갈비가 피자 위에 올라간 조합은 처음 봐요"
+  }
+ },
+ "https://www.instagram.com/p/DhCw9uENfhL/": {
+  "heading": "세븐일레븐 어드벤트 캘린더 디저트",
+  "comment": "테리스 오렌지 초콜릿과 쿠키 틴 등 크리스마스 디저트가 나왔다요\n테리스 오렌지 초콜릿은 밀크와 다크 각 9,000원이라네요",
+  "food": {
+   "priority": 3,
+   "aside": "틴케이스가 캘린더 칸 역할까지 하는지는 적혀 있지 않네요"
+  }
+ },
+ "https://www.newspim.com/news/view/20261221000150": {
+  "heading": "뉴트리 지노마스터 크랜베리",
+  "comment": "요로 건강 기능성을 내세운 크랜베리 건강기능식품이 나왔다요\n2030 여성의 생활 패턴을 고려해 간편하게 챙기는 제품이라네요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/967050/#w2026-12-14": {
+  "heading": "Pacify",
+  "comment": "PAH사를 위해 초자연 생물을 제압하고 포획하는 온라인 협동 호러 게임이다요\n최대 6명이 같이 할 수 있고 레벨마다 스토리랑 몬스터가 다르대요"
+ },
+ "https://store.steampowered.com/app/4738100/#w2026-12-14": {
+  "heading": "1000만 픽셀",
+  "comment": "수백만 개 픽셀 속에서 황금 픽셀 하나를 찾는 증분형 게임이다요\n탐험이랑 침식이 테마라네요"
+ },
+ "https://store.steampowered.com/app/5608670/#w2026-12-14": {
+  "heading": "Bow Before the Horde",
+  "comment": "거대한 군단을 키워서 인류를 멸망시키는 인크리멘털 게임이다요\n능력 강화하고 병력 레벨 올리면서 보석 모으는 게임이래요"
+ },
+ "https://www.yhtoday.co.kr/news/articleView.html?idxno=79593": {
+  "heading": "드래곤 플라이트 키우기",
+  "comment": "드래곤 플라이트를 방치형 수집 게임으로 바꾼 모바일 신작이다요\n원작 주인공 써니랑 엘리자베스가 중심이라네요"
+ },
+ "https://store.steampowered.com/app/5684780/": {
+  "heading": "DJMAX RESPECT V V STAGE OST",
+  "comment": "DJMAX RESPECT V의 V STAGE 사운드트랙이 나왔다요"
+ },
+ "https://store.steampowered.com/app/5335510/": {
+  "heading": "Moon Sweepers",
+  "comment": "달 전체를 청소하면서 달 먼지를 모아 파는 게임이다요\n시작 장비는 칫솔 하나이고 최대 16명이 같이 할 수 있대요"
+ },
+ "https://dpg.danawa.com/news/view?boardSeq=60&listSeq=6090120": {
+  "heading": "유유백서 정상무술회 버닝 스피릿 사전예약",
+  "comment": "유유백서 기반 수집형 RPG 모바일 게임이 나왔다요\n앱스토어랑 구글 플레이에서 사전예약을 시작했대요"
+ },
+ "https://www.newspim.com/news/view/20261218000132": {
+  "heading": "앵그리버드 3 레드 실버 코스튬 무대인사",
+  "comment": "앵그리버드 3가 24일에 개봉한다요\n레드랑 실버 코스튬 무대인사도 한대요"
+ },
+ "https://www.newstap.co.kr/news/articleView.html?idxno=340656": {
+  "heading": "크런치롤 2027 겨울 애니 28편",
+  "comment": "크런치롤에서 겨울 애니 라인업 28편이 나왔다요\n그중 14편은 국내 독점으로 공개된대요"
  }
 }
