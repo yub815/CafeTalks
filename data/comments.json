@@ -2627,14 +2627,6 @@
    "aside": ""
   }
  },
- "https://www.instagram.com/reel/DhPrsD3uzET/": {
-  "heading": "CU 리센느 호빵 2종",
-  "comment": "고기와 야채를 꽉 채운 야호빵과 매콤 소세지호빵이 나왔다요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/DhPTyYgSf1P/": {
   "heading": "이마트24 겹겹이 초코찹쌀롤",
   "comment": "쫀득한 찹쌀떡에 초코필링을 겹겹이 말아 만든 디저트가 나왔다요",
@@ -2830,5 +2822,53 @@
  "https://www.cineplay.co.kr/ko-kr/articles/31436": {
   "heading": "극장판 약사의 혼잣말 망비의 비보",
   "comment": "약사의 혼잣말 극장판이 2027년 1월 20일 국내 개봉으로 확정됐다요\n천재 약사 마오마오가 보물 수수께끼와 황비의 시신 비밀을 파헤치는 궁중 추리물이라네요"
+ },
+ "https://www.instagram.com/p/DhPkU_whfei/": {
+  "heading": "스타벅스 딸기 단팥 카스텔라 샌드",
+  "comment": "카스텔라 사이에 딸기와 저지 우유 크림을 넣은 샌드가 나온다요\n단팥을 얇게 펴 발라 은은한 단맛을 더했고 12월 29일 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": "산도 열풍 만든 곳이랑 손잡은 거라 기대가 되네요"
+  }
+ },
+ "https://www.instagram.com/reel/DhO8Kbktnc9/": {
+  "heading": "더벤티 딸기 신메뉴 5종",
+  "comment": "딸기 초코요아떼와 딸기 밀크티 폼라떼 등 딸기 음료와 도넛이 나왔다요\n리얼 딸기 비타민 주스와 퐁신 딸기크림 도넛도 포함됐다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhSeGs3w_tf/": {
+  "heading": "GS25 키레토 레몬 155ML",
+  "comment": "레몬 1개분 과즙을 담은 일본 레몬 음료가 GS25에 들어온다요\n비타민C 1,350mg에 탄산감도 있고 12월 31일부터 3,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhSQYVBzI1X/": {
+  "heading": "GS25 펀쿡 닭양쌈",
+  "comment": "촉촉한 닭가슴살을 양배추로 돌돌 말아 6알로 담은 닭양쌈이 나왔다요\n한 팩 145kcal에 단백질 15g이고 2,900원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "닭가슴살 먹는 방식이 꽤 신선하네요"
+  }
+ },
+ "https://www.instagram.com/p/DhSD9mbBHxc/": {
+  "heading": "CU 귀멸의 칼날 빵 5종",
+  "comment": "탄지로 초코회오리빵 등 캐릭터 빵 5종이 순차 출시된다요\n띠부씰이 랜덤으로 들어 있고 12월 23일부터 2,600~3,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "띠부씰 93종이면 다 모으기는 쉽지 않겠네요"
+  }
+ },
+ "https://www.instagram.com/p/Dg__z0kN66K/": {
+  "heading": "세븐일레븐 모둠초밥 4,900원",
+  "comment": "호불호 없는 토핑으로 구성한 모둠초밥이 신상으로 나왔다요\n재고찾기로 입고 여부를 미리 확인할 수 있다고 하네요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
  }
 }
