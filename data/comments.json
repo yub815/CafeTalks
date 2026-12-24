@@ -2970,5 +2970,93 @@
  "https://www.inven.co.kr/board/party/6553/798": {
   "heading": "트릭컬 리바이브 신규 사복",
   "comment": "트릭컬 리바이브에 골디가 준비한 사도들의 신규 테마 사복이 나왔다요\n12월 24일 업데이트에서 확인할 수 있대요"
+ },
+ "https://www.instagram.com/reel/DhULopDhgwG/": {
+  "heading": "맥도날드 행운버거 골드 스페셜팩",
+  "comment": "행운버거 골드 스페셜에 컬리 후라이와 골드 맥피즈를 더한 팩이 나왔다요\n12월 28일 오전 10시 30분부터 판매를 시작한대요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "http://www.businessreport.kr/news/articleView.html?idxno=55963": {
+  "heading": "끌레도르 호그와트 기숙사 배정 모자",
+  "comment": "해리포터 기숙사 배정 모자를 입체로 재현한 아이스크림이 나왔다요\n빙그레가 국내에서 처음 선보이는 3D 바 아이스크림이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.hankyung.com/article/202612224501g": {
+  "heading": "크라운 빅콘·키커바 레드벨벳 2종",
+  "comment": "레드벨벳 케이크 풍미를 입힌 빅콘과 키커바 스낵 2종이 나왔다요\n빅콘은 기존 콘 스낵보다 크기를 약 70% 키워 식감을 살렸대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.diarypoint.com/news/articleView.html?idxno=8414": {
+  "heading": "CU·세븐일레븐 딸기머랭롤 4900원 신상",
+  "comment": "제목의 CU와 본문의 세븐일레븐 상품이 달라 수동 검토가 필요함",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhRzOI3tQZz/": {
+  "heading": "세븐일레븐 치로루초코딸기모찌",
+  "comment": "후쿠오카산 아마오우 딸기 100%를 쓴 초코딸기모찌가 나왔다요\n일본 치로루 모찌의 신상 맛으로 2,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhM_7OuISvD/": {
+  "heading": "CU 크라운 빅콘·키커바 레드벨벳 2종",
+  "comment": "빅콘과 키커바에 레드벨벳 맛을 입힌 스낵 2종이 나왔다요\n키커바는 밀크초콜릿에 레드벨벳 크림치즈를 더했고 12월 24일 출시래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhPlPIdNOeO/": {
+  "heading": "삼립 황치즈호빵",
+  "comment": "올해 인기였던 황치즈 맛을 넣은 호빵이 겨울 간식으로 나왔다요\n단짠 고소한 맛으로 1입 1,900원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "황치즈가 호빵에도 들어갈 줄은 몰랐네요"
+  }
+ },
+ "https://www.instagram.com/p/DhUuTg_hBOT/": {
+  "heading": "기린 하레카제 캔 500ml",
+  "comment": "맥아 100%에 일본산 이부키 홉을 쓴 기린 하레카제 캔맥주가 나온다요\n17년 만의 신작으로 12월 30일 출시 예정이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhUY2S2hteV/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 솔티드 카라멜",
+  "comment": "헤이즐넛, 솔티드 카라멜, 초콜릿 풍미가 차례로 이어지는 아이스크림이 나왔다요\n길리안 초콜릿 협업 맛이라 진한 초콜릿 풍미가 특징이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhCw9uENfhL/": {
+  "heading": "세븐일레븐 어드벤트 캘린더 간식 4종",
+  "comment": "오렌지 초콜릿과 버터쿠키 등 수입 간식 여러 종이 나왔다요\n테리스 오렌지 초콜릿은 밀크와 다크 두 맛으로 각 9,000원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "오르골 달린 뮤지컬 틴이 제일 비싸네요"
+  }
+ },
+ "https://www.instagram.com/reel/DhVNo-Zhi-y/": {
+  "heading": "KFC 둠 징어 버거 어벤져스 둠스데이 협업",
+  "comment": "어벤져스 둠스데이 콜라보로 둠 징어 버거가 새로 나왔다요\n본문에 재료와 맛 설명이 없어 정보가 적다요",
+  "food": {
+   "priority": 1,
+   "aside": "이름만 보면 꽤 매콤할 것 같아요"
+  }
  }
 }
