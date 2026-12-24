@@ -2603,21 +2603,9 @@
   "heading": "밥스 버거스 패밀리 가이 아메리칸 대드 FOX 2월 방송",
   "comment": "FOX 겨울 시즌 추가 방영 일정이 나왔다요\n2월 21일 일요일 패밀리 가이 시즌 25 첫 방송부터 시작이래요"
  },
- "https://times.abema.tv/ko/articles/-/10298929": {
-  "heading": "도원암귀 2기 닛코·게곤 폭포 편",
-  "comment": "도원암귀 2기 클라이맥스 비주얼이 나왔다요\n제2쿨은 2027년 4월부터 방송 시작이래요"
- },
  "https://times.abema.tv/ko/articles/-/10298884": {
   "heading": "이사야마 선생님은 잘 지냅니다 카지 유우키 진격의 투샷",
   "comment": "성우 카지 유우키가 이사야마 하지메와 찍은 투샷을 올렸다요\n팬들 반응이 엄청 뜨겁대요"
- },
- "http://www.newslock.co.kr/news/articleView.html?idxno=143147": {
-  "heading": "롯데칠성 마키키 샴페인 뽀므리 브뤼",
-  "comment": "제목은 뽀므리 8종 수입이지만 본문은 마키키 샴페인 한 제품 소식이다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
  },
  "https://www.etnews.com/20261223000059": {
   "heading": "세븐일레븐 헬로키티하트티라미수",
@@ -2633,14 +2621,6 @@
   "food": {
    "priority": 3,
    "aside": "찹쌀떡이랑 초코 조합은 어떤 맛일까요"
-  }
- },
- "https://www.beyondpost.co.kr/view.php?ud=20261223092219616646a9e4dd7f_30": {
-  "heading": "소노인터내셔널 무안 특산물 겨울 음료 3종",
-  "comment": "전남 무안 특산물을 쓴 겨울 한정 음료 3종이 나왔다요",
-  "food": {
-   "priority": 2,
-   "aside": ""
   }
  },
  "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160288809303156": {
@@ -2747,14 +2727,6 @@
    "aside": ""
   }
  },
- "https://www.diarypoint.com/news/articleView.html?idxno=8414": {
-  "heading": "백화점 머랭롤 오픈런, CU·세븐일레븐 4900원 신상",
-  "comment": "CU와 세븐일레븐 신상을 함께 묶은 기사라 제품별 확인이 필요하다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://www.newsquest.co.kr/news/articleView.html?idxno=307622": {
   "heading": "이마트 창립 33주년 2차 할인",
   "comment": "창립 기념 할인 행사 소식이라 신상품 정보가 없다요",
@@ -2787,25 +2759,13 @@
   "heading": "슈레드 어 빌리언",
   "comment": "돈더미를 맨손으로 집고 양동이로 퍼 담아서 파쇄기에 넣는 1인칭 인크리멘탈 게임이다요\n목표는 10억 달러 파쇄래요"
  },
- "https://store.steampowered.com/app/5279840/#w2026-12-21": {
-  "heading": "SCRAPSCRAP",
-  "comment": "인류가 남긴 쓰레기를 치우는 로봇이 되는 물리 기반 인크리멘탈 게임이다요\n최대 2명까지 친구랑 같이 할 수 있대요"
- },
  "https://store.steampowered.com/app/5129170/#w2026-12-21": {
   "heading": "LumberBoy",
   "comment": "도끼 하나로 시작해서 숲의 전설적인 벌목꾼으로 키워가는 벌목 인크리멘탈 게임이다요"
  },
- "https://store.steampowered.com/app/4124340/#w2026-12-21": {
-  "heading": "Perceptum",
-  "comment": "실종된 가족을 조사하는 영매가 되는 심리 공포 게임이다요\n눈을 감고 소리를 듣고 거울로 봐서 벽 안의 진실을 찾는대요"
- },
  "https://www.straightnews.co.kr/news/articleView.html?idxno=318181": {
   "heading": "컴투스 도원암귀",
   "comment": "애니메이션 IP 기반 턴제 RPG 게임이다요\n정식 제목은 도원암귀 Crimson Inferno래요"
- },
- "https://www.ceoscoredaily.com/page/view/2026122213413465210": {
-  "heading": "아스트라에 오라티오",
-  "comment": "서브컬처 감성의 신작 게임이다요\n내년 1분기에 글로벌 출시 예정이래요"
  },
  "https://hypebeast.kr/2026/12/one-piece-film-god-valley-teaser-trailer-japan-release-date-eiichiro-oda": {
   "heading": "원피스 필름 갓 밸리",
@@ -2870,5 +2830,145 @@
    "priority": 2,
    "aside": ""
   }
+ },
+ "https://www.hankyung.com/article/202612249590g": {
+  "heading": "세븐일레븐 마키키 와인 신제품 2종",
+  "comment": "하정우 세계관의 마키키 와인 세 번째 시리즈 2종이 나왔다요\n편의점 전국 매장에 풀린 연말 홈파티용 와인이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.kmpnews.co.kr/news/articleView.html?idxno=74750": {
+  "heading": "JW생활건강 수분대체음료 아쿠아톡",
+  "comment": "당류와 열량을 낮춘 수분보충용 음료 아쿠아톡이 나왔다요\n간편하게 마시는 음료형 특수용도식품이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.gukjenews.com/news/articleView.html?idxno=3791405": {
+  "heading": "소노인터내셔널 무안 특산물 겨울 한정 음료 3종",
+  "comment": "전남 무안 특산물을 쓴 겨울 한정 음료 3종이 나왔다요\n자색고구마를 더해 진하고 묵직한 단맛을 살렸대요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.gosiweek.com/article/1065574922705848": {
+  "heading": "멕시카나 오리지널 양념치킨 가정간편식",
+  "comment": "양념치킨 제조 노하우를 담은 간편식 양념치킨이 나왔다요\n집에서 데워 먹는 양념치킨 가정간편식이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.gosiweek.com/article/1065574581719512": {
+  "heading": "소미담 딸기 겨울 시즌 음료 4종",
+  "comment": "딸기를 활용한 겨울 시즌 음료 4종이 나왔다요\n딸기의 상큼함과 달콤함을 여러 방식으로 살렸대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.nbntv.co.kr/news/articleView.html?idxno=4029575": {
+  "heading": "이디야커피 국립중앙박물관 매장 전통 디저트 5종",
+  "comment": "특정 매장 입점과 확대 소식이라 상품 정보가 부족해 제외",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.news1.kr/industry/distribution/6396216": {
+  "heading": "해태제과 한입 연양갱 2종 출시",
+  "comment": "제목은 연양갱인데 본문은 오예스 빅위시케이크라 수동 검토 필요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dg8uwS4tYPh/": {
+  "heading": "세븐일레븐 딸기듬뿍 스무디",
+  "comment": "딸기를 듬뿍 넣은 스무디가 편의점에 나왔다요\n정가는 3,000원이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhRZeUkIxIp/": {
+  "heading": "세븐일레븐 마키키 샴페인 뽀므리 브뤼 외 신제품",
+  "comment": "뽀므리 브뤼 샴페인과 까바 스파클링이 새로 나왔다요\n샴페인 750ml는 59,900원, 까바는 18,900원이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.corporateeconomic.com/news/articleView.html?idxno=76396": {
+  "heading": "탄탄면공방 불곱창탄탄면 2종",
+  "comment": "소곱창을 올린 탄탄면 신메뉴 2종이 나왔다요\n마라 맛을 더한 버전도 함께 나왔대요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.enetnews.co.kr/news/articleView.html?idxno=57801": {
+  "heading": "강다짐 삼각김밥 치즈 쫄순두부",
+  "comment": "쫄순두부에 치즈를 넣은 삼각김밥이 나왔다요\n29일부터 매장에서 판매한대요",
+  "food": {
+   "priority": 3,
+   "aside": "쫄순두부가 김밥 속에서 질감을 지킬 수 있을지?"
+  }
+ },
+ "https://news.jkn.co.kr/post/1191463": {
+  "heading": "노브랜드 세스크멘슬 협업 샤퀴테리 7종",
+  "comment": "샤퀴테리를 활용한 스낵과 간편식 등 7종이 나왔다요\n성수동 육가공 브랜드 세스크멘슬과의 협업 상품이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.hankyung.com/article/202612238294g": {
+  "heading": "물량 동난 위스키 출시 소식",
+  "comment": "제품명과 특징이 본문에 없어 정보가 부족하다요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098333": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "솔티드 카라멜 필링과 크림치즈, 피칸을 넣은 파이로얄이 나왔다요\n정상가 3,000원이고 올데이스낵에서는 2,300원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/5337750/#w2026-12-14": {
+  "heading": "Below the Ashes",
+  "comment": "하늘이 불타고 40년 뒤 지하로 내려가 살아남는 생존 게임이 나왔다요\n크루를 이끌고 붕괴와 홍수, 어둠을 뚫고 깊은 곳의 존재와 싸운대요\n혼자도 되고 최대 8명 온라인 협동도 된대요"
+ },
+ "https://www.youtube.com/watch?v=pEsd1XLExz0#w2026-12-21": {
+  "heading": "픽셀 슬래쉬",
+  "comment": "확률형 아이템이 들어있는 모바일 MMORPG 신작이 나왔다요\n도깨비의세계 쪽에서 나온 게임이라네요"
+ },
+ "https://store.steampowered.com/app/5425000/#w2026-12-21": {
+  "heading": "Dock 7",
+  "comment": "레이저로 멈춘 배를 한 겹씩 벗겨 내고 빈 도크를 채워 가는 코지 해체 게임이 나왔다요\n타이머도 빚도 게임 오버도 없대요"
+ },
+ "https://www.msn.com/ko-kr/news/other/2026-%EA%B2%8C%EC%9E%84-%EA%B2%B0%EC%82%B0-%EA%B8%80%EB%A1%9C%EB%B2%8C-%ED%9D%A5%ED%96%89%EC%9E%91%EC%9D%80-%EC%9B%83%EA%B3%A0-%EB%B6%80%EC%A7%84%EC%9E%91%EC%9D%80-%EC%83%9D%EC%A1%B4-%EA%B8%B0%EB%A1%9C/ar-AA2k9uiY": {
+  "heading": "2026 게임 결산 붉은사막 700만장",
+  "comment": "올해 국내 게임업계 결산 이야기가 나왔다요\n붉은사막이 글로벌 누적 700만장을 넘겼대요"
+ },
+ "https://www.khgames.co.kr/news/articleView.html?idxno=311635": {
+  "heading": "라이트 워즈 AR",
+  "comment": "스마트폰 카메라로 주변 공간에서 레이저 총 쏘는 태그 게임이 나왔다요\n2024년 출시작인데 구글플레이 무료 게임 1위까지 올랐대요"
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=791996": {
+  "heading": "울려라! 유포니엄 최종악장 극장판",
+  "comment": "교토 애니메이션의 울려라! 유포니엄 마지막 극장판이 나왔다요\n2027년 1월 롯데시네마 단독 개봉이래요"
+ },
+ "https://www.inven.co.kr/board/party/6553/798": {
+  "heading": "트릭컬 리바이브 신규 사복",
+  "comment": "트릭컬 리바이브에 골디가 준비한 사도들의 신규 테마 사복이 나왔다요\n12월 24일 업데이트에서 확인할 수 있대요"
  }
 }
