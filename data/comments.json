@@ -343,10 +343,6 @@
   "heading": "아주르 프로밀리아",
   "comment": "넥슨 서브컬처 신작 모바일 게임이다요\n확률형 아이템이 포함돼 있대요"
  },
- "https://store.steampowered.com/app/3739580/#w2026-11-23": {
-  "heading": "Korridor",
-  "comment": "악마 무리를 쏘며 싸우는 게이트 슈터 로그라이크 게임이다요\n업그레이드 빌드 짜는 재미가 있대요"
- },
  "https://store.steampowered.com/app/5583410/#w2026-11-23": {
   "heading": "The Longest Sword",
   "comment": "팔 길이에서 시작해 끝없이 길어지는 검을 키우는 게임이다요\n동전 모아서 업그레이드하고 환생하는 방식이래요"
@@ -362,10 +358,6 @@
  "https://store.steampowered.com/app/5099290/": {
   "heading": "Dub Night Live",
   "comment": "마이크 잡고 인터넷 영상들을 친구들이랑 재더빙하는 게임이다요\n최대 8명이 배역 맡고 녹음 끝나면 다 같이 완성본 들어본대요"
- },
- "https://store.steampowered.com/app/5510420/": {
-  "heading": "Dead by Daylight: Terrifier",
-  "comment": "Dead by Daylight에 테리파이어랑 시에나 쇼가 안갯속에서 등장하는 애드온이다요\n구매하면 아트 크리스피 시리얼 부적이랑 클라운 카페 배너가 잠금 해제된대요"
  },
  "https://store.steampowered.com/app/4253570/": {
   "heading": "Reshine",
@@ -526,10 +518,6 @@
  "https://store.steampowered.com/app/4640230/#w2026-11-23": {
   "heading": "Counter Targets Clicker",
   "comment": "표적 맞추고 돈 벌어서 업그레이드하는 짧은 증분 사격 게임이다요\n나만의 무기를 찾아서 커스터마이징하는 재미가 있대요"
- },
- "https://store.steampowered.com/app/5210790/": {
-  "heading": "Company of Heroes 3 Operation Torch",
-  "comment": "1942년 북아프리카에서 미군 부대를 이끄는 전략 게임이다요\n내러티브 중심 캠페인으로 실전에서 단련된 부대를 키운대요"
  },
  "https://www.khgames.co.kr/news/articleView.html?idxno=310613": {
   "heading": "슈퍼캣 데스크톱 지갑전사",
@@ -2519,14 +2507,6 @@
    "aside": ""
   }
  },
- "https://www.lawissue.co.kr/view.php?ud=202612220941163235204ead0791_12": {
-  "heading": "카페일마지오 호지라떼·마스카포네 호지라떼·귤배차",
-  "comment": "볶은 차의 구수한 풍미에 우유를 더한 겨울 음료 3종이 나왔다요\n23일부터 판매한다고 해요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.mhns.co.kr/news/articleView.html?idxno=773333": {
   "heading": "명륜진사갈비 단짠데리야끼 닭꼬치",
   "comment": "담백한 닭고기에 달콤짭짤한 데리야끼 소스를 더한 닭꼬치가 나온다요\n12월 23일부터 기간 한정으로 판매한대요",
@@ -2641,14 +2621,6 @@
   "food": {
    "priority": 3,
    "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhPJVptI_k1/": {
-  "heading": "세븐일레븐 마이스윗피아노 딸기 디저트 8종",
-  "comment": "생딸기 샌드와 딸기모찌 등 딸기 디저트 8종이 나왔다요",
-  "food": {
-   "priority": 3,
-   "aside": "딸기 말고 베리 마카롱도 끼어 있네요"
   }
  },
  "https://www.instagram.com/p/DhPsafsBPin/": {
@@ -2875,25 +2847,9 @@
    "aside": ""
   }
  },
- "https://www.news1.kr/industry/distribution/6396216": {
-  "heading": "해태제과 한입 연양갱 2종 출시",
-  "comment": "제목은 연양갱인데 본문은 오예스 빅위시케이크라 수동 검토 필요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/Dg8uwS4tYPh/": {
   "heading": "세븐일레븐 딸기듬뿍 스무디",
   "comment": "딸기를 듬뿍 넣은 스무디가 편의점에 나왔다요\n정가는 3,000원이래요",
-  "food": {
-   "priority": 2,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhRZeUkIxIp/": {
-  "heading": "세븐일레븐 마키키 샴페인 뽀므리 브뤼 외 신제품",
-  "comment": "뽀므리 브뤼 샴페인과 까바 스파클링이 새로 나왔다요\n샴페인 750ml는 59,900원, 까바는 18,900원이래요",
   "food": {
    "priority": 2,
    "aside": ""
@@ -2928,14 +2884,6 @@
   "comment": "제품명과 특징이 본문에 없어 정보가 부족하다요",
   "food": {
    "priority": 1,
-   "aside": ""
-  }
- },
- "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098333": {
-  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
-  "comment": "솔티드 카라멜 필링과 크림치즈, 피칸을 넣은 파이로얄이 나왔다요\n정상가 3,000원이고 올데이스낵에서는 2,300원이래요",
-  "food": {
-   "priority": 3,
    "aside": ""
   }
  },
@@ -2975,41 +2923,9 @@
    "aside": ""
   }
  },
- "http://www.businessreport.kr/news/articleView.html?idxno=55963": {
-  "heading": "끌레도르 호그와트 기숙사 배정 모자",
-  "comment": "해리포터 기숙사 배정 모자를 입체로 재현한 아이스크림이 나왔다요\n빙그레가 국내에서 처음 선보이는 3D 바 아이스크림이래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.hankyung.com/article/202612224501g": {
-  "heading": "크라운 빅콘·키커바 레드벨벳 2종",
-  "comment": "레드벨벳 케이크 풍미를 입힌 빅콘과 키커바 스낵 2종이 나왔다요\n빅콘은 기존 콘 스낵보다 크기를 약 70% 키워 식감을 살렸대요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.diarypoint.com/news/articleView.html?idxno=8414": {
-  "heading": "CU·세븐일레븐 딸기머랭롤 4900원 신상",
-  "comment": "제목의 CU와 본문의 세븐일레븐 상품이 달라 수동 검토가 필요함",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://www.instagram.com/p/DhRzOI3tQZz/": {
   "heading": "세븐일레븐 치로루초코딸기모찌",
   "comment": "후쿠오카산 아마오우 딸기 100%를 쓴 초코딸기모찌가 나왔다요\n일본 치로루 모찌의 신상 맛으로 2,500원이래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhM_7OuISvD/": {
-  "heading": "CU 크라운 빅콘·키커바 레드벨벳 2종",
-  "comment": "빅콘과 키커바에 레드벨벳 맛을 입힌 스낵 2종이 나왔다요\n키커바는 밀크초콜릿에 레드벨벳 크림치즈를 더했고 12월 24일 출시래요",
   "food": {
    "priority": 3,
    "aside": ""
@@ -3037,14 +2953,6 @@
   "food": {
    "priority": 3,
    "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhCw9uENfhL/": {
-  "heading": "세븐일레븐 어드벤트 캘린더 간식 4종",
-  "comment": "오렌지 초콜릿과 버터쿠키 등 수입 간식 여러 종이 나왔다요\n테리스 오렌지 초콜릿은 밀크와 다크 두 맛으로 각 9,000원이래요",
-  "food": {
-   "priority": 3,
-   "aside": "오르골 달린 뮤지컬 틴이 제일 비싸네요"
   }
  },
  "https://www.instagram.com/reel/DhVNo-Zhi-y/": {
@@ -3098,30 +3006,6 @@
  "https://www.etoday.co.kr/news/view/2664992": {
   "heading": "지그재그 뷰티 선론칭 상품 거래액 증가",
   "comment": "플랫폼의 거래액 실적을 다룬 기사라 신상품 소개가 아니다",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
- "https://www.dailypop.kr/news/articleView.html?idxno=106233": {
-  "heading": "노브랜드 세스크멘슬 협업 식품 7종",
-  "comment": "살라미향 러스크와 크림 파스타 등 협업 식품 7종이 나왔다요 / 세부 품목 외에 맛이나 판매 정보는 원문에 없다요",
-  "food": {
-   "priority": 1,
-   "aside": ""
-  }
- },
- "https://www.instagram.com/p/DhO0CajN9n-/": {
-  "heading": "세븐일레븐 마키키 스파클링 와인 신상",
-  "comment": "스페인 유기농 포도로 빚은 스파클링 마키키 까바가 나왔다요 / 샴페인 뽀므리 브뤼 750ml는 59,900원이라네요",
-  "food": {
-   "priority": 2,
-   "aside": ""
-  }
- },
- "https://go.seoul.co.kr/news/newsView.php?id=20261224500238": {
-  "heading": "담소소사골순대·육개장 얼큰순대국 직영점 사전 판매",
-  "comment": "직영점에서만 시범 판매하는 소식이라 제외 대상이다",
   "food": {
    "priority": 0,
    "aside": ""
@@ -3194,21 +3078,5 @@
  "https://www.youtube.com/watch?v=7V5RlmmPEJY#w2026-11-23": {
   "heading": "모노크롬",
   "comment": "로블록스에 있는 공포게임이다요\n현재 공포게임 1위라고 하네요"
- },
- "https://store.steampowered.com/app/5527800/": {
-  "heading": "No Asteroids",
-  "comment": "90일 뒤 소행성이 지구에 충돌하는 상황이라네요\n광부가 되어 소행성을 파내서 광석을 파는 게임이고 최대 8인 협동도 된대요"
- },
- "https://zdnet.co.kr/view/?no=20261123103414": {
-  "heading": "엠게임 귀혼키우기",
-  "comment": "엠게임 신작 모바일게임 귀혼키우기가 나왔다요\n사전예약자가 100만명이라네요"
- },
- "https://www.edaily.co.kr/News/Read?newsId=02768326645648672": {
-  "heading": "GTA6",
-  "comment": "락스타게임즈의 그랜드 테프트 오토6가 나왔다요\n출시 첫날 매출이 5조원대라네요"
- },
- "https://www.bntnews.co.kr/article/view/bnt202611260010": {
-  "heading": "GTA6 출시 하루 매출",
-  "comment": "그랜드 테프트 오토6가 나왔다요\n출시 하루 만에 매출이 37억9000만 달러라네요"
  }
 }

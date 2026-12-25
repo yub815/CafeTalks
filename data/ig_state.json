@@ -1,9 +1,9 @@
 {
  "ig_id": "17841434825670663",
  "seen": {
-  "cu_official": "2026-12-24T09:00:58+0000",
+  "cu_official": "2026-12-25T05:00:11+0000",
   "gs25_official": "2026-12-25T01:00:08+0000",
-  "7elevenkorea": "2026-12-25T01:00:04+0000",
+  "7elevenkorea": "2026-12-25T09:00:03+0000",
   "emart24_official": "2026-12-25T01:00:08+0000",
   "nongshim": "2026-12-24T23:02:04+0000",
   "lottewellfood": "2026-12-24T10:13:46+0000",
@@ -12,25 +12,25 @@
   "cjcheiljedang": "2026-12-24T08:02:24+0000",
   "starbuckskorea": "2026-12-25T01:00:02+0000",
   "mcdonalds_kr": "2026-12-24T02:57:24+0000",
-  "burgerkingkorea": "2026-12-25T01:00:31+0000",
-  "baskinrobbinskorea": "2026-12-24T08:00:07+0000",
+  "burgerkingkorea": "2026-12-25T07:00:59+0000",
+  "baskinrobbinskorea": "2026-12-25T07:00:01+0000",
   "parisbaguette_kr": "2026-12-25T00:00:04+0000",
   "lotteria_kr": "2026-12-21T01:00:07+0000",
   "kfc_korea": "2026-12-24T12:35:42+0000",
   "compose_coffee": "2026-12-22T01:00:03+0000",
-  "dunkin_kr": "2026-12-24T09:00:04+0000",
-  "kyochon_official": "2026-12-24T10:40:34+0000",
+  "dunkin_kr": "2026-12-25T01:41:16+0000",
+  "kyochon_official": "2026-12-25T05:47:36+0000",
   "gongcha_korea": "2026-12-25T01:00:57+0000",
   "seoulmilk_official": "2026-12-23T02:01:03+0000",
   "binggraekorea": "2026-12-24T05:00:04+0000",
   "sulbing.official": "2026-12-24T02:50:05+0000",
-  "pascucci_kr": "2026-12-24T02:00:07+0000",
-  "yogurtworld_official": "2026-12-24T06:25:56+0000",
+  "pascucci_kr": "2026-12-25T02:00:46+0000",
+  "yogurtworld_official": "2026-12-25T04:00:07+0000",
   "samlip.official": "2026-12-25T00:00:04+0000",
   "nobrandburger.official": "2026-12-24T03:00:07+0000",
   "sungsimdang_official": "2026-12-24T11:32:55+0000",
   "pizzamall.official": "2026-12-21T06:57:55+0000",
-  "theventi_official": "2026-12-24T06:47:44+0000",
+  "theventi_official": "2026-12-25T05:49:56+0000",
   "pulmuone": "2026-12-23T02:01:54+0000",
   "paulbassettkorea": "2026-12-23T08:00:16+0000"
  },
@@ -390,7 +390,7 @@
   "vincentcosmic.co.kr": 3,
   "gmail.com": 2
  },
- "last_collect": "2026-12-25T10:06+09:00",
+ "last_collect": "2026-12-25T22:33+09:00",
  "rejected": [
   "pulmuone_official",
   "maxim_official",
@@ -899,6 +899,12 @@
   "https://www.instagram.com/p/DhUmBRlI38x/": false,
   "https://www.instagram.com/p/DhO0CajN9n-/": true,
   "https://www.instagram.com/reel/DhWVbb7i8KF/": false,
-  "https://www.instagram.com/p/DhWjIF_hDoL/": false
+  "https://www.instagram.com/p/DhWjIF_hDoL/": false,
+  "https://www.instagram.com/p/DhSLGY_tJNk/": true,
+  "https://www.instagram.com/p/DhXRq1hNlWN/": true,
+  "https://www.instagram.com/p/DhUzel6NQ7k/": false,
+  "https://www.instagram.com/p/DhSK8I3N6as/": false,
+  "https://www.instagram.com/reel/DhXD319MTaR/": false,
+  "https://www.instagram.com/p/DhW3odiEcS7/": true
  }
 }
