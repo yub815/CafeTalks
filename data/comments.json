@@ -2887,10 +2887,6 @@
    "aside": ""
   }
  },
- "https://store.steampowered.com/app/5337750/#w2026-12-14": {
-  "heading": "Below the Ashes",
-  "comment": "하늘이 불타고 40년 뒤 지하로 내려가 살아남는 생존 게임이 나왔다요\n크루를 이끌고 붕괴와 홍수, 어둠을 뚫고 깊은 곳의 존재와 싸운대요\n혼자도 되고 최대 8명 온라인 협동도 된대요"
- },
  "https://www.youtube.com/watch?v=pEsd1XLExz0#w2026-12-21": {
   "heading": "픽셀 슬래쉬",
   "comment": "확률형 아이템이 들어있는 모바일 MMORPG 신작이 나왔다요\n도깨비의세계 쪽에서 나온 게임이라네요"
@@ -3051,10 +3047,6 @@
   "heading": "테라카드",
   "comment": "농장을 경영하는 로그라이크 덱빌딩 게임이다요\n카드로 작물, 동물, 건물을 놓고 서로 연결하는 게임이에요"
  },
- "https://store.steampowered.com/app/319510/#w2026-12-21": {
-  "heading": "파이브 나이츠 앳 프레디",
-  "comment": "프레디 피자가게에서 여름 알바를 하는 공포 게임이다요\n애니매트로닉 로봇들이 나오는 게임이에요"
- },
  "https://www.ceoscoredaily.com/page/view/2026122213413465210": {
   "heading": "엔씨·디나미스 원 아스오라",
   "comment": "서브컬처 신작 게임 아스트라에 오라티오(아스오라)가 나왔다요\n내년 1분기 글로벌 출시를 앞두고 있대요"
@@ -3062,10 +3054,6 @@
  "https://www.wikitree.co.kr/articles/1186244": {
   "heading": "붉은보석 한계돌파 업데이트",
   "comment": "MMORPG 붉은보석에 한계돌파 업데이트가 나왔다요\n대미지 상한이 4,000만에서 1억으로 올라갔대요"
- },
- "https://www.mk.co.kr/news/business/12242325": {
-  "heading": "2026 게임 이용자 조사",
-  "comment": "올해 국내 게임 이용률이 48.2%로 처음 50% 밑으로 떨어졌다요\n지난해엔 50.2%였대요"
  },
  "https://store.steampowered.com/app/5335510/": {
   "heading": "Moon Sweepers",
@@ -3078,5 +3066,193 @@
  "https://www.youtube.com/watch?v=7V5RlmmPEJY#w2026-11-23": {
   "heading": "모노크롬",
   "comment": "로블록스에 있는 공포게임이다요\n현재 공포게임 1위라고 하네요"
+ },
+ "https://www.jinsiltimes.org/20": {
+  "heading": "메가MGC커피 간식 신메뉴 출시 기사",
+  "comment": "판매 실적과 매장 흥행을 다룬 기사라 제외한다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "http://www.businessreport.kr/news/articleView.html?idxno=55963": {
+  "heading": "끌레도르 호그와트 기숙사 배정 모자 (빙그레)",
+  "comment": "제목은 끌레도르인데 본문은 빙그레 제품이라 브랜드가 달라 수동 검토가 필요하다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.hankyung.com/article/202612224501g": {
+  "heading": "크라운 빅콘·키커바 레드벨벳 2종",
+  "comment": "빅콘 레드벨벳과 키커바 레드벨벳 2종이 한정으로 나왔다요\n빅콘은 기존 콘 스낵보다 크기를 약 70% 키워 식감을 살렸다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.lawissue.co.kr/view.php?ud=202612220941163235204ead0791_12": {
+  "heading": "카페일마지오 호지라떼·귤배차 겨울 음료 3종",
+  "comment": "제목은 카페일마지오인데 본문은 메가MGC커피 메뉴라 브랜드가 달라 수동 검토가 필요하다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.diarypoint.com/news/articleView.html?idxno=8414": {
+  "heading": "백화점 머랭롤 오픈런, CU·세븐일레븐 신상",
+  "comment": "백화점 팝업 소식과 편의점 두 곳 신상이 섞인 여러 회사 모음이라 제외한다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.news1.kr/industry/distribution/6396216": {
+  "heading": "해태제과 한입 연양갱 2종",
+  "comment": "제목은 한입 연양갱인데 본문은 오예스 빅위시케이크라 상품이 달라 수동 검토가 필요하다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.dailypop.kr/news/articleView.html?idxno=106233": {
+  "heading": "노브랜드 세스크멘슬 협업 식품 7종",
+  "comment": "노브랜드가 세스크멘슬과 협업해 살라미향 러스크와 크림 파스타 등 식품 7종을 냈다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhPJVptI_k1/": {
+  "heading": "마이스윗피아노 딸기 디저트 8종 (세븐일레븐)",
+  "comment": "생딸기와 생크림, 딸기청크잼 등을 넣은 딸기 디저트 8종이 나왔다요\n딸기롤샌드 12/24, 초코에빠진딸기 등 일부는 12/23~12/25 출시예정이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhW3odiEcS7/": {
+  "heading": "요거트월드 메가 딸기폭탄",
+  "comment": "생딸기를 가득 담은 딸기 메뉴가 나왔다요\n함께 나오는 요월표 수제 딸기청을 곁들여 먹는다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhM_7OuISvD/": {
+  "heading": "CU 빅콘·키커바 레드벨벳",
+  "comment": "빅콘과 키커바에 레드벨벳 맛을 더한 크리스마스 스낵이 나왔다요\n12월 24일 출시이며 빅콘 1,700원, 키커바 1,500원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhSLGY_tJNk/": {
+  "heading": "세븐일레븐 겹겹이초코찹쌀롤",
+  "comment": "쫀득한 찹쌀 모찌에 초코 필링을 겹겹이 넣은 롤이 나왔다요\n가격은 4,500원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhO0CajN9n-/": {
+  "heading": "세븐일레븐 마키키 까바 스파클링",
+  "comment": "스페인 유기농 포도로 빚은 스파클링 와인 마키키까바가 나왔다요\n750ml 병 제품이고 18,900원이다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhCw9uENfhL/": {
+  "heading": "세븐일레븐 어드벤트 캘린더 디저트 신상",
+  "comment": "오렌지 조각 초콜릿, 뮤지컬 틴, 버터쿠키 틴 등 디저트가 나왔다요\n다네시타 크리스마스 틴 버터쿠키는 12,000원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhRZeUkIxIp/": {
+  "heading": "세븐일레븐 마키키 샴페인 뽀므리 브뤼",
+  "comment": "세계 3대 샴페인 하우스 뽀므리의 풍미를 담은 샴페인이 나왔다요\n750ml 병 제품이고 59,900원이다요",
+  "food": {
+   "priority": 2,
+   "aside": "청첩장 문구 얘기가 붙어 있어 웃기네요"
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098333": {
+  "heading": "버거킹 솔티드 카라멜 피칸 파이로얄",
+  "comment": "바삭한 파이지에 솔티드 카라멜 필링과 크림치즈, 피칸을 넣은 디저트가 나왔다요\n정상가는 3,000원이다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://go.seoul.co.kr/news/newsView.php?id=20261224500238": {
+  "heading": "담소소사골순대·육개장 얼큰순대국",
+  "comment": "기존 순대국보다 얼큰한 풍미를 살린 얼큰순대국이 나온다요\n매운맛 강도를 조절할 수 있게 했다요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098318": {
+  "heading": "백억커피 겨울 신메뉴 6종 (뱅쇼·마카롱)",
+  "comment": "포도와 블루베리, 레몬을 더한 레드베리 뱅쇼 등 겨울 음료가 나왔다요\n모카 벨벳 뱅쇼 라떼는 초콜릿과 에스프레소에 뱅쇼 산미를 더하고 초코 크림을 올렸다요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/762650/#w2026-12-21": {
+  "heading": "디필레이드",
+  "comment": "서부 시대를 배경으로 한 생존 요소 있는 도시 건설 게임이다요\n마을 세우고 거점 늘려서 주민들 먹을거리랑 자원 챙겨주는 재미가 있대요"
+ },
+ "https://www.youtube.com/watch?v=x298AGz1Eb4#w2026-12-21": {
+  "heading": "패스 오브 엑자일 2",
+  "comment": "어두운 판타지 배경의 핵앤슬래시 액션 RPG다요\n직업마다 빌드가 다양해서 캐릭터 키우는 재미가 쏠쏠하대요"
+ },
+ "https://store.steampowered.com/app/4260840/#w2026-12-21": {
+  "heading": "스트레인저 댄 헤븐",
+  "comment": "격동의 근대 일본을 배경으로 오갈 데 없는 사내들이 싸우는 드라마틱 어드벤처 게임이다요\n격투 액션이랑 쇼 비즈니스 운영해서 흥행사로 성공하는 재미가 있대요"
+ },
+ "https://store.steampowered.com/app/4210060/#w2026-12-21": {
+  "heading": "제로 시버트 2",
+  "comment": "폐허가 된 나라 자코프를 배경으로 한 탑다운 익스트랙션 슈터 게임이다요\n혼자 또는 친구랑 같이 헌트 나가서 돌연변이랑 산적 피하고 살아 돌아오는 게 핵심이래요"
+ },
+ "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992158": {
+  "heading": "게임 이용률 첫 50% 붕괴",
+  "comment": "국내 게임 이용률이 처음으로 50% 아래로 떨어진 통계가 나왔다요\n올해 48.2%로 작년보다 2%포인트 내려갔대요"
+ },
+ "https://www.srtimes.kr/news/articleView.html?idxno=221218": {
+  "heading": "연말연시 극장가 애니 4편",
+  "comment": "연말연시에 일본 애니 화제작 4편이 극장에 걸린다요\n천사의 알은 41년 만에 국내 스크린에 처음 공개된대요"
+ },
+ "https://times.abema.tv/ko/articles/-/10298929": {
+  "heading": "도원암귀 2기 닛코·게곤 폭포 편",
+  "comment": "도원암귀 2기 닛코·게곤 폭포 편 클라이맥스 비주얼이 나왔다요\n제2쿨은 2027년 4월부터 니혼TV 금요 시간대에서 방송한대요"
+ },
+ "https://www.newspim.com/news/view/20261223000319": {
+  "heading": "주니토니 첫 오리지널 극장판",
+  "comment": "키즈 콘텐츠 주니토니의 첫 오리지널 극장판 티저 포스터가 나왔다요\nCGV 단독으로 내년 1월 30일에 개봉한대요"
+ },
+ "https://www.inven.co.kr/board/party/6553/808": {
+  "heading": "명일방주 영롱한 소원 이벤트",
+  "comment": "명일방주 기간 한정 이벤트 영롱한 소원 PV가 나왔다요\n달빛 아래 소원이 이루어지길 바라는 분위기의 이벤트래요"
+ },
+ "https://www.diarypoint.com/news/articleView.html?idxno=8677": {
+  "heading": "극장판 치이카와 인어 섬의 비밀",
+  "comment": "극장판 치이카와 인어 섬의 비밀이 국내 누적 331만 명을 넘었다요\n엔딩 뒤에 쿠키 영상이 1개 있대요"
+ },
+ "https://www.ibabynews.com/news/articleView.html?idxno=158997": {
+  "heading": "하모프렌즈 EBS 협업 애니",
+  "comment": "진주시 캐릭터 하모프렌즈 애니메이션이 처음 공개된다요\n24일 오후 5시에 EBS 키즈 유튜브에서 1·2화를 볼 수 있대요"
+ },
+ "https://www.inven.co.kr/board/party/6553/820": {
+  "heading": "명일방주 붉게 물든 벨벳 애니 PV",
+  "comment": "명일방주 재개방 사이드스토리 붉게 물든 벨벳 애니메이션 PV가 나왔다요\n12월 26일 토요일 04:00부터 개방된대요"
+ },
+ "https://www.inven.co.kr/board/party/6553/818": {
+  "heading": "헤븐 번즈 레드 최종장 티저",
+  "comment": "헤븐 번즈 레드 메인 스토리 최종장 티저 무비가 나왔다요\n최종장은 2027년 3월에 공개된대요"
  }
 }
