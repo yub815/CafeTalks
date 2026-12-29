@@ -2990,5 +2990,37 @@
  "https://times.abema.tv/ko/articles/-/10300772": {
   "heading": "저를 센터로 만들어 주겠다고 맹세하겠어요? PV 1탄",
   "comment": "와타센 PV 1탄이랑 신규 일러스트가 나왔다요\nTV 도쿄 계열 6국에서 방송 예정이래요"
+ },
+ "https://www.instagram.com/p/DhNCv5iTiIB/": {
+  "heading": "컴포즈커피 겨울 전통차 대추쌍화차·청귤생강차",
+  "comment": "대추쌍화차와 청귤생강차 두 가지 겨울 전통차가 나왔다요\n대추의 은은한 달콤함과 쌍화의 쌉싸름함, 청귤의 상큼함과 생강의 알싸함이 특징이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.etnews.com/20261228000070": {
+  "heading": "세븐일레븐 세븐셀렉트 딸기듬뿍스무디",
+  "comment": "제철 딸기 과육이 듬뿍 들어간 즉석 스무디가 나왔다요\n전체 150g 중 딸기 과육이 110g으로 73.3%를 차지한대용",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhemD6YH_si/": {
+  "heading": "프리미엄 가나 더블베리 쇼콜라 붓세 케이크",
+  "comment": "진한 카카오 케이크에 블루베리·카시스베리 크림을 올린 케이크가 나왔다요\n블루베리 잼까지 더해 세 겹 레이어로 완성된 디저트라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.etnews.com/20261228000071": {
+  "heading": "GS25 밀크티·웰니스음료 핵심 전략 상품 육성 및 신제품 순차 출시",
+  "comment": "여러 회사와 협업한 밀크티 4종과 웰니스 음료를 묶은 전략 기사라 제외한다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
  }
 }
