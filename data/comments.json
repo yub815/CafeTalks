@@ -2527,10 +2527,6 @@
   "heading": "Ant Mill Inc",
   "comment": "개미 한 마리가 수천 마리 군체로 불어나는 인크리멘탈 게임이다요\n먹이 모으고 둥지 강화하면서 살아남는 게임이에요"
  },
- "https://store.steampowered.com/app/5279840/#w2026-12-21": {
-  "heading": "SCRAPSCRAP",
-  "comment": "인류가 남긴 쓰레기를 치우는 로봇이 되는 물리 기반 인크리멘탈 게임이다요\n최대 2명이랑 같이 할 수도 있어요"
- },
  "https://www.ceoscoredaily.com/page/view/2026122213413465210": {
   "heading": "엔씨·디나미스 원 아스오라",
   "comment": "서브컬처 신작 게임 아스트라에 오라티오(아스오라)가 나왔다요\n내년 1분기 글로벌 출시를 앞두고 있대요"
@@ -2823,14 +2819,6 @@
    "aside": ""
   }
  },
- "https://www.wolyo.co.kr/news/articleView.html?idxno=322876": {
-  "heading": "CJ웰케어 맥플랜 식이섬유 웨하스 2종",
-  "comment": "당류를 낮추고 식이섬유와 단백질을 더한 웨하스 2종이 나왔다요\n밀크바나나맛을 포함한 2종이래요",
-  "food": {
-   "priority": 3,
-   "aside": ""
-  }
- },
  "https://www.newsis.com/view/NISX20261228_0003925400": {
   "heading": "해태제과 허니버터칩 청양트러플맛 판매 실적",
   "comment": "출시 한 달 만에 200만 봉 판매를 기록했다는 실적 소식이라 제외한다요",
@@ -2844,14 +2832,6 @@
   "comment": "제목의 매운실비김치와 본문의 실비맛김치·실비파김치 상품명이 달라 수동 검토가 필요하다요",
   "food": {
    "priority": 0,
-   "aside": ""
-  }
- },
- "https://www.etnews.com/20261229000147": {
-  "heading": "제일제면소 한우왕만두 칼국수와 새해 복 한상",
-  "comment": "사골육수에 큼직한 한우왕만두를 더한 칼국수가 새로 나왔다요\n갑오징어 무침과 케일 불고기가 함께 나오는 새해 복 한상 메뉴도 있대요",
-  "food": {
-   "priority": 2,
    "aside": ""
   }
  },
@@ -2906,14 +2886,6 @@
  "https://thetracker.co.kr/View.aspx?No=4377724": {
   "heading": "CU 자체 라면 치트키 누적 100만 개 판매",
   "comment": "판매 실적과 내년 1월 할인 행사 소식이 중심이라 제외한다요",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
- "https://www.slist.kr/news/articleView.html?idxno=793281": {
-  "heading": "100 파이퍼스와 프렌치 블룸 4종 출시",
-  "comment": "페르노리카와 아영FBC 두 회사의 주류 신제품을 묶은 소식이라 제외한다요",
   "food": {
    "priority": 0,
    "aside": ""
@@ -2983,10 +2955,6 @@
   "heading": "애니맥스 애니플러스 시청률 순위",
   "comment": "애니맥스가 올해 애니·키즈 채널 시청률 1위를 차지했다요\n애니플러스는 3위였대요"
  },
- "https://zdnet.co.kr/view/?no=20261228130304": {
-  "heading": "국립박물관문화재단 2027 극장 공연",
-  "comment": "국립중앙박물관 극장에서 내년 공연 4편 라인업이 나왔다요\n인기 애니 원작 뮤지컬부터 고전 동화 오페라까지 가족 공연이래요"
- },
  "https://times.abema.tv/ko/articles/-/10300772": {
   "heading": "저를 센터로 만들어 주겠다고 맹세하겠어요? PV 1탄",
   "comment": "와타센 PV 1탄이랑 신규 일러스트가 나왔다요\nTV 도쿄 계열 6국에서 방송 예정이래요"
@@ -3022,5 +2990,177 @@
    "priority": 0,
    "aside": ""
   }
+ },
+ "https://www.youngnong.co.kr/news/articleView.html?idxno=73213": {
+  "heading": "맥플랜 식이섬유 웨하스 2종",
+  "comment": "식이섬유와 단백질을 더한 저당 웨하스 2종이 나왔다요\n한 봉에 식이섬유 3g, 당류 0.2g 수준이라네요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.iworldtoday.com/news/articleView.html?idxno=426132": {
+  "heading": "크리스피크림 복받을거양 4종",
+  "comment": "양 모티브 디자인을 입힌 신년 한정 도넛 4종이 12월 30일 나온다요\n제품명에 양을 활용한 언어유희를 넣었다네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.ziksir.com/news/articleView.html?idxno=158870": {
+  "heading": "100 파이퍼스 블렌디드 스카치 위스키",
+  "comment": "주류 위스키 소식이라 식품 신상 범위에서 제외한다요\n수동 검토용으로 GS25 단독 판매 내용을 남겨둔다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhhwzkuBbg3/": {
+  "heading": "CU 제나의 매콤 불닭마요참치 삼각김밥",
+  "comment": "참치마요에 매콤한 불닭소스를 더한 삼각김밥이 나왔다요\n12월 29일 출시, 단품 1,800원이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.nbntv.co.kr/news/articleView.html?idxno=4029930": {
+  "heading": "KFC 올댓치즈 폼폼푸린 협업 시리즈",
+  "comment": "폼폼푸린과 협업한 치즈 메뉴 시리즈가 1월 5일 나온다요\n시리즈 전체는 총 6종으로 구성된다네요",
+  "food": {
+   "priority": 3,
+   "aside": "폼폼푸린이 올해 서른 살이면 치즈 맛도 레트로 감성일까요?"
+  }
+ },
+ "https://www.globalnewsagency.kr/news/articleView.html?idxno=513884": {
+  "heading": "제일제면소 한우왕만두 칼국수",
+  "comment": "사골육수에 한우왕만두를 넣은 칼국수 신메뉴가 나왔다요\n곁들임과 후식을 더한 1인용 새해 복 한상도 함께 나왔다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhhffGBo7u8/": {
+  "heading": "배스킨라빈스 헬로키티 아이스크림",
+  "comment": "헬로키티 디자인 띠지를 돌려 플레이버를 고르는 방식의 아이스크림이다요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.etnews.com/20261230000163": {
+  "heading": "세븐일레븐 의기양양 참치야채비빔밥",
+  "comment": "참치와 야채를 넣은 대용량 비빔밥 간편식이 나왔다요\n고물가에 맞춰 크기와 중량을 늘린 제품이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.socialvalue.kr/news/view/1065576018071758": {
+  "heading": "삼성전자 오디세이 게이밍 모니터 6종",
+  "comment": "전시회 공개 소식이라 실제 식품 신상이 아니다요\n수동 검토용으로 게이밍 모니터 6종 공개 내용만 남겨둔다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.beyondpost.co.kr/view.php?ud=20261230091733365346a9e4dd7f_30": {
+  "heading": "파스쿠찌 예예 협업 딸기 시즌 신제품",
+  "comment": "딸기를 활용한 음료와 디저트 시즌 신제품이 나왔다요\n작가 반려견 뭉게를 모티프로 한 패키지라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newstap.co.kr/news/articleView.html?idxno=341343": {
+  "heading": "바운스 겨울방학 수프 신메뉴 2종",
+  "comment": "단호박수프와 브로콜리치즈수프 두 종이 나왔다요\nCJ프레시웨이와 공동 개발한 메뉴라네요",
+  "food": {
+   "priority": 2,
+   "aside": "아이들 입맛에 치즈 쪽이 먼저 빠질까요?"
+  }
+ },
+ "https://www.instagram.com/p/DhhtQ2VoUI5/": {
+  "heading": "CU 레드벨벳소금빵",
+  "comment": "마스카포네 크림을 가득 넣은 레드벨벳소금빵이 나왔다요\n단품 가격은 3,400원이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhhRzv-hRta/": {
+  "heading": "배스킨라빈스 길리안 헤이즐넛 솔티드 카라멜",
+  "comment": "헤이즐넛에 솔티드 카라멜과 초콜릿 풍미를 더한 아이스크림이 나왔다요\n길리안 초콜릿 브랜드와 함께 나온 맛이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newsis.com/view/NISX20261230_0003928856": {
+  "heading": "뚜레쥬르 상하목장 협업 빵 4종",
+  "comment": "상하목장 유기농 우유를 활용한 쫀득 모찌볼 등 빵 4종이 나온다요\n31일 출시 예정이라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.thepowernews.co.kr/view.php?ud=202612301026443699de3f0aa1be_7": {
+  "heading": "엔제리너스 설향딸기 겨울 신제품 7종",
+  "comment": "국내산 설향딸기를 활용한 겨울 음료와 디저트 7종이 나왔다요\n국내 청년농부가 재배한 딸기라네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.mk.co.kr/news/business/12245834": {
+  "heading": "파리바게뜨 한복 떡 케이크",
+  "comment": "한복 차림을 본뜬 떡 케이크가 새해를 앞두고 나온다요\n떡 디저트를 케이크 형태로 바꾼 제품이라네요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.enetnews.co.kr/news/articleView.html?idxno=57932": {
+  "heading": "이장군족발보쌈 오뎅전골·매콤달콤떡볶이",
+  "comment": "사이드 오뎅전골과 배달 전용 매콤달콤떡볶이가 나왔다요\n오뎅전골 1만 원, 떡볶이 4천 원이라네요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099950": {
+  "heading": "움버거앤윙스 버거 타코마요",
+  "comment": "나초를 더한 멕시칸 스타일 버거 타코마요가 나왔다요\n사이드 메뉴 4종도 함께 선보였다네요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.fnnews.com/news/202612290812457116": {
+  "heading": "루솔 과채플랜 6종",
+  "comment": "과일과 채소를 블렌딩한 과채주스 6종이 나왔다요\n과채즙을 95% 이상 함유했다네요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/388090/#w2026-12-28": {
+  "heading": "파이브 나이츠 앳 프레디 4",
+  "comment": "프레디 본편 마지막 이야기라서 다시 프레디랑 친구들을 막아야 하는 공포게임이다요\n그림자 속에 숨어있는 더 무서운 것들도 나온대요"
+ },
+ "https://www.ceoscoredaily.com/page/view/2026122913270121000": {
+  "heading": "오딘Q 발키리스콜",
+  "comment": "원작 오딘 흥행을 이어가려는 카카오게임즈의 내년 첫 기대작이다요\n한국, 일본, 대만에서 동시에 사전예약을 받는대요"
+ },
+ "https://www.thelec.kr/news/articleView.html?idxno=67519": {
+  "heading": "드로이얀M",
+  "comment": "엠게임 PC 온라인게임 드로이얀 온라인 IP를 살린 모바일 MMORPG 신작이다요\n사전예약자가 100만명을 넘었대요"
+ },
+ "https://www.bntnews.co.kr/article/view/bnt202612300087": {
+  "heading": "극장판 약사의 혼잣말",
+  "comment": "궁중 추리 미스터리 극장판이 새해 극장가에 나왔다요\n국내 개봉 기념으로 성우 내한이 확정됐대요"
+ },
+ "https://www.gamemeca.com/view.php?gid=1786452": {
+  "heading": "세키로: 노 디피트",
+  "comment": "프롬소프트웨어 세키로를 원작으로 한 신작 애니가 나왔다요\n총 8부작이고 2027년 1월에 전 세계에서 단독 방영된대요"
  }
 }
