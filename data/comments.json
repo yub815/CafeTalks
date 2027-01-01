@@ -2823,10 +2823,6 @@
   "heading": "올해 스팀 판매 상위권 저가 게임들",
   "comment": "올해 스팀 판매 순위에 저가 멀티플레이 게임들이 많이 나왔다요\n메차 카멜레온, 하우 투 피쉬, 슬레이 더 스파이어 2 순이라네요"
  },
- "https://www.khgames.co.kr/news/articleView.html?idxno=311761": {
-  "heading": "올 패신저스 버클 업",
-  "comment": "소규모 인디게임인데 무료 데모만으로 스팀 동접 20만 가까이 찍었다요\n별다른 마케팅 없이 입소문만으로 그랬대요"
- },
  "https://times.abema.tv/ko/articles/-/10298769": {
   "heading": "더 페이블 2기 메인 PV vol.2",
   "comment": "더 페이블 2기 메인 PV 2탄이 나왔다요\n엔딩 테마는 OKAMOTO'S의 DIAMOND라네요"
@@ -2924,14 +2920,6 @@
   "comment": "마스카포네 크림을 가득 넣은 레드벨벳소금빵이 나왔다요\n단품 가격은 3,400원이라네요",
   "food": {
    "priority": 3,
-   "aside": ""
-  }
- },
- "https://www.mk.co.kr/news/business/12245834": {
-  "heading": "파리바게뜨 한복 떡 케이크",
-  "comment": "한복 차림을 본뜬 떡 케이크가 새해를 앞두고 나온다요\n떡 디저트를 케이크 형태로 바꾼 제품이라네요",
-  "food": {
-   "priority": 2,
    "aside": ""
   }
  },
@@ -3247,14 +3235,6 @@
    "aside": ""
   }
  },
- "https://thetracker.co.kr/View.aspx?No=4377724": {
-  "heading": "CU 자체 라면 치트키 누적 판매 100만 개",
-  "comment": "편의점 자체 라면의 판매 실적과 할인 행사 계획을 다룬 기사라 제외한다",
-  "food": {
-   "priority": 0,
-   "aside": ""
-  }
- },
  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099950": {
   "heading": "움버거앤윙스 버거 타코마요",
   "comment": "움버거앤윙스에 나초를 더한 버거 타코마요가 나왔다요\n멕시칸 스타일 사이드 메뉴도 함께 나왔다래요",
@@ -3270,5 +3250,229 @@
    "priority": 3,
    "aside": ""
   }
+ },
+ "https://www.globale.co.kr/news/articleView.html?idxno=42576": {
+  "heading": "스타벅스 뉴이어 라이스 크림 라떼",
+  "comment": "국내산 쌀과 누룽지 소스에 에스프레소를 더한 신년 음료가 나온다요\n1월 1일부터 판매하고 톨 사이즈 기준 330㎉래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newsis.com/view/NISX20261231_0003930837": {
+  "heading": "컴포즈커피 겨울 생딸기 시즌 메뉴 7종",
+  "comment": "생딸기라떼, 생딸기주스, 돼지바딸기프라페 등이 나온다요\n음료 3종과 생딸기 디저트 4종으로 구성됐대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.cnbnews.com/news/articleView.html?idxno=1030950": {
+  "heading": "스타벅스 뉴이어 라이스 크림 라떼 신년 음료",
+  "comment": "이미 소개된 스타벅스 신년 음료와 같은 내용이라 제외한다요\n0번과 중복된 자료라 수동 검토용으로만 남긴다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.bizwnews.com/news/articleView.html?idxno=156800": {
+  "heading": "CU 해장한컵 2종과 포켓몬 핫초코 원컵",
+  "comment": "북어·어묵 해장한컵과 담터 포켓몬 핫초코 원컵이 나왔다요\n물만 부으면 바로 먹을 수 있는 원컵 제품이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.iworldtoday.com/news/articleView.html?idxno=426132": {
+  "heading": "크리스피크림 복받을거양 4종",
+  "comment": "양의 얼굴과 목장을 모티브로 한 신년 한정 도넛 4종이 12월 30일 나온다요\n양을 활용한 언어유희를 담은 이름이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.yna.co.kr/view/AKR20261231024300030": {
+  "heading": "세븐일레븐 산리오캐릭터즈 새해 굿즈 7종",
+  "comment": "자석을 내장한 봉제인형 키링과 부적 키링 등 굿즈가 나왔다요\n굿즈 상품이라 식품이 아니다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://giview.co.kr/news/article.html?no=194085": {
+  "heading": "투썸플레이스 스트로베리 음료 4종",
+  "comment": "겨울 제철 딸기를 담은 시즌 한정 스트로베리 음료 4종이 나왔다요\n딸기 풍미와 싱그러운 향을 살린 음료래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.dhilbo.co.kr/news/articleView.html?idxno=2990": {
+  "heading": "세븐일레븐 산리오 정미년 굿즈 7종",
+  "comment": "산리오캐릭터즈 신년 기획 굿즈 7종이 출시됐다요\n굿즈 상품이라 식품이 아니다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.beyondpost.co.kr/view.php?ud=20261231085357892546a9e4dd7f_30": {
+  "heading": "컴포즈커피 생딸기 음료·디저트 7종",
+  "comment": "1월 5일 출시되는 생딸기 시즌 메뉴 7종이 나온다요\n생딸기라떼와 생딸기주스, 생딸기 디저트 4종이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.etnews.com/20261229000147": {
+  "heading": "제일제면소 한우왕만두 칼국수",
+  "comment": "사골육수에 한우왕만두를 더한 칼국수가 새로 나왔다요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.socialvalue.kr/news/view/1065576018071758": {
+  "heading": "삼성전자 오디세이 게이밍 모니터 6종",
+  "comment": "CES 2027에서 공개된 게이밍 모니터 신제품이다요\n모니터 제품이라 식품이 아니다요",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://www.beyondpost.co.kr/view.php?ud=20261230091733365346a9e4dd7f_30": {
+  "heading": "파스쿠찌 예예 협업 딸기 시즌 신제품",
+  "comment": "작가 예예의 반려견 뭉게를 모티프로 한 딸기 음료와 디저트가 나왔다요\n패키지와 굿즈에도 작품 캐릭터가 적용됐대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.mediaus.co.kr/news/articleView.html?idxno=319903": {
+  "heading": "담소 얼큰순대국",
+  "comment": "기존 순대국 육수에 매운맛과 감칠맛을 더한 신메뉴가 나왔다요\n얼큰한 국물을 선호하는 취향을 반영했대요",
+  "food": {
+   "priority": 1,
+   "aside": ""
+  }
+ },
+ "https://www.msn.com/ko-kr/news/other/%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4-%EC%83%88%ED%95%B4-%EC%B2%AB-%EC%8B%A0%EB%A9%94%EB%89%B4%EB%8A%94-%EC%B8%84%EB%9F%AC%EC%8A%A4-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC%EB%B6%80%ED%84%B0-%EB%9D%BC%EB%96%BC%EA%B9%8C%EC%A7%80/ar-AA2kEzz4": {
+  "heading": "배스킨라빈스 초코 빠삭 츄러스",
+  "comment": "초콜릿과 시나몬 맛 츄러스 테마의 1월 이달의 맛이 나왔다요\n바삭한 식감을 살린 아이스크림과 케이크, 음료도 나온대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dhm2vAxIzwo/": {
+  "heading": "배스킨라빈스 해피 뉴 이어양 케이크",
+  "comment": "양의 해를 맞은 새해맞이 케이크가 1월 13일 나온다요\n제품별 출시 일정과 판매 여부는 다를 수 있대요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhjhIE2NMlD/": {
+  "heading": "세븐일레븐 키레토레몬 155ml",
+  "comment": "일본에서 인기인 레몬 드링크가 세븐일레븐에 출시됐다요\n155ml 용량으로 3,500원이래요",
+  "food": {
+   "priority": 3,
+   "aside": "일본 갈 때마다 찾는 그 음료인가요?"
+  }
+ },
+ "https://www.instagram.com/p/DhokmHTo-Fg/": {
+  "heading": "배스킨라빈스 초코 빠삭 츄러스",
+  "comment": "바삭한 츄러스 토핑과 초코 아이스크림 조합의 신제품이다요\n매장에서 맛보기 스푼으로 먼저 맛볼 수 있대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/DhjmqN1t6uC/": {
+  "heading": "세븐일레븐 의기양양떡만둣국",
+  "comment": "사골 베이스 국물에 CJ왕교자와 떡국떡을 넣은 컵 떡만둣국이 나왔다요\n가격은 4,900원이래요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.instagram.com/p/Dhgx4_xMDPx/": {
+  "heading": "소미담 컵떡국",
+  "comment": "컵에 담은 새 떡국 제품이 나왔다요\n뜨거운 물을 부어 먹는 간편식으로 보이는 제품이래요",
+  "food": {
+   "priority": 2,
+   "aside": ""
+  }
+ },
+ "https://www.gosiweek.com/article/1065598309359631": {
+  "heading": "카페인중독 생딸기 와플 4종",
+  "comment": "제철 생딸기를 올린 겨울 한정 와플 4종이 29일 전 가맹점에서 나온다요\n겨울 한정 생딸기 와플 카테고리가 새로 생긴대요",
+  "food": {
+   "priority": 3,
+   "aside": ""
+  }
+ },
+ "https://www.newscj.com/news/articleView.html?idxno=3461878": {
+  "heading": "[요즘신상] 제철 딸기 활용 카페 신메뉴 소식",
+  "comment": "여러 카페와 브랜드의 신메뉴를 한데 묶은 모음 기사라 수동 검토용으로 남긴다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "http://www.biztribune.co.kr/news/articleView.html?idxno=365422": {
+  "heading": "엔제리너스·삼립, 지역 농산물 활용 디저트 신제품 출시",
+  "comment": "엔제리너스와 삼립 두 회사를 함께 다룬 기사라 수동 검토용으로 남긴다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://stock.mk.co.kr/news/view/1226205": {
+  "heading": "KB국민카드, KB PRIME 체크카드 출시",
+  "comment": "식품이 아닌 체크카드 상품이라 제외한다",
+  "food": {
+   "priority": 0,
+   "aside": ""
+  }
+ },
+ "https://store.steampowered.com/app/5575420/#w2026-12-28": {
+  "heading": "Put Out The Sun",
+  "comment": "팔 네 개 달린 외계인 크루가 되어 태양의 불을 끄는 협동 인크리멘털 게임이다요\n얼음 캐고 컨베이어랑 터렛 지어서 다 자동화하는 게 핵심이래요\n1~6인까지 같이 할 수 있대요"
+ },
+ "https://store.steampowered.com/app/3853440/": {
+  "heading": "Astra: Your Virtual Assistant",
+  "comment": "게임 안에서 내 곁을 따라다니는 가상 비서 Astra다요\n절벽 오르기나 배 타기도 같이 하고 바탕화면에서도 살아 움직인다네요\n외모랑 옷, 목소리 골라볼 수 있대요"
+ },
+ "https://www.thisisgame.com/articles/434913?newsId=263": {
+  "heading": "스팀 2026년 최고 인기 게임",
+  "comment": "스팀에서 올해 최고 인기 게임 연말 결산이 나왔다요\n붉은사막이랑 아이온2가 매출 최상위권에 들었대요"
+ },
+ "https://www.msn.com/ko-kr/gaming/%EA%B2%8C%EC%9E%84-%ED%94%8C%EB%9E%AB%ED%8F%BC/2026%EB%85%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-%ED%9D%A5%ED%96%89-%EC%83%88-%EC%97%AD%EC%82%AC-%EC%93%B4-k%EA%B2%8C%EC%9E%84-%EB%8B%A4%EC%9D%8C-%EA%B3%BC%EC%A0%9C%EB%8A%94-%EC%82%B0%EC%97%85-%EC%96%91%EA%B7%B9%ED%99%94/ar-AA2kF4fK": {
+  "heading": "2026 K게임 글로벌 흥행",
+  "comment": "올해 국내 게임이 글로벌 시장에서 성장 가능성을 보여줬다네요\nPC랑 콘솔 쪽 작품들이 잇따라 흥행했대요"
+ },
+ "https://www.slist.kr/news/articleView.html?idxno=793326": {
+  "heading": "마법사의 밤 일본 흥행 7억 엔 돌파",
+  "comment": "귀멸의 칼날 제작사 유포테이블 신작 극장판 마법사의 밤이 일본 개봉 10일 만에 7억 엔을 넘겼다요\n내년 2월에 국내 개봉한대요"
+ },
+ "https://news.jkn.co.kr/post/1208531": {
+  "heading": "극장판 짱구는 못말려 누적 55만 돌파",
+  "comment": "극장판 짱구는 못말려 요괴 바캉스가 누적 관객 55만명을 넘겼다요\n부모를 구하러 요괴 나라로 떠나는 짱구 가족 모험 이야기라네요"
+ },
+ "https://www.mediabaro.com/news/642364": {
+  "heading": "치이카와 애니 1월 5일 신작 방영 재개",
+  "comment": "치이카와 애니가 3개월 재방송을 마치고 1월 5일에 새 에피소드로 돌아온다요\n첫 이야기는 감주와 술만주 편이라네요"
+ },
+ "https://www.inven.co.kr/board/party/6553/886": {
+  "heading": "브라운더스트2 캐릭터팩20 펄스 리버티",
+  "comment": "버크가 사라진 판도라 시티에서 긴 동면에 빠진 안드로이드 레클리스를 깨워 범죄자를 잡는 게임이다요\n범죄자들이 질서집행국 음모를 의심한대요"
+ },
+ "https://times.abema.tv/ko/articles/-/10301431": {
+  "heading": "푸른 상자 시즌3 제작 결정",
+  "comment": "TV 애니 푸른 상자 시즌3 제작이 결정됐다요\n새 캐스트에 코바야시 유스케 등이 합류한대요"
+ },
+ "https://www.bntnews.co.kr/article/view/bnt202612300081": {
+  "heading": "천사의 알 국내 개봉",
+  "comment": "오시이 마모루 감독의 애니 영화 천사의 알이 30일 국내 극장에서 개봉한다요\n제작 41년 만의 국내 극장 개봉이라 극장에서만 볼 수 있대요"
  }
 }
